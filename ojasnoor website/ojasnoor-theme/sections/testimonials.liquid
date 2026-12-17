@@ -1,0 +1,78 @@
+{%- comment -%}
+  Rotating testimonial beside a newsletter card. The bars are the control.
+{%- endcomment -%}
+<section class="section tst">
+  <div class="container grid">
+    <div class="stack g24" id="testi" data-tst-root="{{ section.id }}">
+      {%- render 'stars' -%}
+
+      {%- for block in section.blocks -%}
+        <div data-tst-panel="{{ forloop.index0 }}" {% unless forloop.first %}hidden{% endunless %} {{ block.shopify_attributes }}>
+          <p class="quote" style="font-size:24px">&ldquo;{{ block.settings.quote }}&rdquo;</p>
+          <p class="small" style="margin-top:16px">{{ block.settings.attribution }}</p>
+        </div>
+      {%- endfor -%}
+
+      <div class="bars" role="group" aria-label="Testimonials">
+        {%- for block in section.blocks -%}
+          <button aria-label="Testimonial {{ forloop.index }}"
+                  aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
+                  data-tst-tab="{{ forloop.index0 }}"></button>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    {% form 'customer', class: 'nlcard' %}
+      <input type="hidden" name="contact[tags]" value="newsletter">
+      <p class="h3">{{ section.settings.nl_heading }}</p>
+      <p class="small">{{ section.settings.nl_text }}</p>
+      <div class="field">
+        <label for="nl2mail">Email address</label>
+        <input class="input" id="nl2mail" type="email" name="contact[email]" placeholder="you@example.com" autocomplete="email" required>
+      </div>
+      <button class="btn btn-p full" type="submit">Subscribe</button>
+      <p class="small" style="text-align:center">No spam. Unsubscribe any time.</p>
+    {% endform %}
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-tst-root="{{ section.id }}"]');
+    if (!root) return;
+    root.addEventListener('click', function (e) {
+      var tab = e.target.closest('[data-tst-tab]');
+      if (!tab) return;
+      var i = tab.dataset.tstTab;
+      root.querySelectorAll('[data-tst-tab]').forEach(function (t) {
+        t.setAttribute('aria-current', t === tab ? 'true' : 'false');
+      });
+      root.querySelectorAll('[data-tst-panel]').forEach(function (p) {
+        p.hidden = p.dataset.tstPanel !== i;
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Testimonials",
+  "settings": [
+    { "type": "text", "id": "nl_heading", "label": "Newsletter heading", "default": "Be first to glow." },
+    { "type": "text", "id": "nl_text", "label": "Newsletter text", "default": "Rituals, launches and member offers. One letter a month." }
+  ],
+  "blocks": [
+    {
+      "type": "quote",
+      "name": "Quote",
+      "settings": [
+        { "type": "textarea", "id": "quote", "label": "Quote", "default": "My skin looks like me, just brighter, calmer, healthier." },
+        { "type": "text", "id": "attribution", "label": "Attribution", "default": "Customer name, City" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Testimonials", "blocks": [{ "type": "quote" }, { "type": "quote" }, { "type": "quote" }] }
+  ]
+}
+{% endschema %}

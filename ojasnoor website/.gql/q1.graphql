@@ -1,0 +1,1 @@
+query { pages(first: 250) { nodes { id handle templateSuffix } } }

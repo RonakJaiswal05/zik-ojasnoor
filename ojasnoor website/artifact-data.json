@@ -1,0 +1,1032 @@
+{
+  "P": {
+    "aura": {
+      "id": "aura",
+      "route": "pdp-aura",
+      "name": "Oja Timeless Aura",
+      "short": "Timeless Aura",
+      "type": "Brightening Serum",
+      "kind": "Brightening serum · Morning",
+      "sub": "Oja Aura Intemporelle · 30 mL",
+      "size": "30 mL",
+      "concerns": [
+        "Dullness",
+        "Dark spots & uneven tone",
+        "Rough texture",
+        "Dehydration"
+      ],
+      "card": "card_aura",
+      "bottle": "bottle_aura",
+      "hero": "#EDE0CD",
+      "ghost": "AURA",
+      "tint": "#DBE7E8",
+      "when": "AM",
+      "price": 0,
+      "promise": "Ayurveda, without the oiliness. The glow of an oil, the lightness of water.",
+      "desc": "The glow of a classical face oil, in a serum as light as water. Timeless Aura gathers ten complexion herbs from the Eladi tradition, saffron for luminosity and colourless turmeric for clarity. Together they help skin look even-toned, clear and lit from within, without a trace of greasiness.",
+      "ben": [
+        [
+          "sun",
+          "Restores even-toned radiance"
+        ],
+        [
+          "spark",
+          "Brightens dull-looking skin"
+        ],
+        [
+          "drop",
+          "Weightless, non-greasy"
+        ],
+        [
+          "leaf",
+          "Barrier-kind botanicals"
+        ]
+      ],
+      "benAcc": "Brightens dull-looking skin and imparts complexion clarity. Classical Varṇya herbs help cool the localised heat that Ayurveda associates with blotchiness and dark spots. Over time, skin looks more even-toned and luminous on every complexion, whether dusky, wheatish or fair. Shatavari keeps the formula comfortable for dry and sensitive skin. [Confirm final claims against the clinical file.]",
+      "howto": "Morning: press 2–3 pumps into clean, slightly damp skin, then gently sweep outward from the centre of the face. Damp skin helps the aqueous base spread further. Always follow with sunscreen. On your first use, patch-test on the inner elbow for 24 hours (see the note below).",
+      "result": "[XX]% of participants saw brighter-looking skin in [X] weeks.",
+      "gallery": [
+        "pdp_main_clean",
+        "ugc2",
+        "ugc4",
+        "ugc0",
+        "ugc3",
+        "ugc5"
+      ],
+      "ing": [
+        [
+          "ing0",
+          "Swatch"
+        ],
+        [
+          "ing1",
+          "Turmeric"
+        ],
+        [
+          "ing2",
+          "Serum"
+        ],
+        [
+          "ing3",
+          "Leaf"
+        ]
+      ]
+    },
+    "bloom": {
+      "id": "bloom",
+      "route": "pdp-bloom",
+      "name": "Oja Midnight Bloom",
+      "short": "Midnight Bloom",
+      "type": "Night Renewal Serum",
+      "kind": "Night repair · Evening",
+      "sub": "Oja Floraison de Minuit · 30 mL",
+      "size": "30 mL",
+      "concerns": [
+        "Fine lines",
+        "Dark spots & uneven tone",
+        "Rough texture",
+        "Tightness & sensitivity"
+      ],
+      "card": "card_bloom",
+      "bottle": "bottle_bloom",
+      "hero": "#E8CDC4",
+      "ghost": "BLOOM",
+      "tint": "#E8CDC4",
+      "when": "PM",
+      "price": 0,
+      "promise": "Repair while you sleep. Wake up to skin that looks like yours, only brighter.",
+      "desc": "Your skin lives two lives every day. By night, Ayurveda turns from defence to nourishment, a ritual called <i>Rātri Caryā</i>. Midnight Bloom feeds the skin’s deepest layers while you sleep, with Shatavari, centella and aloe in a water-light base. You wake to skin that feels plumper and softer, and looks rested.",
+      "ben": [
+        [
+          "moon",
+          "Deep overnight nourishment"
+        ],
+        [
+          "lines",
+          "Softens the appearance of fine expression lines"
+        ],
+        [
+          "drop",
+          "Plumps dehydration creases"
+        ],
+        [
+          "leaf",
+          "Calms and comforts"
+        ]
+      ],
+      "benAcc": "Promotes skin longevity: it helps skin stay resilient against everyday stress, softens the appearance of fine expression lines and plumps dehydration creases. By morning, skin looks rested and smoother, with a soft natural glow. [Confirm final claims.]",
+      "howto": "The Lunar Ritual. As the last step at night, warm 3–4 drops between your palms. Press them onto the face, then massage in slow upward strokes for one minute. This is the classical <i>Mukha Abhyanga</i>, or facial massage, so massage the serum in rather than just applying it. Leave it on overnight.",
+      "result": "[XX]% of participants said skin felt softer and more supple in [X] weeks.",
+      "gallery": [
+        "bottle_bloom",
+        "ugc1",
+        "ugc3",
+        "ugc4",
+        "ugc0"
+      ],
+      "ing": [
+        [
+          "ing1",
+          "Turmeric"
+        ],
+        [
+          "ing3",
+          "Leaf"
+        ],
+        [
+          "ing2",
+          "Serum"
+        ],
+        [
+          "ing0",
+          "Swatch"
+        ]
+      ]
+    },
+    "rice": {
+      "id": "rice",
+      "route": "pdp-rice",
+      "name": "Rice Milk Spray",
+      "short": "Rice Milk Spray",
+      "type": "Hydrating Mist",
+      "kind": "Hydrating mist · Anytime",
+      "sub": "Brume au Lait de Riz · [Size]",
+      "size": "[X] mL",
+      "concerns": [
+        "Dehydration",
+        "Dullness",
+        "Fine lines",
+        "Tightness & sensitivity"
+      ],
+      "card": null,
+      "bottle": "bottle_rice",
+      "hero": "#DEE9DF",
+      "ghost": "MIST",
+      "tint": "#DEE9DF",
+      "when": "Anytime",
+      "price": 0,
+      "promise": "A fine veil of fermented Kerala rice. Mist on whenever skin feels tight.",
+      "desc": "In Kerala, the royal rejuvenation ritual of <i>Njavarakizhi</i> warms Njavara rice in milk and herbs and presses it into the skin. Rice Milk Spray carries that heritage in a fine, milky mist. We ferment authentic Kerala Njavara rice, which makes it light, quick to absorb and free of stickiness. Mist on to soften, plump and wake up a tired complexion, any time of day.",
+      "ben": [
+        [
+          "drop",
+          "Instant, weightless hydration"
+        ],
+        [
+          "spark",
+          "Softens and plumps"
+        ],
+        [
+          "sun",
+          "Non-sticky, absorbs on contact"
+        ],
+        [
+          "leaf",
+          "Preps skin for serums"
+        ]
+      ],
+      "benAcc": "Light, non-sticky hydration that softens and plumps on contact. Fermented Njavara rice brings amino acids and proteins, while a ceramide complex helps the barrier hold its moisture through the day. [Confirm final claims.]",
+      "howto": "Hold 20 cm from the face, close your eyes and mist 3–4 times. Use after cleansing as a toner, under Aura in the morning and Bloom at night, or over make-up whenever skin feels tight. Pat in gently.",
+      "result": "[XX]% of participants saw a measurable lift in skin hydration in [X] weeks.",
+      "gallery": [
+        "bottle_rice",
+        "ugc4",
+        "ugc1",
+        "ugc3"
+      ],
+      "ing": [
+        [
+          "ing2",
+          "Serum"
+        ],
+        [
+          "ing3",
+          "Leaf"
+        ],
+        [
+          "ing0",
+          "Swatch"
+        ],
+        [
+          "ing1",
+          "Turmeric"
+        ]
+      ]
+    }
+  },
+  "ORDER": [
+    "aura",
+    "bloom",
+    "rice"
+  ],
+  "HER": [
+    [
+      "her1",
+      "Saffron (Kumkuma)",
+      "Prabhā-Vardhaka, radiance-enhancing"
+    ],
+    [
+      "her0",
+      "Tetrahydrocurcumin",
+      "Varṇya, complexion-promoting"
+    ],
+    [
+      "ing3",
+      "Khadira + Asana",
+      "Āsanādi Gaṇa, a classical pair"
+    ],
+    [
+      "her2",
+      "Eladi herbs",
+      "Rakta-Prasādana · Pitta-Śamaka"
+    ],
+    [
+      "ing0",
+      "Shatavari",
+      "Rasāyana, Snigdha (unctuous)"
+    ],
+    [
+      "her5",
+      "Centella",
+      "Vayaḥsthāpana, barrier-kind"
+    ]
+  ],
+  "BOT": [
+    {
+      "n": "Shatavari",
+      "s": "Asparagus racemosus",
+      "o": "Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186; Charaka’s Vayaḥsthāpana group. Cooling (Śīta), unctuous (Snigdha).",
+      "b": "Deeply nourishing and hydrating. It eases dryness and helps skin feel supple and resilient. Our formulas’ nourishing anchor.",
+      "tags": [
+        "Hydrate",
+        "Calm"
+      ],
+      "img": "ing0",
+      "in": [
+        "aura",
+        "bloom",
+        "rice"
+      ]
+    },
+    {
+      "n": "Maṇḍūkaparṇī",
+      "s": "Centella asiatica",
+      "o": "Charaka Saṃhitā, Sūtra Sthāna 4 (Vayaḥsthāpana Mahākaṣāya). Cooling.",
+      "b": "Soothes, strengthens the skin barrier and supports renewal.",
+      "tags": [
+        "Calm",
+        "Renew"
+      ],
+      "img": "her5",
+      "in": [
+        "aura",
+        "bloom",
+        "rice"
+      ]
+    },
+    {
+      "n": "Haridrā",
+      "s": "Curcuma longa (turmeric)",
+      "o": "Bhāvaprakāśa, Haritakyādi Varga 197. Warming (Uṣṇa). Described as Varṇyā, complexion-promoting.",
+      "b": "Restores clarity and a natural, even-toned glow. We use tetrahydrocurcumin, a colourless form that won’t stain. Patch-test advised.",
+      "tags": [
+        "Brighten"
+      ],
+      "img": "her0",
+      "in": [
+        "aura",
+        "bloom",
+        "rice"
+      ]
+    },
+    {
+      "n": "Kumārī",
+      "s": "Aloe vera",
+      "o": "Bhāvaprakāśa, Guḍūcyādi Varga 228–229. Cooling. Described as Tvacyā, skin-enriching.",
+      "b": "Replenishes and supports an even, radiant complexion.",
+      "tags": [
+        "Hydrate",
+        "Brighten"
+      ],
+      "img": "ing2",
+      "in": [
+        "bloom"
+      ]
+    },
+    {
+      "n": "Khadira",
+      "s": "Acacia catechu",
+      "o": "Aṣṭāṅga Hṛdaya, Sūtra Sthāna 15 (Āsanādi Gaṇa). Cooling, Varṇya.",
+      "b": "A clarifying, cooling defence against environmental and light stress.",
+      "tags": [
+        "Brighten",
+        "Calm"
+      ],
+      "img": "ing3",
+      "in": [
+        "aura",
+        "rice"
+      ]
+    },
+    {
+      "n": "Asana",
+      "s": "Pterocarpus marsupium",
+      "o": "Khadira’s twin in the Āsanādi Gaṇa.",
+      "b": "Pterostilbene from its heartwood supports clarity without the muddy colour of crude extracts.",
+      "tags": [
+        "Brighten"
+      ],
+      "img": "her2",
+      "in": [
+        "aura",
+        "rice"
+      ]
+    },
+    {
+      "n": "Tulasī",
+      "s": "Ocimum sanctum",
+      "o": "Bhāvaprakāśa, Puṣpa Varga 62–63. Warming.",
+      "b": "Purifying and clarifying. It helps skin stay calm and balanced. Patch-test advised.",
+      "tags": [
+        "Calm"
+      ],
+      "img": "ugc1",
+      "in": [
+        "bloom"
+      ]
+    },
+    {
+      "n": "Kumkuma",
+      "s": "Crocus sativus (saffron)",
+      "o": "Eladi group, Aṣṭāṅga Hṛdaya 15.",
+      "b": "Prabhā-Vardhaka, radiance-enhancing. It lifts a grey, dull cast.",
+      "tags": [
+        "Brighten"
+      ],
+      "img": "her1",
+      "in": [
+        "aura"
+      ]
+    },
+    {
+      "n": "Njavara rice",
+      "s": "Kerala Ṣaṣṭika Śāli",
+      "o": "Aṣṭāṅga Hṛdaya, Sūtra Sthāna 17 (Njavarakizhi).",
+      "b": "Fermented for light, plumping, softening hydration.",
+      "tags": [
+        "Hydrate",
+        "Renew"
+      ],
+      "img": "ugc2",
+      "in": [
+        "rice"
+      ]
+    }
+  ],
+  "ACT": [
+    {
+      "n": "Tetrahydrocurcumin",
+      "s": "From turmeric",
+      "o": "Clinical active",
+      "b": "Turmeric’s colourless, stable cousin. It supports clarity and even tone, and is studied in lab tyrosinase assays.",
+      "tags": [
+        "Brighten"
+      ],
+      "img": "her0",
+      "in": [
+        "aura",
+        "bloom",
+        "rice"
+      ]
+    },
+    {
+      "n": "Liposomal centella",
+      "s": "Triterpenes",
+      "o": "Clinical active",
+      "b": "The triterpenes of Maṇḍūkaparṇī, wrapped in lipid vesicles that mirror skin’s own membranes so they travel deeper.",
+      "tags": [
+        "Calm",
+        "Renew"
+      ],
+      "img": "her5",
+      "in": [
+        "bloom",
+        "rice"
+      ]
+    },
+    {
+      "n": "Aloesin",
+      "s": "From aloe",
+      "o": "Clinical active",
+      "b": "A brightening, hydrating fraction of aloe.",
+      "tags": [
+        "Brighten",
+        "Hydrate"
+      ],
+      "img": "ing2",
+      "in": [
+        "bloom"
+      ]
+    },
+    {
+      "n": "Liposomal hyaluronic acid",
+      "s": "Hydration",
+      "o": "Clinical active",
+      "b": "Holds water in the skin and helps prevent moisture loss.",
+      "tags": [
+        "Hydrate"
+      ],
+      "img": "her4",
+      "in": [
+        "bloom"
+      ]
+    },
+    {
+      "n": "Bio-mimetic peptides",
+      "s": "Firmness",
+      "o": "Clinical active",
+      "b": "Support the look of firm, bouncy skin.",
+      "tags": [
+        "Renew"
+      ],
+      "img": "her3",
+      "in": [
+        "bloom",
+        "rice"
+      ]
+    },
+    {
+      "n": "Panthenol",
+      "s": "Pro-vitamin B5",
+      "o": "Clinical active",
+      "b": "Softens and calms.",
+      "tags": [
+        "Calm"
+      ],
+      "img": "ugc4",
+      "in": [
+        "bloom"
+      ]
+    },
+    {
+      "n": "Ceramide complex",
+      "s": "Barrier lipids",
+      "o": "Clinical active",
+      "b": "Replaces the lipids that keep the barrier intact.",
+      "tags": [
+        "Hydrate"
+      ],
+      "img": "ugc0",
+      "in": [
+        "rice"
+      ]
+    },
+    {
+      "n": "Edelweiss",
+      "s": "Non-classical",
+      "o": "Botanical active",
+      "b": "A cooling partner to saffron and turmeric that helps protect skin under sunlight.",
+      "tags": [
+        "Calm",
+        "Brighten"
+      ],
+      "img": "ugc5",
+      "in": [
+        "aura"
+      ]
+    }
+  ],
+  "JCATS": [
+    "All",
+    "Rituals",
+    "Ingredients",
+    "The Science",
+    "Ayurveda 101"
+  ],
+  "FAQ": [
+    [
+      "Ayurveda & ingredients",
+      [
+        [
+          "Is OjasNoor really Ayurvedic if it isn’t oily?",
+          "Yes. The Charaka Saṃhitā lists five classical ways to prepare herbs, and most of them are water-based. Water-based preparations are prescribed for cooling, fast absorption and clarity, which is exactly what our aqueous formulas do."
+        ],
+        [
+          "Will these products lighten my skin?",
+          "No, and that’s deliberate. We never promise to change your skin colour. Our formulas help restore an even tone, a smooth canvas and natural radiance on every complexion."
+        ],
+        [
+          "Why is the serum golden?",
+          "It’s saffron. Ayurveda calls the natural colour of a potent herb its Vīrya Lakṣaṇa, a visible sign of strength. Nothing is bleached or artificially coloured. [Confirm with the final formula.]"
+        ],
+        [
+          "Are your products tested on animals?",
+          "Never. Animal testing of cosmetics is banned in India, and we don’t believe in it anyway."
+        ]
+      ]
+    ],
+    [
+      "Using your ritual",
+      [
+        [
+          "Which product should I start with?",
+          "Start with Oja Timeless Aura if dullness or uneven tone is your main concern. Choose Oja Midnight Bloom for dryness or fine lines, and Rice Milk Spray for tightness and dehydration. Not sure? The Complete Ritual covers all three."
+        ],
+        [
+          "Can I use Aura and Bloom together?",
+          "Yes. Use Aura in the morning and Bloom at night. This follows Ayurveda’s daily rhythm: protection by day, nourishment by night."
+        ],
+        [
+          "I have sensitive skin. Is it safe?",
+          "Our formulas are built to be barrier-kind, with cooling, unctuous herbs like Shatavari and centella. Turmeric and Tulsi are classically warming, so patch-test on the inner elbow for 24 hours first."
+        ],
+        [
+          "Can I use OjasNoor during pregnancy?",
+          "Please speak to your doctor before using any active skincare during pregnancy or while breastfeeding."
+        ],
+        [
+          "How long until I see results?",
+          "Hydration is felt immediately. For tone and texture, give your skin at least [X] weeks of daily use."
+        ]
+      ]
+    ],
+    [
+      "Orders & delivery",
+      [
+        [
+          "Do you offer cash on delivery?",
+          "Yes, on most pincodes across India. Enter your pincode on any product page to check."
+        ],
+        [
+          "How long does delivery take?",
+          "[X–X] working days. You’ll receive tracking by SMS and email."
+        ],
+        [
+          "What is your returns policy?",
+          "[To be confirmed.]"
+        ]
+      ]
+    ]
+  ],
+  "ARTS": [
+    {
+      "id": "water-based-ayurvedic-skincare",
+      "n": 1,
+      "cat": "The Science",
+      "m": "6 min read",
+      "img": "science",
+      "t": "The Water and the Oil",
+      "dek": "On what makes skincare Ayurvedic, and why it was never only about oil.",
+      "body": "<p>There is an image of Ayurveda that has become almost iconographic. Amber oil is warmed in a brass vessel and drawn slowly across the skin, its scent of sesame and turmeric thick in the air. It is a true image, and a beautiful one. It has also quietly become a definition. Somewhere along the way, “Ayurvedic” came to mean <em>oily</em>, and anyone whose skin rebels against heaviness, whether in Mumbai’s monsoon or Chennai’s April, concluded that the tradition simply wasn’t meant for them.</p> <p>That conclusion rests on a misreading. The classical texts never made oil the essence of Ayurvedic preparation. If anything, they placed it at one end of a much wider spectrum, and they put water close to the centre.</p> <h2>Five ways to prepare a plant</h2> <p>The <b>Charaka Saṃhitā</b> was compiled and redacted over several centuries around the turn of the common era, and it remains the foundational text of Ayurvedic medicine. In the fourth chapter of its opening section, the <em>Sūtra Sthāna</em>, it sets out what it calls <em>pañca-vidha kaṣāya kalpanā</em>: the five fundamental forms into which a medicinal plant may be prepared. They are <em>svarasa</em>, the juice pressed from the fresh plant; <em>kalka</em>, a fine paste; <em>kvātha</em> or <em>śṛta</em>, a decoction simmered in water; <em>śīta</em> or <em>hima</em>, a cold infusion; and <em>phāṇṭa</em>, a hot infusion steeped rather than reduced.</p> <p>Notice what is absent. There is no oil and no ghee. The foundational grammar of Ayurvedic pharmacy is the plant itself, as juice or paste, and the plant in water. Medicated oils (<em>taila</em>) and ghees belong to a later, more elaborate process called <em>sneha pāka</em>, in which herbs are cooked patiently into fat. That process is a secondary technology, built on top of the primary one.</p> <div class=\"pull\">Oil and water were never interchangeable in Ayurveda. They were given different work to do.</div> <h2>A division of labour</h2> <p>The tradition’s logic becomes clear when we ask what each medium was <em>for</em>. Heavy, unctuous preparations suit slow, deep binding into the tissues: the long massage, the nourishment of dry and depleted bodies, the settling of an agitated Vāta. Aqueous preparations were the classical instruments of <b>cooling</b>, of <b>rapid absorption at the surface</b>, and of <b>clarity of complexion</b>, which the texts call <em>varṇya</em>. Water carries the water-soluble fraction of a herb without coating the skin, so the pores stay unburdened and the surface can breathe.</p> <p>Read this way, the choice of vehicle is not a question of authenticity at all. It is a question of intention. A complexion goal served by a cooling herb in a water-based preparation is not a modern compromise of Ayurveda. It is one of its oldest and most precise expressions.</p> <h2>The climate argument</h2> <p>There is also a geographical reason to take this seriously. For much of the year, the subcontinent lives under heat and humidity: conditions Ayurveda associates with an aggravated Pitta, and with an overactive <em>Bhrājaka Pitta</em>, the metabolic fire seated in the skin. Layering occlusive oils over warm, congested skin works against the season. A cool, light, quickly absorbed preparation works with it. The texts’ insistence on fitting the remedy to time, place and person (<em>deśa</em>, <em>kāla</em>, <em>pātra</em>) leads naturally to water-light formulas for most Indian skin, for most of the year.</p> <h2>Where modern extraction fits</h2> <p>Critics sometimes argue that modern extraction, unlike a grandmother’s decoction, is somehow foreign to the tradition. But the classical concern was never the kitchen equipment. It was the preservation of a plant’s <em>vīrya</em>, its potency, and its <em>prabhāva</em>, the particular effect that makes it more than the sum of its chemistry. Gentle, low-temperature extraction protects exactly these, without the thermal degradation that prolonged boiling can cause. Delivery systems such as liposomes, which carry actives inward rather than leaving them on the surface, answer a question the classical physicians also asked: how a remedy reaches the tissue it is meant for.</p> <p>This is the reasoning behind OjasNoor’s formulas. They are aqueous by design, faithful to the classical preparations, and built for the climate most of our readers actually live in. Oja Timeless Aura is the clearest example. It offers the luminosity people once sought from a face oil, in a texture as light as water.</p> <h2>Oil, rightly placed</h2> <p>None of this is an argument against oil. Very dry skin, deep body work and the slow evening massage still benefit from richness. The tradition is not anti-oil; it is anti-mismatch. The cultivated skill of Ayurveda, its <em>yukti</em> or reasoned judgement, lies in matching the preparation to the person, the season and the purpose. That is a more demanding idea of authenticity than “it must be oily”, and a far more interesting one.</p>",
+      "faq": [
+        [
+          "Is water-based skincare genuinely Ayurvedic?",
+          "Yes. The Charaka Saṃhitā’s five foundational preparations are juices, pastes and water extractions. Water-based preparations are classically associated with cooling, surface absorption and complexion clarity."
+        ],
+        [
+          "Is Ayurvedic skincare suitable for oily or acne-prone skin?",
+          "Light, aqueous Ayurvedic formulas generally suit oily, combination and humidity-affected skin better than heavy oils, because they nourish without occlusion."
+        ],
+        [
+          "Why do so many Ayurvedic products use oil, then?",
+          "Medicated oils (taila) are a celebrated classical technology for deep nourishment and massage. They are one tool among several, not the definition of the tradition."
+        ]
+      ],
+      "src": "<b>Sources:</b> Charaka Saṃhitā, Sūtra Sthāna 4.6 (pañca-vidha kaṣāya kalpanā)."
+    },
+    {
+      "id": "varna-kanti-prabha-ayurveda-glowing-skin",
+      "n": 2,
+      "cat": "Ayurveda 101",
+      "m": "6 min read",
+      "img": "ugc3",
+      "t": "Tone, Canvas, Light",
+      "dek": "Varṇa, Kānti and Prabhā: three words that dismantle the idea of “fair”.",
+      "body": "<p>Language shapes desire. For the better part of a century, the beauty industry across South Asia taught a single word to stand for good skin, and that word was <em>fair</em>. It is worth remembering, then, that the region’s own classical science of the body never used it this way. Ayurveda’s vocabulary for beautiful skin is more exact, more humane and, frankly, more interesting. It separates three things the word “fair” collapses into one.</p> <h2>Varṇa: the tone you were given</h2> <p><b>Varṇa</b> (वर्ण) is complexion, the inherited baseline of pigment that Ayurveda calls <em>prakṛti varṇa</em>, the complexion of one’s nature. The classical texts describe a range of healthy complexions: <em>kṛṣṇa</em>, the dusky; <em>śyāma</em>, the wheatish or tawny; and <em>gaura</em>, the fair. They are described, not ranked. None is presented as a correction of another.</p> <p>This has a precise consequence for how we should read the word <b>varṇya</b>, “beneficial to complexion”, used of certain herbs. A <em>varṇya</em> herb is not one that makes skin paler. It is one that restores a complexion to its clearest and most even expression, a process the texts call <em>varṇa-prasādana</em>: the settling of blotchiness, the softening of marks, the return of evenness, all on the tone a person already has.</p> <div class=\"pull\">A dusky complexion can carry breathtaking radiance; a fair one can look entirely dull. Glow is not a colour.</div> <h2>Kānti: the quality of the canvas</h2> <p>If Varṇa is the pigment, <b>Kānti</b> (कान्ति) is the surface on which it is laid. In this sense it is the texture and uniformity of the skin: smoothness, refined-looking pores and an even density. The texts tie it to <em>twak-sāra</em>, the “essence” of healthy skin tissue, a state in which the skin is well-formed, supple and whole. Kānti responds to the unglamorous disciplines of skincare: gentle renewal of the surface, steady hydration, and a barrier kept intact rather than scoured.</p> <p>It is also, perhaps, the most underrated of the three. Much of what we read as “luminous” skin is really excellent Kānti: a smooth surface returns light coherently, while a rough one scatters it into a matte haze.</p> <h2>Prabhā: the light itself</h2> <p><b>Prabhā</b> (प्रभा) is radiance: the dynamic, light-returning quality we describe as a glow from within. Its independence from colour is the subtle and important insight. Prabhā belongs to every complexion equally, and can be present or absent in any of them. Ayurveda assigns its governance to <em>Bhrājaka Pitta</em>, the metabolic fire seated in the skin (blog 03). When that fire burns evenly, neither inflamed nor sluggish, the skin glows. Herbs described as <em>prabhā-vardhaka</em>, radiance-enhancing, saffron foremost among them, are the tradition’s instruments for bringing that light back.</p> <h2>A better set of questions</h2> <p>Separating tone, canvas and light changes the questions we bring to a product. Not “will this make me fairer?”, but three sharper ones. Will it help my tone settle into evenness (Varṇa)? Will it smooth and plump my surface (Kānti)? Will it give back the light my skin reflects (Prabhā)? These are the three objectives on which every OjasNoor formula is built. Oja Timeless Aura addresses Varṇa and Prabhā through classical complexion herbs and saffron. Oja Midnight Bloom rebuilds Kānti overnight. Rice Milk Spray keeps the canvas supple, so light has something coherent to return from.</p> <h2>Why the words matter</h2> <p>To refuse the vocabulary of whitening is not only a matter of conscience, though it is that too. It is a matter of fidelity. A brand that claims Ayurvedic heritage and then sells fairness has misread its own sources. Ours speak of evenness, clarity and light, and so do we.</p>",
+      "faq": [
+        [
+          "What does varṇya mean in Ayurveda?",
+          "Varṇya means beneficial to complexion: restoring clarity and an even tone to one’s natural complexion. It does not denote lightening."
+        ],
+        [
+          "Can darker skin tones have a glow?",
+          "Yes. Ayurveda places radiance (Prabhā) independent of colour and describes dusky, wheatish and fair complexions as equally healthy."
+        ],
+        [
+          "How do I improve skin texture, or Kānti?",
+          "Through consistent hydration, gentle surface renewal (ideally at night) and protection of the skin barrier with nourishing, unctuous ingredients."
+        ]
+      ],
+      "src": ""
+    },
+    {
+      "id": "bhrajaka-pitta-seven-layers-of-skin",
+      "n": 3,
+      "cat": "The Science",
+      "m": "7 min read",
+      "img": "ugc0",
+      "t": "The Fire Within the Skin",
+      "dek": "Bhrājaka Pitta, the seven layers, and an ancient theory of absorption.",
+      "body": "<p>Every skincare product rests on an act of faith: that what is placed on the skin will, in some meaningful sense, enter it. Contemporary dermatology underwrites that faith with the chemistry of the stratum corneum and the enzymology of the epidermis. The classical physicians underwrote it differently, though perhaps less differently than we might expect, through a concept they called <b>Bhrājaka Pitta</b>.</p> <h2>The fire that shines</h2> <p>In Ayurvedic physiology, <em>Pitta</em> is the principle of transformation: of heat, metabolism and digestion. It is not a single entity but a family of five, each seated in a different region of the body and charged with a different kind of conversion. The one that lives in the skin takes its name from the root <em>bhrāj</em>, to shine. <b>Bhrājaka Pitta</b> governs the skin’s warmth, its handling of pigment, its lustre and, crucially, its capacity to process whatever is applied to it. The surgeon-physician tradition preserved in the <b>Suśruta Saṃhitā</b> describes it in a single, remarkably compressed sentence.</p> <div class=\"verse avoid\"> <p class=\"tr\">“Bhrājaka, seated in the skin, is the digester of substances applied through massage, paste, affusion and immersion, and the illuminator of the complexion.” Suśruta Saṃhitā, Śārīra Sthāna 21.10</p> </div> <p>The word that matters is <em>paktā</em>: the cook, the digester. The skin, in this account, is not a passive surface but a metabolic organ that “cooks” what it receives into a form the deeper tissues can use. Modern biology recognises a strikingly similar reality. The epidermis carries its own enzymatic machinery, including esterases, peptidases and members of the cytochrome P450 family, which transform substances applied to it. The two languages do not map one-to-one, and it would be careless to pretend they do. But they are describing a shared intuition: skin digests.</p> <div class=\"pull\">The skin, in Suśruta’s account, is not a wall but a kitchen.</div> <h2>Radiance as a metabolic state</h2> <p>The same sentence assigns Bhrājaka Pitta a second role: <em>chhāyā-prasādaka</em>, the one who brightens the complexion’s reflection. Radiance, in other words, is not decoration but a symptom of metabolic balance. When the skin’s fire is even, the complexion is clear and luminous. When it runs hot, from sun, heat, stress or inflammation, the tradition associates it with flushing, sensitivity and the uneven darkening we now call hyperpigmentation. When it is sluggish, the skin looks dull and absorbs poorly. This is why so many of the classical complexion herbs are <em>śīta</em>, or cooling: khadira, aloe, Shatavari, priyaṅgu. They are not bleaches. They are thermostats.</p> <h2>Seven layers, absorbed in sequence</h2> <p>Ayurvedic anatomy describes the skin as seven successive layers, the <b>Sapta Twacha</b>. It imagines nourishment passing through them progressively, a deep saturation the tradition calls <em>avagāhana</em>. The correspondences below are interpretive bridges rather than anatomical equivalences, but they are illuminating.</p> <table class=\"t\"> <tr><th>Classical layer</th><th>A modern reading</th><th>Associated concern</th></tr> <tr><td>Avabhāsinī</td><td>Superficial epidermis</td><td>Reflection of light; surface renewal</td></tr> <tr><td>Lohitā</td><td>Deeper epidermis near the micro-vasculature</td><td>Early redness, reactivity</td></tr> <tr><td>Śvetā</td><td>Basal junction</td><td>Pigment formation</td></tr> <tr><td>Tāmrā</td><td>Papillary dermis</td><td>Structure, firmness</td></tr> <tr><td>Vedinī</td><td>Reticular dermis</td><td>Sensation, itch</td></tr> <tr><td>Rohiṇī</td><td>Deep vascular matrix</td><td>Nourishment, plumpness</td></tr> <tr><td>Māṃsadharā</td><td>Foundational sub-layer</td><td>Density, stability</td></tr> </table> <p>Avabhāsinī, the outermost layer, takes its name from <em>avabhāsa</em>, to reflect or illuminate. The ancients placed the skin’s glow at the very surface where light meets it. It is a lovely detail, and an accurate one.</p> <h2>The problem of passage</h2> <p>Modern science adds a useful constraint. Molecules generally need to be small, under roughly 500 daltons, to cross the outer barrier unaided. Larger actives need an escort. A <em>liposome</em> is a microscopic lipid vesicle whose double membrane resembles the skin’s own cell membranes, and it is one such escort: the skin, in effect, recognises it. Ayurveda had a word for this kind of welcome entry, <em>anupraveśa</em>, and a long-standing preoccupation with particle fineness, seen in the elaborate calcination of <em>bhasma</em> preparations. The aim, then as now, was the same: to deliver the remedy to the layer that needs it.</p> <p>This is how Oja Midnight Bloom is organised. Centella’s triterpenes travel in liposomes towards the layers associated with structure. Shatavari works on deep nourishment, and lighter actives remain where light is reflected. Each ingredient has a destination.</p>",
+      "faq": [
+        [
+          "What is Bhrājaka Pitta?",
+          "The form of Pitta seated in the skin. It governs warmth, pigment, lustre and the processing of substances applied to the skin."
+        ],
+        [
+          "What are the seven layers of skin in Ayurveda?",
+          "Avabhāsinī, Lohitā, Śvetā, Tāmrā, Vedinī, Rohiṇī and Māṃsadharā, from the outermost to the deepest."
+        ],
+        [
+          "How can I support balanced Pitta in my skin?",
+          "Favour cooling, soothing ingredients, protect from sun and heat, and avoid aggressive daytime exfoliation."
+        ]
+      ],
+      "src": "<b>Sources:</b> Suśruta Saṃhitā, Śārīra Sthāna 21.10. Modern correlations are interpretive."
+    },
+    {
+      "id": "ayurvedic-formulation-synergy",
+      "n": 4,
+      "cat": "The Science",
+      "m": "5 min read",
+      "img": "j1",
+      "t": "The Orchestra, Not the Soloist",
+      "dek": "On Saṁyoga, and the quiet intelligence of combination.",
+      "body": "<p>Contemporary skincare has fallen in love with the hero. A single ingredient appears on the front of the bottle and is credited with a single, legible effect. The appeal is obvious. It is easy to understand, easy to market and easy to compare. It also borrows the logic of pharmacology, where one molecule is matched to one receptor. Ayurveda took a different path from the outset. Its pharmacy is built on <b>Saṁyoga</b>, the deliberate combination of substances whose effects are shaped by their company.</p> <h2>What the ideal remedy looks like</h2> <p>Vāgbhaṭa’s <b>Aṣṭāṅga Hṛdaya</b>, a synthesis of the classical tradition usually dated to around the seventh century, opens with a description of the qualities a good medicine should possess. Two of its terms read today almost like a design brief.</p> <div class=\"verse avoid\"> <p class=\"tr\">“Of many preparations, of many qualities, well-endowed: such is the fitting medicine.” Aṣṭāṅga Hṛdaya, Sūtra Sthāna 1.28</p> </div> <p><b>Bahu-kalpam</b>: capable of being prepared in many forms, adaptable to the delivery the situation requires. <b>Bahu-guṇam</b>: possessing many qualities, a breadth of complementary attributes rather than a single trick. The ideal remedy, in other words, is not a monologue but a conversation.</p> <div class=\"pull\">A single herb is a solo instrument. A synergistic blend is a complete orchestra.</div> <h2>Why complex problems resist simple answers</h2> <p>Consider uneven skin tone. Its causes are plural. Sunlight provokes new pigment. Heat and inflammation leave their traces. Old marks linger. A compromised barrier makes all of these worse. Each is a distinct pathway. An ingredient aimed at one leaves the others untouched, which is why single-ingredient routines so often plateau.</p> <p>A well-composed formula addresses the pathways together. In Oja Timeless Aura, saffron and a colourless form of turmeric work on luminosity and the formation of pigment. Herbs from the classical Eladi group, such as <em>nāgakeshara</em> and nutmeg, are traditionally used against heat-related darkening and old marks. Cooling botanicals quiet the inflammation that seeds new marks. And Shatavari, a nourishing, unctuous herb, keeps the barrier calm enough for the rest to work. None of these is the “hero”. The formula is.</p> <h2>Balance is the harder art</h2> <p>Saṁyoga is often misunderstood as accumulation, as if more herbs meant more power. The classical concern is closer to the opposite: balance. Every substance carries qualities, heating or cooling (<em>uṣṇa</em>, <em>śīta</em>), drying or unctuous (<em>rūkṣa</em>, <em>snigdha</em>). Stack too many drying, astringent ingredients and a formula can leave skin tight and rough, an aggravation of Vāta. Stack too many warming aromatics and sensitive, Pitta-prone skin may flush.</p> <p>Good formulation is therefore an act of weighing. It also means screening for <b>viruddha</b>, the combinations the tradition regards as incompatible. The discipline is closer to composition than to chemistry. A note is placed for what it does to the chord.</p> <h2>An old partnership, newly made</h2> <p>A favourite example is the <b>Āsanādi gaṇa</b>, a group of herbs described in the Aṣṭāṅga Hṛdaya (Sūtra Sthāna 15). Its twin pillars are <em>Khadira</em> (Acacia catechu) and <em>Asana</em> (Pterocarpus marsupium). Used together, they form a cooling, clarifying alliance the tradition associates with clear, even skin. Both appear in Timeless Aura, the latter as pterostilbene from its heartwood. A partnership first written down more than a millennium ago is renewed, with the precision modern extraction allows.</p>",
+      "faq": [
+        [
+          "Are single-ingredient serums less effective?",
+          "They can be effective for narrow goals. Multi-causal concerns, such as uneven tone, tend to respond better to formulas that address several pathways at once."
+        ],
+        [
+          "Does a longer ingredient list mean a diluted formula?",
+          "Not when each ingredient is chosen for a role and used at a meaningful level. Design matters more than length."
+        ]
+      ],
+      "src": "<b>Sources:</b> Aṣṭāṅga Hṛdaya, Sūtra Sthāna 1.28 and 15."
+    },
+    {
+      "id": "ayurvedic-skincare-routine-morning-night",
+      "n": 5,
+      "cat": "Rituals",
+      "m": "6 min read",
+      "img": "ugc1",
+      "t": "Two Lives a Day",
+      "dek": "Dinacharya, the Sunrise Shield and the Lunar Ritual.",
+      "body": "<p>Your skin does not live one life. It lives two, every twenty-four hours. By day it is a frontier, facing light, heat, pollution and the dry breath of air-conditioning. By night it turns inward: repairing, clearing and rebuilding. Chronobiology now describes the circadian rhythms of skin cells in molecular detail. Ayurveda described the same rhythm in a different register, and built a practice around it: <b>Dinacharya</b>, the conduct of the day.</p> <h2>Sun and moon</h2> <p>In the Ayurvedic imagination, the day belongs to <em>Sūrya</em>, the sun, and to <em>agni</em>, the fire principle. Night belongs to <em>Chandra</em>, the moon, and to <em>soma</em>, its cool, restorative nectar. Each sets a different task for the skin. By day the priority is <b>rakṣaṇa</b>, protection: cooling an excitable Bhrājaka Pitta, holding moisture in and defending against light. By night it becomes <b>prasādana</b>, purification, and <b>poṣaṇa</b>, deep nourishment.</p> <div class=\"pull\">Morning skincare is a shield. Evening skincare is a meal.</div> <h2>Prātaḥkāla Caryā: the Sunrise Shield</h2> <p>The morning ritual should be brief, cool and protective. Cleanse lightly, with lukewarm water and something mild. The skin needs refreshing, not stripping. Mist, so the surface is damp and receptive; Rice Milk Spray serves well here. Then press in a clarifying, cooling serum. Oja Timeless Aura is designed for exactly this hour, its botanicals chosen for daytime evenness. Finish with sunscreen, which is, in Ayurvedic terms, <em>rakṣaṇa</em> in its most literal modern form.</p> <h2>Rātri Caryā: the Lunar Ritual</h2> <p>The evening ritual is slower, and should be. Cleanse thoroughly, to release the residue of the day. Mist again. Then warm three or four drops of Oja Midnight Bloom between your palms, press them to the face and massage in slow upward strokes for a minute or more. This is <b>Mukha Abhyanga</b>, classical facial massage, and it changes the act of application into something closer to attention. Then sleep, which is when deep nourishment does its work.</p> <h2>The case for night-time renewal</h2> <p>The classical texts describe three related actions by which the skin’s surface is cleared. <b>Chhedana</b> is a scraping or cutting action, loosening the cellular “cement” that binds dead cells; gentle fruit acids perform it today. <b>Bhedana</b> is a piercing action that breaks through congestion in the pores. <b>Śodhana</b> is purification: sweeping away accumulated metabolic debris, the tradition’s <em>mala</em>.</p> <p>The question is <em>when</em>. By day, skin is held in a state of heat and defence, and scraping it under the sun invites irritation and light-sensitivity. Night, under the cooling influence of soma, is the natural window for Śodhana. Keep exfoliation for the evening, two or three times a week at most, and never on skin that is already inflamed. Sometimes the most effective thing a routine can do is to know when to wait.</p> <h2>Ritual over routine</h2> <p>A routine is a sequence. A ritual is a sequence performed with attention. The difference is a few unhurried minutes, warm palms and slow breath. Ayurveda would say it calms the mind as much as the skin, and the skin is not indifferent to the mind.</p>",
+      "faq": [
+        [
+          "What is Dinacharya?",
+          "Ayurveda’s daily regimen. For skin, it means protection by day and purification and nourishment by night."
+        ],
+        [
+          "Is it better to exfoliate at night?",
+          "Generally, yes. Evening exfoliation avoids exposing freshly renewed skin to sunlight and heat."
+        ],
+        [
+          "How long should facial massage last?",
+          "One to five minutes of gentle, upward strokes with a nourishing serum is sufficient."
+        ]
+      ],
+      "src": ""
+    },
+    {
+      "id": "vata-pitta-kapha-skin-type",
+      "n": 6,
+      "cat": "Ayurveda 101",
+      "m": "6 min read",
+      "img": "ugc4",
+      "t": "The Constitution of Skin",
+      "dek": "Prakriti, and the personal logic beneath every routine.",
+      "body": "<p>Modern skincare classifies skin: dry, oily, combination, sensitive. Ayurveda classifies people. Its central diagnostic idea is <b>Prakriti</b>, the constitution each of us is born with, a particular proportion of the three doshas: Vāta, Pitta and Kapha. Skin tends to express that proportion faithfully. This is why the product a friend swears by can leave you tight, flushed or congested. It was not wrong, just written for a different constitution.</p> <h2>Vāta: air and space</h2> <p>Vāta brings the qualities of air and space: dryness, lightness, coolness and movement. Vāta-dominant skin tends to be fine and thin, dry to the touch, quick to show fine dehydration lines, and easily roughened by wind and cold. What it asks for is <em>snigdhatā</em>, unctuousness. Cleanse gently, without harsh foam. Choose nourishing, lipid-rich layers, and at night take time over a slow massage. Shatavari, which the classical texts describe as heavy, cooling and unctuous, is a natural ally. Oja Midnight Bloom, built on it, is the obvious companion. Avoid over-exfoliation and strongly astringent products, which only deepen Vāta’s dryness.</p> <h2>Pitta: fire and water</h2> <p>Pitta brings heat, sharpness and intensity. Pitta-dominant skin runs warm, flushes easily, reacts to sun, heat and spice, and is prone to uneven pigmentation. Its Bhrājaka Pitta is quick to overheat. What it asks for is cooling. Use a cool cleanse; rose water and vetiver are classical favourites. Keep a chilled mist close, and choose a light, soothing serum. Clarifying actives are often best applied in the evening, away from light and heat. Patch-test warming herbs such as turmeric and Tulsi, and avoid hot water and aggressive daytime exfoliation.</p> <div class=\"pull\">A product is never simply “good” or “bad”. It is fitting, or it is not.</div> <h2>Kapha: water and earth</h2> <p>Kapha brings heaviness, stability and moisture. Kapha-dominant skin is often thick, smooth and resilient, and slow to show age. But it is prone to oiliness, congestion, enlarged-looking pores and a dullness born of stagnation. What it asks for is lightness and clearing. Use a classical dry-powder scrub (<em>udvartana</em>) a few times a week, an astringent toner, and light, oil-free textures. Gentle evening clearing keeps the skin’s micro-channels (<em>srotas</em>) open, a process the texts call <em>srotoshodhana</em>. Heavy creams and occlusive oils will rarely serve this skin.</p> <h2>Constitution and condition</h2> <p>Few people are a single dosha. Most are a combination: Pitta-Vāta skin that is both reactive and dry, or Kapha-Pitta skin that is oily and inclined to flush. Ayurveda also distinguishes Prakriti, the constitution you were born with, from <em>vikṛti</em>, your present state, which shifts with season, stress, sleep and age. The wise approach is to read your skin as it is today, not as a fixed label, and when in doubt, to choose balance: cooling but not drying, nourishing but not heavy.</p> <table class=\"t\"> <tr><th>What you notice</th><th>Likely tendency</th><th>Where to begin</th></tr> <tr><td>Tightness, flaking, fine lines</td><td>Vāta</td><td>Oja Midnight Bloom with Rice Milk Spray</td></tr> <tr><td>Warmth, redness, uneven tone</td><td>Pitta</td><td>Chilled Rice Milk Spray with Oja Timeless Aura</td></tr> <tr><td>Oiliness, congestion, dullness</td><td>Kapha</td><td>Rice Milk Spray with Oja Timeless Aura, in light layers</td></tr> </table>",
+      "faq": [
+        [
+          "How can I tell my Ayurvedic skin type?",
+          "Observe your skin over time. Persistent dryness suggests Vāta, warmth and reactivity suggest Pitta, and oiliness and congestion suggest Kapha. A qualified Vaidya can assess your full constitution."
+        ],
+        [
+          "Can my skin type change?",
+          "Your constitution (Prakriti) is lifelong, but your present state (vikṛti) changes with season, age and lifestyle, and your routine should follow it."
+        ]
+      ],
+      "src": ""
+    },
+    {
+      "id": "ritucharya-seasonal-skincare-india",
+      "n": 7,
+      "cat": "Rituals",
+      "m": "6 min read",
+      "img": "wisdom",
+      "t": "Six Seasons, One Skin",
+      "dek": "Ṛtucaryā, and the art of anticipating change.",
+      "body": "<p>Western skincare tends to plan in four seasons, if it plans seasonally at all. The subcontinent has always counted six: late winter, spring, summer, monsoon, autumn and early winter. Anyone who has lived through a Delhi December and then a Kolkata July knows the skin feels each one distinctly. Ayurveda’s seasonal practice, <b>Ṛtucaryā</b>, adapts daily conduct to the turning year, on the understanding that the doshas themselves rise and recede with the weather.</p> <h2>The grammar of change</h2> <p>The texts describe a three-part movement for each dosha. First it <b>accumulates</b> quietly (<em>chaya</em>), then it <b>aggravates</b> and becomes visible (<em>prakopa</em>), and finally it <b>subsides</b> (<em>praśama</em>). The elegance of the model lies in its foresight. The most skilful time to address an imbalance is before it shows. Seasonal skincare, rightly practised, is not reactive but anticipatory.</p> <h2>Late winter into spring: Śiśira and Vasanta</h2> <p>The cold leaves its dryness. Then, as spring warms, Kapha begins to move and skin can feel heavy, sluggish and dull. The task is to nourish and renew. Use unctuous, cooling layers built on Shatavari to repair winter’s dryness. As spring settles in, reintroduce gentle evening renewal to lift the tired surface. Oja Midnight Bloom anchors this part of the year.</p> <h2>Summer into autumn: Grīṣma and Śarad</h2> <p>Heat, sweat, sun and water loss. Pitta reaches its height, and with it come flushing, sensitivity and the deepening of uneven tone. The task is to cool and protect: śīta, cooling, botanicals such as aloe, clarifying actives for evenness, and sunscreen without exception. Oja Timeless Aura leads by day, with Rice Milk Spray kept in the refrigerator. A chilled mist is the simplest, most effective way to calm an overheated skin.</p> <div class=\"pull\">The most skilful time to address an imbalance is before it shows.</div> <h2>Monsoon into early winter: Varṣā and Hemanta</h2> <p>The rains bring humidity, congestion and the breakouts that come with them. Then, as the air turns, dryness returns. The body’s fire and Vāta are both unsettled. The task is to purify and rebuild. During the rains, choose light, non-greasy textures and purifying botanicals such as Tulsi (patch-test first). As winter approaches, turn to barrier-strengthening centella. It is in the monsoon, above all, that heavy oils feel most mistaken and aqueous formulas most at home.</p> <table class=\"t\"> <tr><th>Season</th><th>Tendency</th><th>Emphasis</th><th>Lead</th></tr> <tr><td>Śiśira → Vasanta</td><td>Dryness, then Kapha</td><td>Nourish, renew</td><td>Midnight Bloom</td></tr> <tr><td>Grīṣma → Śarad</td><td>Pitta; water loss</td><td>Cool, protect</td><td>Timeless Aura; chilled Rice Milk</td></tr> <tr><td>Varṣā → Hemanta</td><td>Vāta and fire unsettled</td><td>Purify, rebuild</td><td>Rice Milk; Midnight Bloom</td></tr> </table>",
+      "faq": [
+        [
+          "What are the six Ayurvedic seasons?",
+          "Śiśira (late winter), Vasanta (spring), Grīṣma (summer), Varṣā (monsoon), Śarad (autumn) and Hemanta (early winter)."
+        ],
+        [
+          "How should I change my skincare for the monsoon?",
+          "Favour light, non-greasy hydration, gentle purification and barrier support, and set heavy oils aside until the air dries."
+        ]
+      ],
+      "src": ""
+    },
+    {
+      "id": "njavara-rice-water-for-skin",
+      "n": 8,
+      "cat": "Ingredients",
+      "m": "7 min read",
+      "img": "ugc2",
+      "t": "The Grain of Kings",
+      "dek": "Njavara, Njavarakizhi, and the classical science of fermentation.",
+      "body": "<p>Rice water reached global beauty culture by way of Seoul and Tokyo, and was welcomed as a discovery. In Kerala it was never a discovery. For centuries, in the treatment rooms of the region’s Ayurvedic houses, a particular rice was cooked in milk and herbal decoction, tied into cloth, and pressed warm and rhythmic over the body. The rice is <b>Njavara</b>. The treatment is <b>Njavarakizhi</b>. It is one of the more beautiful things the tradition has preserved.</p> <h2>Not all rice is the same rice</h2> <p>Classical literature speaks of <em>ṣaṣṭika śāli</em>, “sixty-day rice”, a broad name for varieties that ripen in about two months. Njavara is something more particular: an endemic medicinal rice of Kerala, with a phytochemical signature of its own. It is rich in bio-available proteins, phenolic compounds and natural lipids, the elements that make it especially nourishing to the skin barrier. The distinction matters, and it is easily lost. A generic rice extract and authentic Kerala Njavara are not the same ingredient, any more than table wine and a named vintage are the same drink.</p> <h2>What the text promises</h2> <p>The scriptural foundation for applying rice to the skin lies in the <b>Aṣṭāṅga Hṛdaya</b> (Sūtra Sthāna 17.1–3). It describes rice cooked with milk and a decoction of <em>Bala</em> root (Sida cordifolia), formed into a bolus and used to foment the skin. This is the technique the tradition calls <em>piṇḍa sveda</em>. The text then names its effects with a precision any formulator would envy. The skin becomes <b>snigdhā</b>, supple and moisturised; <b>sthirā</b>, firm and dense; <b>sukumārā</b>, soft and youthful; and <b>kānti-prasāditā</b>, luminously clear.</p> <div class=\"pull\">Supple, firm, soft, luminous: four words, written centuries ago, that read like a modern product brief.</div> <h2>Fermentation is classical</h2> <p>It is tempting to see fermented skincare as an import into Ayurveda. It is not. The tradition has its own pharmacy of fermentation, <b>Sandhāna Kalpanā</b>, and its own fermented grain liquids. <em>Dhānyāmla</em> is a fermented liquid of medicinal grains. <em>Kāñjī</em> is a sour, naturally fermented rice-gruel water. Both are prescribed externally, poured over the skin or applied to it, to cool heat, quiet burning and itching, and cleanse.</p> <p>Fermentation also transforms the substance in Ayurvedic terms. Raw rice is <em>guru</em>, heavy, and <em>picchila</em>, sticky. Fermented, it becomes <em>laghu</em>, light; <em>sūkṣma</em>, subtle and penetrating; and <em>apicchila</em>, free of stickiness. Translated into the sensory language of skincare, it absorbs instantly and leaves no tacky residue. The texture of a good toner was, in effect, described before the toner existed.</p> <h2>Choosing the grain</h2> <table class=\"t\"> <tr><th>Rice</th><th>What it offers</th></tr> <tr><td>Generic or Korean rice ferment</td><td>Pleasant surface conditioning from amino acids; little classical grounding.</td></tr> <tr><td>Rakta Śāli (red rice)</td><td>Esteemed in Charaka as an elite grain; its red pigments are associated with clarity and radiance.</td></tr> <tr><td>Kerala Njavara</td><td>Lipids, vitamin E and proteins associated with plumpness, density and moisture recovery, in the lineage of Njavarakizhi.</td></tr> </table> <h2>In a bottle</h2> <p>Rice Milk Spray is built on fermented Kerala Njavara. It is paired with barrier lipids, liposomal centella and a measured touch of complexion-clarifying botanicals, so that one fine, milky mist addresses all four classical pillars of skin: nourishment (<em>poṣaṇa</em>), a moisture-holding shield (<em>snigdhatā</em>), softness (<em>mṛdutā</em>) and radiance (<em>prabhā</em>). Use it after cleansing, beneath a serum, or over make-up whenever the skin asks for water.</p>",
+      "faq": [
+        [
+          "Is fermented rice water good for the face?",
+          "Fermented rice water can hydrate, soften and help skin look more luminous. Fermentation also makes it lighter and less sticky than plain rice water."
+        ],
+        [
+          "What is Njavarakizhi?",
+          "A classical Kerala therapy in which Njavara rice, cooked in milk and Bala decoction, is applied to the skin as a warm bolus."
+        ],
+        [
+          "Is homemade rice water equivalent?",
+          "Not quite. A cosmetic ferment is standardised, preserved and microbiologically tested. Homemade preparations vary widely and spoil quickly."
+        ]
+      ],
+      "src": "<b>Sources:</b> Aṣṭāṅga Hṛdaya, Sūtra Sthāna 17.1–3; the classical Sandhāna Kalpanā tradition (Dhānyāmla, Kāñjī). Confirm Njavara sourcing certification before publishing any GI-tag claim."
+    },
+    {
+      "id": "saffron-turmeric-eladi-even-skin-tone",
+      "n": 9,
+      "cat": "Ingredients",
+      "m": "7 min read",
+      "img": "j2",
+      "t": "Saffron, Turmeric and the Eladi Lineage",
+      "dek": "Complexion herbs, read without the distortion of fairness.",
+      "body": "<p>Few plants carry as much cultural weight in India as turmeric and saffron. One is smeared, gold and laughing, across faces on the eve of a wedding. The other is weighed by the strand and folded into milk and memory. Both are classical complexion herbs. Both have also been conscripted, in recent decades, into a story about fairness that their own texts never told. It is worth reading them again, closely.</p> <h2>Turmeric: clarity, not erasure</h2> <p>The <b>Bhāvaprakāśa Nighaṇṭu</b> is a sixteenth-century materia medica attributed to Bhāvamiśra, and one of the most consulted lexicons of Ayurvedic plants. It describes Haridrā, turmeric, in a single dense line.</p> <div class=\"verse avoid\"> <p class=\"tr\">“Haridrā is pungent and bitter, dry and heating, and settles Kapha and Pitta. It is varṇyā, beneficial to complexion, and removes the faults of the skin.” Bhāvaprakāśa Nighaṇṭu, Haritakyādi Varga 197</p> </div> <p>The key word is <b>varṇyā</b>, beneficial to complexion. As blog 02 argues, this is a language of clarity and evenness, not of changing one’s colour. Turmeric is traditionally used to restore a clear, even-toned glow and to address blemishes. That is all, and it is plenty.</p> <p>Turmeric presents two practical problems. It stains, and it is <em>uṣṇa</em>, a warming herb. The modern answer to the first is <b>tetrahydrocurcumin</b>, a colourless, stable form of turmeric’s principal compound. It retains the clarifying intent and leaves the yellow behind. The answer to the second is caution: because turmeric is warming, we recommend a 24-hour patch test on the inner elbow before facial use, particularly for sensitive skin.</p> <h2>Saffron: the bringer of light</h2> <p>Saffron, <em>kumkuma</em>, is the classical <b>prabhā-vardhaka</b>, the enhancer of radiance. It is traditionally used to restore luminosity to skin that looks grey, flat or fatigued. In formulation it performs a second, quieter service. Potent herbal extracts are often a deep, muddy brown, which Ayurveda reads as <em>vīrya lakṣaṇa</em>, the visible signature of potency. A small measure of saffron turns that brown into a warm golden-honey colour. Rather than bleaching away the evidence of strength, it makes the evidence beautiful.</p> <div class=\"pull\">Rather than bleaching away the evidence of strength, saffron makes the evidence beautiful.</div> <h2>The Eladi lineage</h2> <p>The <b>Eladi group</b>, described in the Aṣṭāṅga Hṛdaya (Sūtra Sthāna 15), is associated with restoring a clear complexion (<em>varṇa-prasādana</em>) and soothing itch and irritation. It gives its name to the well-known Eladi oil. From this lineage, ten herbs were selected for Oja Timeless Aura, each screened to work within a water-light base. Among them:</p> <ul> <li><b>Kumkuma</b> (saffron), for luminosity and the lifting of a grey undertone.</li> <li><b>Nāgakeshara</b> (Mesua ferrea), traditionally used for heat-related darkening.</li> <li><b>Jātiphala</b> (nutmeg), traditionally used for marks and the patchiness the texts call <em>vyaṅga</em>.</li> <li><b>Priyaṅgu</b> (Callicarpa macrophylla), to cool flushing and redness.</li> <li><b>Sūkṣma elā</b> (green cardamom), traditionally said to clear the skin’s micro-channels and aid absorption.</li> </ul> <h2>A note on conscience</h2> <p>One substitution deserves mention. The classical herb <em>kuṣṭha</em> (Saussurea costus) is now endangered and its trade restricted. In its place we use <b>Pushkaramoola</b> (Inula racemosa), recognised in the Bhāvaprakāśa with a closely matching profile. The tradition itself anticipates such substitutions, through the principle of <em>pratinidhi dravya</em>, the acceptable substitute. Responsible Ayurveda includes the survival of the plants it depends upon.</p>",
+      "faq": [
+        [
+          "Does turmeric lighten the skin?",
+          "No. Classically it is varṇya: it supports clarity and an even tone without altering one’s natural colour."
+        ],
+        [
+          "Is saffron good for dull skin?",
+          "Saffron is the traditional radiance-enhancer, used to restore luminosity to tired-looking skin."
+        ],
+        [
+          "Is an Eladi serum the same as Eladi oil?",
+          "No. Classical Eladi oil is prepared by a traditional oil-cooking process. An Eladi-inspired serum draws on herbs of the same group in a modern, water-based form."
+        ]
+      ],
+      "src": "<b>Sources:</b> Bhāvaprakāśa Nighaṇṭu, Haritakyādi Varga 197 (Haridrā) and 135 (Pushkaramoola); Aṣṭāṅga Hṛdaya, Sūtra Sthāna 15 (Eladi group)."
+    },
+    {
+      "id": "shatavari-centella-skin-longevity",
+      "n": 10,
+      "cat": "Ingredients",
+      "m": "7 min read",
+      "img": "ugc5",
+      "t": "On Staying",
+      "dek": "Vayaḥsthāpana, Shatavari, Centella, and a more honest idea of time.",
+      "body": "<p>The vocabulary of modern beauty is, at heart, a vocabulary of war. Ageing is to be fought, lines erased, time reversed. Ayurveda proposes something quieter, and, on reflection, more dignified. Its word is <b>vayaḥsthāpana</b>, from <em>vayas</em>, age or the span of life, and <em>sthāpana</em>, to establish or hold steady. It does not promise to undo time. It promises to help the body, and the skin, stay well within it.</p> <h2>Charaka’s ten</h2> <p>The Charaka Saṃhitā organises its pharmacy into groups of ten herbs by shared action. These are the <em>mahākaṣāya</em>. Among them is the <b>Vayaḥsthāpana Mahākaṣāya</b> (Sūtra Sthāna 4): ten herbs that sustain youthfulness. They include <em>amṛtā</em> (guduchi), <em>āmalakī</em> (amla), <em>śatāvarī</em> and <em>maṇḍūkaparṇī</em>. In skin terms, the tradition understood age-stabilisation as structural: a reinforcement of the skin’s defensive grid, holding it firm against premature slackness, rather than a cosmetic sleight of hand.</p> <h2>Shatavari: the nourisher</h2> <div class=\"verse avoid\"> <p class=\"tr\">“Śatāvarī is heavy, cooling, bitter and sweet, a rasāyana; sweet-bitter, cooling in potency, and age-sustaining.” Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186</p> </div> <p><b>Shatavari</b> (Asparagus racemosus) is sweet and bitter in taste, cooling in potency, and <em>guru-snigdha</em>: heavy and unctuous in quality. It is named both a <b>rasāyana</b>, a rejuvenative that “feeds the root pathways”, and an age-sustainer. On the skin this translates into deep nourishment: plumpness returned to dehydrated surfaces, a bounce restored, and the dryness that Ayurveda attributes to Vāta, with its micro-cracking and fine lines, quietly neutralised. Shatavari also has a formulator’s virtue. Its unctuous, cooling nature balances more drying or clarifying herbs, which keeps a formula kind to every skin type.</p> <div class=\"pull\">Not reversing time, but holding steady within it.</div> <h2>Centella: the strengthener</h2> <p><b>Maṇḍūkaparṇī</b> (Centella asiatica) is known to contemporary beauty as <em>cica</em>, and to Charaka as a member of the same age-sustaining ten. It is cooling, bitter-sweet and classically associated with tissue repair, <em>vraṇaropaṇa</em>. It soothes, strengthens the barrier and supports renewal. Modern study focuses on its triterpenes, asiaticoside and madecassoside, and their role in calming the skin and supporting its collagen framework. In Oja Midnight Bloom, centella travels in liposomes, lipid vesicles that resemble the skin’s own membranes, so it can reach the deeper layers where structure resides.</p> <h2>The honest promise</h2> <p>We do not use the language of anti-ageing or wrinkle removal. It over-promises, and it misrepresents the tradition. What these herbs support is real and visible: skin that feels nourished and supple, fine dehydration lines that look softened and plumped, and a barrier resilient enough to stay comfortable through heat, cold and city air. Over months, that is what longevity looks like on a face. It is not the absence of time, but evidence of care.</p> <h2>How to use them well</h2> <p>Nourishment is best given at night, during the skin’s restorative phase, which is why Midnight Bloom is a Lunar Ritual. Pair it with a minute of upward facial massage, and with a hydrating mist beneath, so the nourishing layer has water to hold.</p>",
+      "faq": [
+        [
+          "What are the benefits of Shatavari for skin?",
+          "Shatavari is traditionally deeply nourishing and hydrating. It eases dryness and supports supple, resilient-feeling skin."
+        ],
+        [
+          "Is centella an Ayurvedic herb?",
+          "Yes. Centella is Maṇḍūkaparṇī, listed among Charaka’s ten age-sustaining herbs."
+        ],
+        [
+          "What does vayaḥsthāpana mean?",
+          "Age-sustaining or age-stabilising: helping the skin stay firm and resilient, rather than claiming to reverse time."
+        ]
+      ],
+      "src": "<b>Sources:</b> Charaka Saṃhitā, Sūtra Sthāna 4 (Vayaḥsthāpana Mahākaṣāya); Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186."
+    }
+  ],
+  "CONC": [
+    [
+      "Dullness",
+      "For dullness",
+      "Bring back your glow",
+      "Timeless Aura brightens by day. A mist of Rice Milk keeps skin plump, so light reflects evenly.",
+      [
+        "aura",
+        "rice"
+      ]
+    ],
+    [
+      "Dark spots & uneven tone",
+      "For dark spots & uneven tone",
+      "Even it out, gently",
+      "Classical <i>Varṇya</i> herbs cool the skin’s local heat, which Ayurveda links to blotchiness. Aura works by day and Bloom by night.",
+      [
+        "aura",
+        "bloom"
+      ]
+    ],
+    [
+      "Fine lines",
+      "For fine lines",
+      "Soften the look of lines",
+      "Midnight Bloom feeds skin overnight with <i>Vayaḥsthāpana</i> (age-sustaining) botanicals. Rice Milk keeps it cushioned all day.",
+      [
+        "bloom",
+        "rice"
+      ]
+    ],
+    [
+      "Dehydration",
+      "For dehydration",
+      "Drink it in",
+      "Fermented Njavara rice and a ceramide complex help skin hold its water. Aura seals in the glow.",
+      [
+        "rice",
+        "aura"
+      ]
+    ],
+    [
+      "Rough texture",
+      "For rough texture",
+      "Smooth the canvas",
+      "<i>Kānti</i> is the classical word for a smooth, even canvas. Aura refines by day, and Bloom renews by night.",
+      [
+        "aura",
+        "bloom"
+      ]
+    ],
+    [
+      "Tightness & sensitivity",
+      "For tightness & sensitivity",
+      "Calm and comfort",
+      "Rice Milk soothes on contact. Bloom’s Shatavari and centella restore the barrier overnight.",
+      [
+        "rice",
+        "bloom"
+      ]
+    ]
+  ],
+  "CONC_ED": {
+    "Dullness": "Dullness is lost <i>Prabhā</i>, the light your skin reflects. It isn’t about colour. We restore the glow by cooling and clarifying, never by bleaching.",
+    "Dark spots & uneven tone": "Ayurveda links blotchiness to excess local heat. Classical <i>Varṇya</i> herbs help even-toned radiance return, on every skin tone.",
+    "Fine lines": "<i>Vayaḥsthāpana</i>, Charaka’s age-sustaining group, helps skin stay resilient. It works by softening the look of fine lines, not by “reversing” time.",
+    "Dehydration": "Tight skin needs water held in the right place. Fermented rice and barrier lipids help it stay plump all day.",
+    "Rough texture": "<i>Kānti</i> is a smooth, even canvas. Gentle renewal by night, refinement by day.",
+    "Tightness & sensitivity": "Cooling, unctuous botanicals such as Shatavari and centella calm the skin and rebuild its comfort."
+  },
+  "STEPTXT": {
+    "aura": "Morning: 2–3 pumps on clean, damp skin.",
+    "bloom": "Night: 3–4 drops pressed in as your last step.",
+    "rice": "Mist over face whenever skin feels tight."
+  },
+  "PDESC": {
+    "aura": "Ayurveda, without the oiliness. The glow of an oil, the lightness of water.",
+    "bloom": "Repair while you sleep. Wake up to skin that looks like yours, only brighter.",
+    "rice": "A fine veil of hydration for whenever skin feels tight."
+  },
+  "PTAG": {
+    "aura": "AM",
+    "bloom": "PM",
+    "rice": "Anytime"
+  },
+  "HMETA": {
+    "aura": [
+      "Brightening",
+      "Morning"
+    ],
+    "bloom": [
+      "Night repair",
+      "Evening"
+    ],
+    "rice": [
+      "Hydrating mist",
+      "Anytime"
+    ]
+  },
+  "GLOSS": [
+    [
+      "Ojas",
+      "The body’s vital essence: the inner glow of health."
+    ],
+    [
+      "Bhrājaka Pitta",
+      "The skin’s own metabolic fire. It governs glow, temperature and the absorption of what you apply."
+    ],
+    [
+      "Varṇa · Kānti · Prabhā",
+      "Even tone · a smooth canvas · radiance, the light your skin reflects."
+    ],
+    [
+      "Varṇya",
+      "Complexion-promoting: improves clarity and even tone, never whitening."
+    ],
+    [
+      "Rasāyana",
+      "Rejuvenation: deep nourishment that feeds the skin’s root layers."
+    ],
+    [
+      "Vayaḥsthāpana",
+      "Age-sustaining: helps skin stay firm and resilient."
+    ],
+    [
+      "Tvacya",
+      "Skin-enriching: good for the skin."
+    ],
+    [
+      "Śīta · Uṣṇa",
+      "Cooling · heating potency of a herb."
+    ],
+    [
+      "Snigdha · Rūkṣa",
+      "Unctuous and moisturising · dry."
+    ],
+    [
+      "Srotas",
+      "The skin’s micro-channels for nourishment and waste."
+    ],
+    [
+      "Dinacharya · Ṛtucaryā",
+      "The daily routine · the seasonal routine."
+    ],
+    [
+      "Sapta Twacha",
+      "The seven layers of skin in classical anatomy."
+    ],
+    [
+      "Sandhāna Kalpanā",
+      "Ayurvedic fermentation pharmacy."
+    ],
+    [
+      "Mukha Abhyanga",
+      "Facial massage."
+    ],
+    [
+      "Prakriti",
+      "Your natural constitution: Vāta, Pitta or Kapha."
+    ]
+  ],
+  "ART_PROD": {
+    "1": "aura",
+    "2": "aura",
+    "3": "aura",
+    "4": "aura",
+    "5": "bloom",
+    "6": "bloom",
+    "7": "rice",
+    "8": "rice",
+    "9": "aura",
+    "10": "bloom"
+  },
+  "POL": {
+    "shipping": [
+      "Shipping",
+      [
+        "[Dispatch timelines to be confirmed.]",
+        "Shipping is free on orders above ₹[X]. Cash on delivery is available on most pincodes across India.",
+        "Orders usually arrive in [X–X] working days. You’ll get tracking by SMS and email."
+      ]
+    ],
+    "returns": [
+      "Returns",
+      [
+        "[Returns window and conditions (unopened products) to be confirmed by legal.]",
+        "[Damaged-in-transit process to be confirmed.]",
+        "[Refund timelines to be confirmed.]"
+      ]
+    ],
+    "privacy": [
+      "Privacy",
+      [
+        "We collect only what we need to fulfil your order and, if you agree, to send you emails. We never sell your data.",
+        "Payments are handled by a PCI-DSS compliant gateway. We do not see or store card details.",
+        "You can ask us to export or delete your data at any time by writing to hello@ojasnoor.com."
+      ]
+    ],
+    "terms": [
+      "Terms of sale",
+      [
+        "Prices are in Indian rupees and include all taxes.",
+        "[Order cancellation terms to be confirmed.] Governed by the laws of India. Seller: VedaLumè Private Limited.",
+        "[Full terms to be supplied by the legal team.]"
+      ]
+    ]
+  },
+  "TQ": [
+    [
+      "“My skin looks like me, just brighter, calmer, healthier.”",
+      "[Customer name, City]"
+    ],
+    [
+      "“[Verified customer quote 2]”",
+      "[Customer name, City]"
+    ],
+    [
+      "“[Verified customer quote 3]”",
+      "[Customer name, City]"
+    ]
+  ]
+}

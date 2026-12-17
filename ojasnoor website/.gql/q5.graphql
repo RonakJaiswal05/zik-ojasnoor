@@ -1,0 +1,11 @@
+mutation {
+  c0: pageCreate(page: { title: "The Grain of Kings", handle: "journal-njavara-rice-water-for-skin", templateSuffix: "journal-njavara-rice-water-for-skin", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c1: pageCreate(page: { title: "Saffron, Turmeric and the Eladi Lineage", handle: "journal-saffron-turmeric-eladi-even-skin-tone", templateSuffix: "journal-saffron-turmeric-eladi-even-skin-tone", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c2: pageCreate(page: { title: "On Staying", handle: "journal-shatavari-centella-skin-longevity", templateSuffix: "journal-shatavari-centella-skin-longevity", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+}

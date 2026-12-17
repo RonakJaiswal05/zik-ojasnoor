@@ -1,0 +1,7 @@
+./gen.sh rajasthan-palace-v4 rajasthan-palace-v4.txt reference/models/faces/ritu-1.jpg reference/models/faces/ritu-2.jpg reference/set-location/sets/rajasthan-palace/rajasthan-palace-01.jpeg shoot/aura-1.jpg
+./gen.sh rajasthan-palace-v1 rajasthan-palace-v1.txt reference/set-location/sets/rajasthan-palace/rajasthan-palace-01.jpeg reference/set-location/sets/rajasthan-palace/rajasthan-palace-02.jpeg shoot/aura-1.jpg shoot/aura-2.jpg
+./gen.sh rajasthan-palace-v2 rajasthan-palace-v2.txt reference/set-location/sets/rajasthan-palace/rajasthan-palace-03.jpeg reference/set-location/sets/rajasthan-palace/rajasthan-palace-04.jpeg shoot/aura-1.jpg shoot/aura-3.jpg
+./gen.sh village-kitchen-v1 village-kitchen-v1.txt reference/set-location/sets/village-kitchen/village-kitchen-01.jpeg reference/set-location/sets/village-kitchen/village-kitchen-02.jpeg shoot/aura-1.jpg shoot/aura-2.jpg
+./gen.sh crater-lake-v1 crater-lake-v1.txt reference/set-location/sets/crater-lake/crater-lake-01.jpeg reference/set-location/sets/crater-lake/crater-lake-02.jpeg shoot/bloom-1.jpg shoot/bloom-2.jpg
+./gen.sh turkish-carpet-v1 turkish-carpet-v1b.txt reference/set-location/sets/turkish-carpet/turkish-carpet-01.jpeg reference/set-location/sets/turkish-carpet/turkish-carpet-02.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg
+./gen.sh boho-pergola-v3 boho-pergola-v3b.txt reference/models/faces/shilpa-1.jpg reference/models/faces/shilpa-2.jpg reference/set-location/sets/boho-pergola/boho-pergola-01.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg

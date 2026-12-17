@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "journal-article",
+      "settings": {
+        "title": "The Water and the Oil",
+        "category": "The Science",
+        "read_time": "6 min read",
+        "dek": "On what makes skincare Ayurvedic, and why it was never only about oil.",
+        "image_asset": "",
+        "body": "<p>There is an image of Ayurveda that has become almost iconographic. Amber oil is warmed in a brass vessel and drawn slowly across the skin, its scent of sesame and turmeric thick in the air. It is a true image, and a beautiful one. It has also quietly become a definition. Somewhere along the way, “Ayurvedic” came to mean <em>oily</em>, and anyone whose skin rebels against heaviness, whether in Mumbai’s monsoon or Chennai’s April, concluded that the tradition simply wasn’t meant for them.</p> <p>That conclusion rests on a misreading. The classical texts never made oil the essence of Ayurvedic preparation. If anything, they placed it at one end of a much wider spectrum, and they put water close to the centre.</p> <h2>Five ways to prepare a plant</h2> <p>The <b>Charaka Saṃhitā</b> was compiled and redacted over several centuries around the turn of the common era, and it remains the foundational text of Ayurvedic medicine. In the fourth chapter of its opening section, the <em>Sūtra Sthāna</em>, it sets out what it calls <em>pañca-vidha kaṣāya kalpanā</em>: the five fundamental forms into which a medicinal plant may be prepared. They are <em>svarasa</em>, the juice pressed from the fresh plant; <em>kalka</em>, a fine paste; <em>kvātha</em> or <em>śṛta</em>, a decoction simmered in water; <em>śīta</em> or <em>hima</em>, a cold infusion; and <em>phāṇṭa</em>, a hot infusion steeped rather than reduced.</p> <p>Notice what is absent. There is no oil and no ghee. The foundational grammar of Ayurvedic pharmacy is the plant itself, as juice or paste, and the plant in water. Medicated oils (<em>taila</em>) and ghees belong to a later, more elaborate process called <em>sneha pāka</em>, in which herbs are cooked patiently into fat. That process is a secondary technology, built on top of the primary one.</p> <div class=\"pull\">Oil and water were never interchangeable in Ayurveda. They were given different work to do.</div> <h2>A division of labour</h2> <p>The tradition’s logic becomes clear when we ask what each medium was <em>for</em>. Heavy, unctuous preparations suit slow, deep binding into the tissues: the long massage, the nourishment of dry and depleted bodies, the settling of an agitated Vāta. Aqueous preparations were the classical instruments of <b>cooling</b>, of <b>rapid absorption at the surface</b>, and of <b>clarity of complexion</b>, which the texts call <em>varṇya</em>. Water carries the water-soluble fraction of a herb without coating the skin, so the pores stay unburdened and the surface can breathe.</p> <p>Read this way, the choice of vehicle is not a question of authenticity at all. It is a question of intention. A complexion goal served by a cooling herb in a water-based preparation is not a modern compromise of Ayurveda. It is one of its oldest and most precise expressions.</p> <h2>The climate argument</h2> <p>There is also a geographical reason to take this seriously. For much of the year, the subcontinent lives under heat and humidity: conditions Ayurveda associates with an aggravated Pitta, and with an overactive <em>Bhrājaka Pitta</em>, the metabolic fire seated in the skin. Layering occlusive oils over warm, congested skin works against the season. A cool, light, quickly absorbed preparation works with it. The texts’ insistence on fitting the remedy to time, place and person (<em>deśa</em>, <em>kāla</em>, <em>pātra</em>) leads naturally to water-light formulas for most Indian skin, for most of the year.</p> <h2>Where modern extraction fits</h2> <p>Critics sometimes argue that modern extraction, unlike a grandmother’s decoction, is somehow foreign to the tradition. But the classical concern was never the kitchen equipment. It was the preservation of a plant’s <em>vīrya</em>, its potency, and its <em>prabhāva</em>, the particular effect that makes it more than the sum of its chemistry. Gentle, low-temperature extraction protects exactly these, without the thermal degradation that prolonged boiling can cause. Delivery systems such as liposomes, which carry actives inward rather than leaving them on the surface, answer a question the classical physicians also asked: how a remedy reaches the tissue it is meant for.</p> <p>This is the reasoning behind OjasNoor’s formulas. They are aqueous by design, faithful to the classical preparations, and built for the climate most of our readers actually live in. Oja Timeless Aura is the clearest example. It offers the luminosity people once sought from a face oil, in a texture as light as water.</p> <h2>Oil, rightly placed</h2> <p>None of this is an argument against oil. Very dry skin, deep body work and the slow evening massage still benefit from richness. The tradition is not anti-oil; it is anti-mismatch. The cultivated skill of Ayurveda, its <em>yukti</em> or reasoned judgement, lies in matching the preparation to the person, the season and the purpose. That is a more demanding idea of authenticity than “it must be oily”, and a far more interesting one.</p>",
+        "sources": "<b>Sources:</b> Charaka Saṃhitā, Sūtra Sthāna 4.6 (pañca-vidha kaṣāya kalpanā).",
+        "banner_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B04-banner-aqueous-difference.png?v=1794209261"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "question": "Is water-based skincare genuinely Ayurvedic?",
+            "answer": "Yes. The Charaka Saṃhitā’s five foundational preparations are juices, pastes and water extractions. Water-based preparations are classically associated with cooling, surface absorption and complexion clarity."
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is Ayurvedic skincare suitable for oily or acne-prone skin?",
+            "answer": "Light, aqueous Ayurvedic formulas generally suit oily, combination and humidity-affected skin better than heavy oils, because they nourish without occlusion."
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "question": "Why do so many Ayurvedic products use oil, then?",
+            "answer": "Medicated oils (taila) are a celebrated classical technology for deep nourishment and massage. They are one tool among several, not the definition of the tradition."
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -1,0 +1,20 @@
+mutation {
+  c0: pageCreate(page: { title: "Tone, Canvas, Light", handle: "journal-varna-kanti-prabha-ayurveda-glowing-skin", templateSuffix: "journal-varna-kanti-prabha-ayurveda-glowing-skin", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c1: pageCreate(page: { title: "The Fire Within the Skin", handle: "journal-bhrajaka-pitta-seven-layers-of-skin", templateSuffix: "journal-bhrajaka-pitta-seven-layers-of-skin", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c2: pageCreate(page: { title: "The Orchestra, Not the Soloist", handle: "journal-ayurvedic-formulation-synergy", templateSuffix: "journal-ayurvedic-formulation-synergy", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c3: pageCreate(page: { title: "Two Lives a Day", handle: "journal-ayurvedic-skincare-routine-morning-night", templateSuffix: "journal-ayurvedic-skincare-routine-morning-night", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c4: pageCreate(page: { title: "The Constitution of Skin", handle: "journal-vata-pitta-kapha-skin-type", templateSuffix: "journal-vata-pitta-kapha-skin-type", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c5: pageCreate(page: { title: "Six Seasons, One Skin", handle: "journal-ritucharya-seasonal-skincare-india", templateSuffix: "journal-ritucharya-seasonal-skincare-india", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+}

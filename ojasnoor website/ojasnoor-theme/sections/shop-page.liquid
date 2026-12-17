@@ -1,0 +1,115 @@
+{%- comment -%}
+  Shop by concern. A tab bar filters the product grid client-side; each
+  product block lists the concerns it answers.
+{%- endcomment -%}
+{%- assign concerns = section.blocks | where: 'type', 'concern' -%}
+{%- assign items = section.blocks | where: 'type', 'item' -%}
+
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1 class="h1">{{ section.settings.heading }}</h1>
+    <p class="lead">{{ section.settings.intro }}</p>
+  </div>
+</section>
+
+<div class="fbar" data-shop-root="{{ section.id }}">
+  <div class="container fbar-in">
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-shop-tab="all">All rituals</button>
+      {%- for block in concerns -%}
+        <button role="tab" aria-selected="false" data-shop-tab="{{ block.settings.title | downcase | handle }}">{{ block.settings.title }}</button>
+      {%- endfor -%}
+    </div>
+    <span class="small hide-m" data-shop-count>{{ items.size }} products</span>
+  </div>
+</div>
+
+<section class="section" style="padding-top:48px">
+  <div class="container stack g32">
+    {%- for block in concerns -%}
+      <p class="body"
+         data-shop-blurb="{{ block.settings.title | downcase | handle }}" hidden>{{ block.settings.text }}</p>
+    {%- endfor -%}
+
+    <div class="grid3" data-shop-grid>
+      {%- for block in items -%}
+        <div data-shop-item data-concerns="{{ block.settings.concerns | downcase }}" {{ block.shopify_attributes }}>
+          {%- render 'product-card',
+                product: all_products[block.settings.product],
+                image: block.settings.image_asset,
+                title: block.settings.title,
+                subtitle: block.settings.subtitle,
+                price: block.settings.price,
+                url: block.settings.url,
+                tag: block.settings.tag,
+                eyebrow: block.settings.eyebrow -%}
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var bar = document.querySelector('[data-shop-root="{{ section.id }}"]');
+    if (!bar) return;
+
+    var items  = document.querySelectorAll('[data-shop-item]');
+    var blurbs = document.querySelectorAll('[data-shop-blurb]');
+    var count  = bar.querySelector('[data-shop-count]');
+
+    /* Concerns are matched on a handleised list so "Dark spots & uneven
+       tone" survives the round trip into a data attribute. */
+    function handleise(s) {
+      return s.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    }
+
+    bar.addEventListener('click', function (e) {
+      var tab = e.target.closest('[data-shop-tab]');
+      if (!tab) return;
+      var key = tab.dataset.shopTab;
+
+      bar.querySelectorAll('[data-shop-tab]').forEach(function (t) {
+        t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      });
+
+      var shown = 0;
+      items.forEach(function (item) {
+        var list = (item.dataset.concerns || '').split(',').map(function (c) { return handleise(c); });
+        var match = key === 'all' || list.indexOf(key) !== -1;
+        item.hidden = !match;
+        if (match) shown++;
+      });
+
+      blurbs.forEach(function (b) { b.hidden = b.dataset.shopBlurb !== key; });
+      if (count) count.textContent = shown + (shown === 1 ? ' product' : ' products');
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Shop page",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Find your ritual" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "What does your skin want today?" },
+    { "type": "textarea", "id": "intro", "label": "Intro" }
+  ],
+  "blocks": [
+    { "type": "concern", "name": "Concern tab", "settings": [
+      { "type": "text", "id": "title", "label": "Concern" },
+      { "type": "textarea", "id": "text", "label": "Editorial blurb" } ] },
+    { "type": "item", "name": "Product", "settings": [
+      { "type": "product", "id": "product", "label": "Shopify product (optional)" },
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "textarea", "id": "subtitle", "label": "Description" },
+      { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+      { "type": "text", "id": "tag", "label": "Corner tag" },
+      { "type": "text", "id": "price", "label": "Price text" },
+      { "type": "text", "id": "image_asset", "label": "Image asset filename" },
+      { "type": "text", "id": "concerns", "label": "Concerns", "info": "Comma separated" },
+      { "type": "url", "id": "url", "label": "Link" } ] }
+  ]
+}
+{% endschema %}

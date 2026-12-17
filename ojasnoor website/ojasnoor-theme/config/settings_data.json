@@ -1,0 +1,177 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "sections": {
+      "announcement-bar": {
+        "type": "announcement-bar",
+        "blocks": {
+          "message-1": {
+            "type": "message",
+            "settings": {
+              "text": "Clinically dosed"
+            }
+          },
+          "message-2": {
+            "type": "message",
+            "settings": {
+              "text": "Free shipping above the order threshold"
+            }
+          },
+          "message-3": {
+            "type": "message",
+            "settings": {
+              "text": "Light, made visible"
+            }
+          },
+          "message-4": {
+            "type": "message",
+            "settings": {
+              "text": "Cash on delivery across India"
+            }
+          },
+          "message-5": {
+            "type": "message",
+            "settings": {
+              "text": "Ayurvedic botanicals, aqueous delivery"
+            }
+          },
+          "message-6": {
+            "type": "message",
+            "settings": {
+              "text": "Aqueous Ayurveda"
+            }
+          }
+        },
+        "block_order": [
+          "message-1",
+          "message-2",
+          "message-3",
+          "message-4",
+          "message-5",
+          "message-6"
+        ],
+        "settings": {}
+      },
+      "header": {
+        "type": "header",
+        "blocks": {
+          "link-1": {
+            "type": "link",
+            "settings": {
+              "title": "Shop by Concern",
+              "url": "/pages/shop",
+              "opens_mega": true
+            }
+          },
+          "link-2": {
+            "type": "link",
+            "settings": {
+              "title": "Botanicals & Actives",
+              "url": "/pages/ingredients",
+              "opens_mega": false
+            }
+          },
+          "link-3": {
+            "type": "link",
+            "settings": {
+              "title": "Our Story",
+              "url": "/pages/story",
+              "opens_mega": false
+            }
+          },
+          "link-4": {
+            "type": "link",
+            "settings": {
+              "title": "Journal",
+              "url": "/pages/journal",
+              "opens_mega": false
+            }
+          },
+          "mega_column-1": {
+            "type": "mega_column",
+            "settings": {
+              "heading": "By product",
+              "links": "Oja Timeless Aura | /pages/pdp-aura\nOja Midnight Bloom | /pages/pdp-bloom\nShop all | /pages/shop"
+            }
+          },
+          "mega_column-2": {
+            "type": "mega_column",
+            "settings": {
+              "heading": "By concern",
+              "links": "Dullness | /pages/shop\nDark spots & uneven tone | /pages/shop\nFine lines | /pages/shop\nDehydration | /pages/shop\nRough texture | /pages/shop\nTightness & sensitivity | /pages/shop"
+            }
+          }
+        },
+        "block_order": [
+          "link-1",
+          "link-2",
+          "link-3",
+          "link-4",
+          "mega_column-1",
+          "mega_column-2"
+        ],
+        "settings": {
+          "cta_text": "Shop now",
+          "cta_url": "/pages/shop",
+          "feature_eyebrow": "Bestseller",
+          "feature_title": "Oja Timeless Aura",
+          "feature_text": "The glow of an oil, the lightness of water.",
+          "feature_image": "",
+          "feature_url": "/pages/pdp-aura"
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "blocks": {
+          "menu-1": {
+            "type": "menu",
+            "settings": {
+              "heading": "Shop",
+              "links": "Oja Timeless Aura | /pages/pdp-aura\nOja Midnight Bloom | /pages/pdp-bloom\nShop by Concern | /pages/shop"
+            }
+          },
+          "menu-2": {
+            "type": "menu",
+            "settings": {
+              "heading": "About",
+              "links": "Our Story | /pages/story\nBotanicals & Actives | /pages/ingredients\nThe Ritual | /pages/ritual\nJournal | /pages/journal\nGlossary | /pages/glossary"
+            }
+          },
+          "menu-3": {
+            "type": "menu",
+            "settings": {
+              "heading": "Help",
+              "links": "Contact | /pages/contact\nFAQ | /pages/faq\nShipping & Returns | /pages/policies\nTrack your order | /account\nPrivacy | /pages/policies\nTerms | /pages/policies"
+            }
+          }
+        },
+        "block_order": [
+          "menu-1",
+          "menu-2",
+          "menu-3"
+        ],
+        "settings": {
+          "newsletter_heading": "The OjasNoor Circle",
+          "newsletter_text": "Seasonal rituals, ingredient notes from the classical texts, and first word on new launches. One letter a month.",
+          "legal_line": "Skin’s natural light.",
+          "instagram": "https://instagram.com",
+          "facebook": "https://facebook.com",
+          "pinterest": "https://pinterest.com",
+          "youtube": "https://youtube.com"
+        }
+      },
+      "cart-drawer": {
+        "type": "cart-drawer",
+        "settings": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{%- comment -%}
+  How & when to use: three short clips per product, side by side.
+  Clips play muted on loop while on screen. Until a clip is added the tile
+  shows a placeholder with its label, so the layout is visible ahead of
+  the footage.
+{%- endcomment -%}
+<section class="section hw" id="hw-{{ section.id }}">
+  <div class="container">
+    <div class="hw-head">
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="hw-title">{{ section.settings.heading }}</h2>
+    </div>
+    <ul class="hw-grid" role="list">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign v = block.settings.video
+          assign has = false
+          if v != blank or block.settings.video_url != blank or block.settings.image != blank
+            assign has = true
+          endif
+        -%}
+        <li class="hw-item" {{ block.shopify_attributes }}>
+          <div class="hw-media{% unless has %} is-empty{% endunless %}">
+            {%- if v != blank -%}
+              {{ v | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'auto', image_size: '900x' }}
+            {%- elsif block.settings.video_url != blank -%}
+              <video src="{{ block.settings.video_url }}" autoplay muted loop playsinline preload="auto"></video>
+            {%- elsif block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 1200 | image_tag: widths: '500,800,1200', sizes: '(max-width: 760px) 80vw, 33vw', loading: 'lazy' }}
+            {%- else -%}
+              <span class="hw-slot">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+                <span>{{ block.settings.label | default: 'Clip' }}</span>
+              </span>
+            {%- endif -%}
+            {%- if block.settings.label != blank and has -%}<span class="hw-tag">{{ block.settings.label }}</span>{%- endif -%}
+          </div>
+          {%- if block.settings.title != blank or block.settings.text != blank -%}
+            <div class="hw-copy">
+              {%- if block.settings.title != blank -%}<h3 class="hw-h">{{ block.settings.title }}</h3>{%- endif -%}
+              {%- if block.settings.text != blank -%}<p class="hw-t">{{ block.settings.text }}</p>{%- endif -%}
+            </div>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+<script>
+(function () {
+  var root = document.getElementById('hw-{{ section.id }}');
+  if (!root || !('IntersectionObserver' in window)) return;
+  root.querySelectorAll('video').forEach(function (v) {
+    v.muted = true; v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  });
+  var io = new IntersectionObserver(function (en) {
+    en.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause();
+    });
+  }, { threshold: 0, rootMargin: '200px 0px' });
+  root.querySelectorAll('video').forEach(function (v) { v.muted = true; io.observe(v); });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "How & when to use",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The ritual" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "How & when to <em>use me</em>" }
+  ],
+  "blocks": [
+    {
+      "type": "clip",
+      "name": "Clip",
+      "settings": [
+        { "type": "video", "id": "video", "label": "Clip" },
+        { "type": "text", "id": "video_url", "label": "Or video file URL (.mp4)" },
+        { "type": "image_picker", "id": "image", "label": "Or still picture" },
+        { "type": "text", "id": "label", "label": "Tag on the clip", "info": "e.g. Step 1 · Morning" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "textarea", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "How & when to use",
+      "blocks": [
+        { "type": "clip", "settings": { "label": "How to apply" } },
+        { "type": "clip", "settings": { "label": "When to use" } },
+        { "type": "clip", "settings": { "label": "In your ritual" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

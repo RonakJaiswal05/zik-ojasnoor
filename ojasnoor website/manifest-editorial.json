@@ -1,0 +1,102 @@
+{
+  "banner 01": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-01.png?v=1794206620",
+    "file": "banner-01.png",
+    "id": "gid://shopify/MediaImage/35100412018865"
+  },
+  "banner 02": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-02.png?v=1794206630",
+    "file": "banner-02.png",
+    "id": "gid://shopify/MediaImage/35100413755569"
+  },
+  "banner 03": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-03.png?v=1794206640",
+    "file": "banner-03.png",
+    "id": "gid://shopify/MediaImage/35100415492273"
+  },
+  "banner 04": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-04.png?v=1794206651",
+    "file": "banner-04.png",
+    "id": "gid://shopify/MediaImage/35100416704689"
+  },
+  "banner 05": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-05.png?v=1794206661",
+    "file": "banner-05.png",
+    "id": "gid://shopify/MediaImage/35100418506929"
+  },
+  "banner 06": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-06.png?v=1794206671",
+    "file": "banner-06.png",
+    "id": "gid://shopify/MediaImage/35100420276401"
+  },
+  "banner 07": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-07.png?v=1794206681",
+    "file": "banner-07.png",
+    "id": "gid://shopify/MediaImage/35100422308017"
+  },
+  "banner 08": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-08.png?v=1794206692",
+    "file": "banner-08.png",
+    "id": "gid://shopify/MediaImage/35100423979185"
+  },
+  "banner 09": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-09.png?v=1794206703",
+    "file": "banner-09.png",
+    "id": "gid://shopify/MediaImage/35100425486513"
+  },
+  "banner 10": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-10.png?v=1794206714",
+    "file": "banner-10.png",
+    "id": "gid://shopify/MediaImage/35100427649201"
+  },
+  "banner 11": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-11.png?v=1794206723",
+    "file": "banner-11.png",
+    "id": "gid://shopify/MediaImage/35100429287601"
+  },
+  "cover 01": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-01.png?v=1794206734",
+    "file": "cover-01.png",
+    "id": "gid://shopify/MediaImage/35100430958769"
+  },
+  "cover 02": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-02.png?v=1794206747",
+    "file": "cover-02.png",
+    "id": "gid://shopify/MediaImage/35100433055921"
+  },
+  "cover 03": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-03.png?v=1794206758",
+    "file": "cover-03.png",
+    "id": "gid://shopify/MediaImage/35100434825393"
+  },
+  "cover 04": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-04.png?v=1794206768",
+    "file": "cover-04.png",
+    "id": "gid://shopify/MediaImage/35100436299953"
+  },
+  "cover 05": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-05.png?v=1794206778",
+    "file": "cover-05.png",
+    "id": "gid://shopify/MediaImage/35100438200497"
+  },
+  "cover 06": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-06.png?v=1794206788",
+    "file": "cover-06.png",
+    "id": "gid://shopify/MediaImage/35100439871665"
+  },
+  "cover 07": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-07.png?v=1794206798",
+    "file": "cover-07.png",
+    "id": "gid://shopify/MediaImage/35100441903281"
+  },
+  "cover 08": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-08.png?v=1794206808",
+    "file": "cover-08.png",
+    "id": "gid://shopify/MediaImage/35100444164273"
+  },
+  "cover 09": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/cover-09.png?v=1794206818",
+    "file": "cover-09.png",
+    "id": "gid://shopify/MediaImage/35100445704369"
+  }
+}

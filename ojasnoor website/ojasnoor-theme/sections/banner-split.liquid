@@ -1,0 +1,201 @@
+{%- comment -%}
+  Banner – Split + products. Photo or artwork on one half; on the other, a colour panel with the offer, up to three tiles and a button.
+  Revolves through its slides; rendering lives in snippets/banner-slides.
+{%- endcomment -%}
+{%- render 'banner-slides', section: section, style: 'split', default_align: 'right' -%}
+
+{% schema %}
+{
+  "name": "Banner – Split + products",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Change slides automatically",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "speed",
+      "label": "Seconds per slide",
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "unit": "s",
+      "default": 6
+    },
+    {
+      "type": "select",
+      "id": "height",
+      "label": "Height",
+      "options": [
+        {
+          "value": "wide",
+          "label": "Wide banner"
+        },
+        {
+          "value": "tall",
+          "label": "Tall"
+        },
+        {
+          "value": "screen",
+          "label": "Full screen"
+        }
+      ],
+      "default": "wide"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Accessible name",
+      "default": "Featured"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "text",
+          "id": "plan",
+          "label": "Planned for",
+          "info": "Team note, e.g. 'Weeks 47–48'. Not shown on the site."
+        },
+        {
+          "type": "select",
+          "id": "align",
+          "label": "Copy position",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "right",
+          "info": "Which side the panel sits on."
+        },
+        {
+          "type": "color",
+          "id": "bg",
+          "label": "Panel colour",
+          "default": "#F1E9E2"
+        },
+        {
+          "type": "header",
+          "content": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_pick",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_pick",
+          "label": "Mobile image (3:4)"
+        },
+        {
+          "type": "text",
+          "id": "image",
+          "label": "or image URL"
+        },
+        {
+          "type": "text",
+          "id": "image_mobile",
+          "label": "or mobile image URL"
+        },
+        {
+          "type": "header",
+          "content": "Copy"
+        },
+        {
+          "type": "text",
+          "id": "eyebrow",
+          "label": "Eyebrow"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "label": "Heading",
+          "info": "Italicise a word for the serif accent."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "cta",
+          "label": "Button text",
+          "default": "Discover"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Link"
+        },
+        {
+          "type": "header",
+          "content": "Tiles"
+        },
+        {
+          "type": "product_list",
+          "id": "products",
+          "label": "Products",
+          "limit": 3
+        },
+        {
+          "type": "text",
+          "id": "tile1_url",
+          "label": "or tile 1 image URL"
+        },
+        {
+          "type": "text",
+          "id": "tile1_name",
+          "label": "Tile 1 label"
+        },
+        {
+          "type": "text",
+          "id": "tile2_url",
+          "label": "Tile 2 image URL"
+        },
+        {
+          "type": "text",
+          "id": "tile2_name",
+          "label": "Tile 2 label"
+        },
+        {
+          "type": "text",
+          "id": "tile3_url",
+          "label": "Tile 3 image URL"
+        },
+        {
+          "type": "text",
+          "id": "tile3_name",
+          "label": "Tile 3 label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Banner – Split + products",
+      "blocks": [
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

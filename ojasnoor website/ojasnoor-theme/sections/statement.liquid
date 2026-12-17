@@ -1,0 +1,19 @@
+{%- comment -%} Centred statement with a hairline rule. {%- endcomment -%}
+<section class="why">
+  <div class="container stack g16" style="align-items:center;position:relative">
+    <h2 class="h2">{{ section.settings.heading }}</h2>
+    <span class="rule"></span>
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Statement",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Why choose between natural and effective?" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "We fused the two" }
+  ],
+  "presets": [{ "name": "Statement" }]
+}
+{% endschema %}

@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/45e76dbf-7eea-4fea-baa6-103908fa97d4/ojn26-aplus-bloom-1-ritual.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 aplus bloom 1 ritual"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

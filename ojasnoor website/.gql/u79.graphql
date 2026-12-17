@@ -1,0 +1,11 @@
+mutation {
+    stagedUploadsCreate(input: [{
+      filename: "ojn26-showcase-bloom-mobile.jpg",
+      mimeType: "image/png",
+      resource: FILE,
+      httpMethod: POST
+    }]) {
+      stagedTargets { url resourceUrl parameters { name value } }
+      userErrors { field message }
+    }
+  }

@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "journal-article",
+      "settings": {
+        "title": "On Staying",
+        "category": "Ingredients",
+        "read_time": "7 min read",
+        "dek": "Vayaḥsthāpana, Shatavari, Centella, and a more honest idea of time.",
+        "image_asset": "",
+        "body": "<p>The vocabulary of modern beauty is, at heart, a vocabulary of war. Ageing is to be fought, lines erased, time reversed. Ayurveda proposes something quieter, and, on reflection, more dignified. Its word is <b>vayaḥsthāpana</b>, from <em>vayas</em>, age or the span of life, and <em>sthāpana</em>, to establish or hold steady. It does not promise to undo time. It promises to help the body, and the skin, stay well within it.</p> <h2>Charaka’s ten</h2> <p>The Charaka Saṃhitā organises its pharmacy into groups of ten herbs by shared action. These are the <em>mahākaṣāya</em>. Among them is the <b>Vayaḥsthāpana Mahākaṣāya</b> (Sūtra Sthāna 4): ten herbs that sustain youthfulness. They include <em>amṛtā</em> (guduchi), <em>āmalakī</em> (amla), <em>śatāvarī</em> and <em>maṇḍūkaparṇī</em>. In skin terms, the tradition understood age-stabilisation as structural: a reinforcement of the skin’s defensive grid, holding it firm against premature slackness, rather than a cosmetic sleight of hand.</p> <h2>Shatavari: the nourisher</h2> <div class=\"verse avoid\"> <p class=\"tr\">“Śatāvarī is heavy, cooling, bitter and sweet, a rasāyana; sweet-bitter, cooling in potency, and age-sustaining.” Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186</p> </div> <p><b>Shatavari</b> (Asparagus racemosus) is sweet and bitter in taste, cooling in potency, and <em>guru-snigdha</em>: heavy and unctuous in quality. It is named both a <b>rasāyana</b>, a rejuvenative that “feeds the root pathways”, and an age-sustainer. On the skin this translates into deep nourishment: plumpness returned to dehydrated surfaces, a bounce restored, and the dryness that Ayurveda attributes to Vāta, with its micro-cracking and fine lines, quietly neutralised. Shatavari also has a formulator’s virtue. Its unctuous, cooling nature balances more drying or clarifying herbs, which keeps a formula kind to every skin type.</p> <div class=\"pull\">Not reversing time, but holding steady within it.</div> <h2>Centella: the strengthener</h2> <p><b>Maṇḍūkaparṇī</b> (Centella asiatica) is known to contemporary beauty as <em>cica</em>, and to Charaka as a member of the same age-sustaining ten. It is cooling, bitter-sweet and classically associated with tissue repair, <em>vraṇaropaṇa</em>. It soothes, strengthens the barrier and supports renewal. Modern study focuses on its triterpenes, asiaticoside and madecassoside, and their role in calming the skin and supporting its collagen framework. In Oja Midnight Bloom, centella travels in liposomes, lipid vesicles that resemble the skin’s own membranes, so it can reach the deeper layers where structure resides.</p> <h2>The honest promise</h2> <p>We do not use the language of anti-ageing or wrinkle removal. It over-promises, and it misrepresents the tradition. What these herbs support is real and visible: skin that feels nourished and supple, fine dehydration lines that look softened and plumped, and a barrier resilient enough to stay comfortable through heat, cold and city air. Over months, that is what longevity looks like on a face. It is not the absence of time, but evidence of care.</p> <h2>How to use them well</h2> <p>Nourishment is best given at night, during the skin’s restorative phase, which is why Midnight Bloom is a Lunar Ritual. Pair it with a minute of upward facial massage, and with a hydrating mist beneath, so the nourishing layer has water to hold.</p>",
+        "sources": "<b>Sources:</b> Charaka Saṃhitā, Sūtra Sthāna 4 (Vayaḥsthāpana Mahākaṣāya); Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186.",
+        "banner_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B05-cover-centella-through-centuries.png?v=1794209283"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "question": "What are the benefits of Shatavari for skin?",
+            "answer": "Shatavari is traditionally deeply nourishing and hydrating. It eases dryness and supports supple, resilient-feeling skin."
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is centella an Ayurvedic herb?",
+            "answer": "Yes. Centella is Maṇḍūkaparṇī, listed among Charaka’s ten age-sustaining herbs."
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "question": "What does vayaḥsthāpana mean?",
+            "answer": "Age-sustaining or age-stabilising: helping the skin stay firm and resilient, rather than claiming to reverse time."
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

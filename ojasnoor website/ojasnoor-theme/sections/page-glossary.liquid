@@ -1,0 +1,46 @@
+{%- comment -%}
+  Definition list. Each term gets an id so the journal and product pages can
+  deep-link to a single entry.
+{%- endcomment -%}
+<section class="section" style="padding-top:48px">
+  <div class="container narrow">
+    <dl class="gl">
+      {%- for block in section.blocks -%}
+        {%- assign anchor = block.settings.term | split: ' ' | first | downcase | handleize -%}
+        <dt id="g-{{ anchor }}" {{ block.shopify_attributes }}>{{ block.settings.term }}</dt>
+        <dd>{{ block.settings.definition }}</dd>
+      {%- endfor -%}
+    </dl>
+
+    <div class="cta-row stack-m" style="margin-top:40px">
+      {%- if section.settings.primary_url != blank -%}
+        <a class="btn btn-p" href="{{ section.settings.primary_url }}">{{ section.settings.primary_text }}</a>
+      {%- endif -%}
+      {%- if section.settings.secondary_url != blank -%}
+        <a class="btn btn-s" href="{{ section.settings.secondary_url }}">{{ section.settings.secondary_text }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Glossary",
+  "settings": [
+    { "type": "text", "id": "primary_text", "label": "Primary button", "default": "Botanicals & Actives" },
+    { "type": "url", "id": "primary_url", "label": "Primary link" },
+    { "type": "text", "id": "secondary_text", "label": "Secondary button", "default": "Read the journal" },
+    { "type": "url", "id": "secondary_url", "label": "Secondary link" }
+  ],
+  "blocks": [
+    {
+      "type": "term",
+      "name": "Term",
+      "settings": [
+        { "type": "text", "id": "term", "label": "Term" },
+        { "type": "textarea", "id": "definition", "label": "Definition" }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,124 @@
+{%- comment -%}
+  Editorial hero: copy on the left with a numbered product switcher, the
+  bottle on the right over an oversized ghost word. Each block is one
+  product; switching swaps panes rather than re-rendering.
+
+  Blocks carry their own copy and image so the hero renders exactly even
+  before the catalogue exists; linking a Shopify product upgrades the CTA
+  to a real add-to-bag.
+{%- endcomment -%}
+<section class="hb" id="hero" data-hero-root="{{ section.id }}"
+         style="--hbg:{{ section.blocks[0].settings.bg | default: '#EDE0CD' }}">
+  <div class="container hb-in">
+    <div class="hb-left">
+      {%- for block in section.blocks -%}
+        {%- assign product = all_products[block.settings.product] -%}
+        {%- assign n = forloop.index | prepend: '0' | slice: -2, 2 -%}
+
+        <div class="hb-copy fade-swap" data-hero-copy="{{ forloop.index0 }}"
+             {% unless forloop.first %}hidden{% endunless %} {{ block.shopify_attributes }}>
+          <p class="eyebrow">{{ n }} &middot; {{ block.settings.meta }}</p>
+          <h1 class="display hname">{{ product.title | default: block.settings.title }}</h1>
+          <p class="body" style="max-width:40ch">{{ block.settings.promise }}</p>
+
+          <div class="cta-row stack-m" style="margin-top:8px">
+            {%- if product != blank and product.available -%}
+              {%- form 'product', product -%}
+                <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+                <button class="btn btn-p" type="submit">Add to Cart &mdash; {{ product.price | money }}</button>
+              {%- endform -%}
+              <a class="btn btn-s" href="{{ product.url }}">Discover</a>
+            {%- else -%}
+              <a class="btn btn-p" href="{{ block.settings.url | default: '#' }}">Add to Cart{% if block.settings.price != blank %} &mdash; {{ block.settings.price }}{% endif %}</a>
+              <a class="btn btn-s" href="{{ block.settings.url | default: '#' }}">Discover</a>
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endfor -%}
+
+      <div class="hb-sw" role="tablist" aria-label="Choose a product">
+        {%- for block in section.blocks -%}
+          <button role="tab"
+                  aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+                  data-hero-tab="{{ forloop.index0 }}"
+                  data-bg="{{ block.settings.bg }}">
+            {{ forloop.index | prepend: '0' | slice: -2, 2 }} {{ block.settings.short }}
+          </button>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="hb-vis" id="heroVis">
+      {%- for block in section.blocks -%}
+        {%- assign product = all_products[block.settings.product] -%}
+        <div data-hero-vis="{{ forloop.index0 }}" {% unless forloop.first %}hidden{% endunless %}
+             style="position:absolute;inset:0">
+          <span class="hb-no">N&ordm; {{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+          <span class="hb-when">{{ block.settings.when }}</span>
+          <div class="hb-ghost">{{ block.settings.ghost }}</div>
+          <div class="hb-bottle">
+            {%- if product != blank and product.featured_image -%}
+              {{ product.featured_image | image_url: width: 900 | image_tag: widths: '450,900', alt: product.title }}
+            {%- elsif block.settings.image != blank -%}
+              <img src="{{ block.settings.image | asset_url }}" alt="{{ block.settings.title | escape }}" width="900" height="1200">
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endfor -%}
+      <div class="hb-script"><span>{{ section.settings.script_line }}</span></div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-hero-root="{{ section.id }}"]');
+    if (!root) return;
+    root.addEventListener('click', function (e) {
+      var tab = e.target.closest('[data-hero-tab]');
+      if (!tab) return;
+      var i = tab.dataset.heroTab;
+
+      root.querySelectorAll('[data-hero-tab]').forEach(function (t) {
+        t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      });
+      root.querySelectorAll('[data-hero-copy],[data-hero-vis]').forEach(function (pane) {
+        var idx = pane.dataset.heroCopy !== undefined ? pane.dataset.heroCopy : pane.dataset.heroVis;
+        pane.hidden = idx !== i;
+      });
+
+      /* The background tints to the selected product. */
+      if (tab.dataset.bg) root.style.setProperty('--hbg', tab.dataset.bg);
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Hero",
+  "max_blocks": 3,
+  "settings": [
+    { "type": "text", "id": "script_line", "label": "Script line", "default": "Skin's natural light" }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Product",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Shopify product (optional)" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "text", "id": "short", "label": "Switcher label" },
+        { "type": "text", "id": "meta", "label": "Eyebrow meta" },
+        { "type": "text", "id": "when", "label": "When to use" },
+        { "type": "text", "id": "ghost", "label": "Ghost word" },
+        { "type": "text", "id": "price", "label": "Price text" },
+        { "type": "text", "id": "image", "label": "Image asset filename" },
+        { "type": "text", "id": "bg", "label": "Background colour" },
+        { "type": "url", "id": "url", "label": "Link" },
+        { "type": "textarea", "id": "promise", "label": "Promise" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Hero", "blocks": [{ "type": "slide" }, { "type": "slide" }, { "type": "slide" }] }]
+}
+{% endschema %}

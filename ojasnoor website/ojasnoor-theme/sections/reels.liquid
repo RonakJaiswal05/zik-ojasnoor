@@ -1,0 +1,197 @@
+{%- comment -%}
+  Reels carousel. The reel in the middle is the active one: it plays, sits
+  largest, and its shop-the-look card is highlighted. Neighbours step down in
+  size; outer reels fade. Arrows (desktop) and swipe (touch) move it along.
+  Each reel can name a product; a reel without one borrows the next product
+  from the catalogue so the cards fill in once products are on the store.
+{%- endcomment -%}
+{%- liquid
+  assign reels = section.blocks | where: 'type', 'reel'
+  assign pool = collections.all.products
+  assign pool_size = pool.size
+  assign shown = 0
+  for b in reels
+    if b.settings.video_url != blank
+      assign shown = shown | plus: 1
+    endif
+  endfor
+  assign start = shown | minus: 1 | divided_by: 2
+-%}
+<section class="section rl-sec" id="rl-{{ section.id }}">
+  <div class="container">
+    <div class="rl-head">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="eyebrow rl-eyebrow">{{ section.settings.eyebrow }}</p>
+      {%- endif -%}
+      <h2 class="h2 rl-title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.subheading != blank -%}
+        <p class="rl-sub">{{ section.settings.subheading }}</p>
+      {%- endif -%}
+    </div>
+  </div>
+
+  {%- if shown > 0 -%}
+    <div class="rl" data-rl data-start="{{ start }}">
+      <button class="rl-arrow prev" type="button" aria-label="Previous reel" data-rl-prev>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <ul class="rl-track" data-rl-track>
+        {%- assign k = 0 -%}
+        {%- for b in reels -%}
+          {%- if b.settings.video_url == blank -%}{%- continue -%}{%- endif -%}
+          {%- liquid
+            assign p = nil
+            if b.settings.product != blank
+              assign p = all_products[b.settings.product]
+            elsif pool_size > 0
+              assign pi = k | modulo: pool_size
+              assign p = pool[pi]
+            endif
+            assign href = b.settings.url
+            if href == blank and p
+              assign href = p.url
+            endif
+          -%}
+          <li class="rl-item" data-rl-item data-i="{{ k }}" {{ b.shopify_attributes }}>
+            <div class="rl-media">
+              <video src="{{ b.settings.video_url }}#t=0.1" muted loop playsinline preload="metadata"
+                     aria-label="{{ p.title | default: 'OjasNoor reel' | escape }}"></video>
+              <button class="rl-play" type="button" aria-label="Pause reel" data-rl-toggle>
+                <svg class="i-pause" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg>
+                <svg class="i-play" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+              </button>
+              {%- if href != blank -%}<a class="rl-hit" href="{{ href }}" tabindex="-1" aria-hidden="true"></a>{%- endif -%}
+            </div>
+            {%- if p -%}
+              <a class="rl-card" href="{{ href }}">
+                <span class="rl-thumb">
+                  {%- if p.featured_image -%}{{ p.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}
+                </span>
+                <span class="rl-info">
+                  <span class="rl-name">{{ p.title }}</span>
+                  {%- if p.price > 0 -%}<span class="rl-price">{{ p.price | money }}</span>{%- else -%}<span class="rl-price muted">Shop the look</span>{%- endif -%}
+                </span>
+              </a>
+            {%- elsif href != blank -%}
+              <a class="rl-card rl-card-plain" href="{{ href }}"><span class="rl-name">Shop the look &rarr;</span></a>
+            {%- endif -%}
+          </li>
+          {%- assign k = k | plus: 1 -%}
+        {%- endfor -%}
+      </ul>
+      <button class="rl-arrow next" type="button" aria-label="Next reel" data-rl-next>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+  {%- else -%}
+    <div class="container"><div class="reels">
+      {%- for i in (1..section.settings.count) -%}<div class="reel" aria-hidden="true"></div>{%- endfor -%}
+    </div></div>
+  {%- endif -%}
+
+  {%- if section.settings.link_url != blank -%}
+    <p class="rl-foot"><a class="link" href="{{ section.settings.link_url }}" target="_blank" rel="noopener">{{ section.settings.link_text }}</a></p>
+  {%- endif -%}
+</section>
+
+<script>
+(function () {
+  var root = document.querySelector('#rl-{{ section.id }} [data-rl]');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+  var track = root.querySelector('[data-rl-track]');
+  var items = Array.prototype.slice.call(root.querySelectorAll('[data-rl-item]'));
+  var active = -1, paused = false, ticking = false;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function centre(i, smooth) {
+    var it = items[i]; if (!it) return;
+    track.scrollTo({ left: it.offsetLeft - (track.clientWidth - it.offsetWidth) / 2, behavior: smooth && !reduce ? 'smooth' : 'auto' });
+  }
+  function setActive(i) {
+    if (i === active) return;
+    active = i;
+    items.forEach(function (it, j) {
+      var d = Math.min(Math.abs(j - i), 3);
+      it.dataset.dist = d;
+      it.classList.toggle('is-active', d === 0);
+      var v = it.querySelector('video');
+      if (d === 0 && !paused) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+      else { v.pause(); }
+    });
+    root.querySelector('[data-rl-prev]').disabled = i === 0;
+    root.querySelector('[data-rl-next]').disabled = i === items.length - 1;
+  }
+  function nearest() {
+    var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bd = Infinity;
+    items.forEach(function (it, j) {
+      var c = it.offsetLeft + it.offsetWidth / 2, d = Math.abs(c - mid);
+      if (d < bd) { bd = d; best = j; }
+    });
+    return best;
+  }
+  track.addEventListener('scroll', function () {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () { ticking = false; setActive(nearest()); });
+  }, { passive: true });
+
+  root.querySelector('[data-rl-prev]').addEventListener('click', function () { centre(Math.max(active - 1, 0), true); });
+  root.querySelector('[data-rl-next]').addEventListener('click', function () { centre(Math.min(active + 1, items.length - 1), true); });
+
+  items.forEach(function (it, j) {
+    it.querySelector('.rl-media').addEventListener('click', function (e) {
+      if (j !== active) { e.preventDefault(); centre(j, true); }
+    }, true);
+    it.querySelector('[data-rl-toggle]').addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      var v = it.querySelector('video');
+      paused = !v.paused;
+      if (paused) v.pause(); else v.play();
+      it.classList.toggle('is-paused', paused);
+      this.setAttribute('aria-label', paused ? 'Play reel' : 'Pause reel');
+    });
+  });
+
+  // Only spend bandwidth on playback while the section is on screen.
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) {
+      var v = items[active] && items[active].querySelector('video');
+      if (!v) return;
+      if (en[0].isIntersecting && !paused) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+      else v.pause();
+    }, { threshold: 0.25 }).observe(root);
+  }
+
+  var start = Math.min(parseInt(root.dataset.start || '0', 10), items.length - 1);
+  setActive(start);
+  requestAnimationFrame(function () { centre(start, false); });
+  window.addEventListener('resize', function () { centre(active, false); });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Reels",
+  "max_blocks": 12,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Real skin, real ritual" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "info": "Wrap a word in italics for the serif accent.", "default": "Real skin, in <em>motion</em>." },
+    { "type": "text", "id": "subheading", "label": "Subheading", "default": "Tap a reel to shop the look." },
+    { "type": "range", "id": "count", "label": "Empty placeholders", "info": "Shown only while no reel has a video.", "min": 3, "max": 8, "step": 1, "default": 6 },
+    { "type": "text", "id": "link_text", "label": "Link text", "default": "@ojasnoor on Instagram" },
+    { "type": "url", "id": "link_url", "label": "Link" }
+  ],
+  "blocks": [
+    {
+      "type": "reel",
+      "name": "Reel",
+      "settings": [
+        { "type": "text", "id": "video_url", "label": "Video file URL (.mp4)" },
+        { "type": "product", "id": "product", "label": "Product shown in this reel", "info": "Left empty, the next product in the catalogue is used." },
+        { "type": "url", "id": "url", "label": "Link", "info": "Optional. Defaults to the product page." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Reels" }]
+}
+{% endschema %}

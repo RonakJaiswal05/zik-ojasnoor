@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "journal-article",
+      "settings": {
+        "title": "Two Lives a Day",
+        "category": "Rituals",
+        "read_time": "6 min read",
+        "dek": "Dinacharya, the Sunrise Shield and the Lunar Ritual.",
+        "image_asset": "",
+        "body": "<p>Your skin does not live one life. It lives two, every twenty-four hours. By day it is a frontier, facing light, heat, pollution and the dry breath of air-conditioning. By night it turns inward: repairing, clearing and rebuilding. Chronobiology now describes the circadian rhythms of skin cells in molecular detail. Ayurveda described the same rhythm in a different register, and built a practice around it: <b>Dinacharya</b>, the conduct of the day.</p> <h2>Sun and moon</h2> <p>In the Ayurvedic imagination, the day belongs to <em>Sūrya</em>, the sun, and to <em>agni</em>, the fire principle. Night belongs to <em>Chandra</em>, the moon, and to <em>soma</em>, its cool, restorative nectar. Each sets a different task for the skin. By day the priority is <b>rakṣaṇa</b>, protection: cooling an excitable Bhrājaka Pitta, holding moisture in and defending against light. By night it becomes <b>prasādana</b>, purification, and <b>poṣaṇa</b>, deep nourishment.</p> <div class=\"pull\">Morning skincare is a shield. Evening skincare is a meal.</div> <h2>Prātaḥkāla Caryā: the Sunrise Shield</h2> <p>The morning ritual should be brief, cool and protective. Cleanse lightly, with lukewarm water and something mild. The skin needs refreshing, not stripping. Mist, so the surface is damp and receptive. Then press in a clarifying, cooling serum. Oja Timeless Aura is designed for exactly this hour, its botanicals chosen for daytime evenness. Finish with sunscreen, which is, in Ayurvedic terms, <em>rakṣaṇa</em> in its most literal modern form.</p> <h2>Rātri Caryā: the Lunar Ritual</h2> <p>The evening ritual is slower, and should be. Cleanse thoroughly, to release the residue of the day. Mist again. Then warm three or four drops of Oja Midnight Bloom between your palms, press them to the face and massage in slow upward strokes for a minute or more. This is <b>Mukha Abhyanga</b>, classical facial massage, and it changes the act of application into something closer to attention. Then sleep, which is when deep nourishment does its work.</p> <h2>The case for night-time renewal</h2> <p>The classical texts describe three related actions by which the skin’s surface is cleared. <b>Chhedana</b> is a scraping or cutting action, loosening the cellular “cement” that binds dead cells; gentle fruit acids perform it today. <b>Bhedana</b> is a piercing action that breaks through congestion in the pores. <b>Śodhana</b> is purification: sweeping away accumulated metabolic debris, the tradition’s <em>mala</em>.</p> <p>The question is <em>when</em>. By day, skin is held in a state of heat and defence, and scraping it under the sun invites irritation and light-sensitivity. Night, under the cooling influence of soma, is the natural window for Śodhana. Keep exfoliation for the evening, two or three times a week at most, and never on skin that is already inflamed. Sometimes the most effective thing a routine can do is to know when to wait.</p> <h2>Ritual over routine</h2> <p>A routine is a sequence. A ritual is a sequence performed with attention. The difference is a few unhurried minutes, warm palms and slow breath. Ayurveda would say it calms the mind as much as the skin, and the skin is not indifferent to the mind.</p>",
+        "sources": "",
+        "banner_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B06-banner-rituals-over-routines.png?v=1794209294"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "question": "What is Dinacharya?",
+            "answer": "Ayurveda’s daily regimen. For skin, it means protection by day and purification and nourishment by night."
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it better to exfoliate at night?",
+            "answer": "Generally, yes. Evening exfoliation avoids exposing freshly renewed skin to sunlight and heat."
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "question": "How long should facial massage last?",
+            "answer": "One to five minutes of gentle, upward strokes with a nourishing serum is sufficient."
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/807d5415-e2d3-45da-821c-0e966c33b37f/ojn26-pb-03-ingredients-tall.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 pb 03 ingredients tall"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

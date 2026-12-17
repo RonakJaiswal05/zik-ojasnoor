@@ -1,0 +1,84 @@
+{%- comment -%}
+  Review summary and cards. The rating, count and distribution are settings
+  rather than live data, since reviews come from an app the store hasn't
+  installed yet — swap the summary column for the app's widget when it does.
+{%- endcomment -%}
+<section class="section bg-white" id="reviews">
+  <div class="container stack g32">
+    <div class="rv-sum">
+      <div class="stack g12">
+        <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+        <p class="display" style="font-size:44px">{{ section.settings.rating }}</p>
+        {%- render 'stars' -%}
+        <p class="small">Based on {{ section.settings.count }} reviews</p>
+
+        <div class="dist">
+          {%- assign spread = section.settings.distribution | split: ',' -%}
+          {%- for n in (1..5) -%}
+            {%- assign star = 5 | minus: forloop.index0 -%}
+            <div>
+              <span>{{ star }}&#9733;</span>
+              <i><b style="width:{{ spread[forloop.index0] | default: 0 | strip }}%"></b></i>
+              <span>{{ spread[forloop.index0] | default: 0 | strip }}%</span>
+            </div>
+          {%- endfor -%}
+        </div>
+
+        {%- if section.settings.write_url != blank -%}
+          <a class="btn btn-s" style="margin-top:8px" href="{{ section.settings.write_url }}">Write a review</a>
+        {%- endif -%}
+      </div>
+
+      <div class="stack g16">
+        {%- if section.settings.filters != blank -%}
+          <div class="chips">
+            {%- assign filters = section.settings.filters | split: ',' -%}
+            {%- for f in filters -%}
+              <button class="chip" type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ f | strip }}</button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+
+        {%- for block in section.blocks -%}
+          <div class="rcard" {{ block.shopify_attributes }}>
+            <div class="row-between" style="align-items:center">
+              {%- render 'stars' -%}
+              <span class="small">{{ block.settings.date }}</span>
+            </div>
+            <p class="h3" style="font-size:17px">&ldquo;{{ block.settings.headline }}&rdquo;</p>
+            <p class="body">{{ block.settings.text }}</p>
+            <p class="small">{{ block.settings.attribution }}</p>
+          </div>
+        {%- else -%}
+          <p class="body">No reviews yet.</p>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "PDP reviews",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Customer reviews" },
+    { "type": "text", "id": "rating", "label": "Average rating", "default": "4.8" },
+    { "type": "text", "id": "count", "label": "Review count", "default": "126" },
+    { "type": "text", "id": "distribution", "label": "Distribution 5 to 1 (%)", "default": "80, 14, 4, 1, 1" },
+    { "type": "text", "id": "filters", "label": "Filter chips", "default": "All, With photos, Dry skin, Sensitive skin" },
+    { "type": "url", "id": "write_url", "label": "Write a review link" }
+  ],
+  "blocks": [
+    {
+      "type": "review", "name": "Review",
+      "settings": [
+        { "type": "text", "id": "headline", "label": "Headline" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "text", "id": "attribution", "label": "Attribution" },
+        { "type": "text", "id": "date", "label": "Date" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "PDP reviews", "blocks": [{ "type": "review" }, { "type": "review" }, { "type": "review" }] }]
+}
+{% endschema %}

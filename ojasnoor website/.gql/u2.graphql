@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/89faf175-a641-4943-a5dc-acea8f0b4703/ojn26-aplus-aura-1-ritual.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 aplus aura 1 ritual"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

@@ -1,0 +1,52 @@
+{%- comment -%}
+  A real Shopify blog article, styled to match the journal pages. The first
+  tag is treated as the category, which is how the articles were imported.
+{%- endcomment -%}
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">
+      {%- if article.tags.first != blank -%}{{ article.tags.first }} &middot; {% endif -%}
+      {{ article.published_at | date: '%b %d, %Y' }}
+    </p>
+    <h1 class="h1">{{ article.title }}</h1>
+    {%- if article.excerpt != blank -%}
+      <p class="lead">{{ article.excerpt | strip_html }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{%- if article.image -%}
+  <div class="container" style="padding-top:32px">
+    <div class="r169">
+      {{ article.image | image_url: width: 1600 | image_tag: widths: '800,1600', alt: article.title }}
+    </div>
+  </div>
+{%- endif -%}
+
+<section class="section">
+  <div class="container narrow article">
+    {{ article.content }}
+
+    <div class="cta-row" style="padding-top:40px">
+      <a class="btn btn-s" href="{{ blog.url }}">All entries</a>
+    </div>
+  </div>
+</section>
+
+{%- comment -%} Next and previous keep readers inside the journal. {%- endcomment -%}
+{%- if blog.next_article or blog.previous_article -%}
+  <section class="section bg-sand" style="padding-block:56px">
+    <div class="container row-between">
+      {%- if blog.previous_article -%}
+        <a class="link" href="{{ blog.previous_article.url }}">&larr; {{ blog.previous_article.title }}</a>
+      {%- else -%}<span></span>{%- endif -%}
+      {%- if blog.next_article -%}
+        <a class="link" href="{{ blog.next_article.url }}">{{ blog.next_article.title }} &rarr;</a>
+      {%- endif -%}
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{ "name": "Article", "settings": [] }
+{% endschema %}

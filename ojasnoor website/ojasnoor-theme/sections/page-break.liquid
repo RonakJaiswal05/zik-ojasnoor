@@ -1,0 +1,126 @@
+{%- comment -%}
+  Page break: a still picture with a short line, set between sections.
+  Four layouts, from the content plan:
+    split      text on one side, close-up face on the other
+    statement  model holding the products, big line of text beside her
+    full       full-width picture with the title on top
+    duo        text on the left, two ingredient pictures on the right
+  Every picture takes a wide (desktop) and an optional tall (mobile) file.
+  With no picture the section renders nothing on the storefront; in the
+  theme editor it shows a marked placeholder so it can be found and filled.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign style = s.style
+  assign has_img = false
+  if s.image != blank or s.show_placeholder
+    assign has_img = true
+  endif
+-%}
+{%- capture pic1 -%}
+  {%- if s.image != blank -%}
+    <picture>
+      {%- if s.image_mobile != blank -%}
+        <source media="(max-width: 760px)" srcset="{{ s.image_mobile | image_url: width: 800 }} 800w, {{ s.image_mobile | image_url: width: 1200 }} 1200w" sizes="100vw">
+      {%- endif -%}
+      {{ s.image | image_url: width: 2400 | image_tag: widths: '800,1200,1600,2000,2400', sizes: '(max-width: 760px) 100vw, 60vw', loading: 'lazy', alt: s.image.alt }}
+    </picture>
+  {%- else -%}
+    <span class="pbk-slot">{{ s.slot_note | default: 'Picture' }}</span>
+  {%- endif -%}
+{%- endcapture -%}
+{%- capture pic2 -%}
+  {%- if s.image_2 != blank -%}
+    <picture>
+      {%- if s.image_2_mobile != blank -%}
+        <source media="(max-width: 760px)" srcset="{{ s.image_2_mobile | image_url: width: 800 }}">
+      {%- endif -%}
+      {{ s.image_2 | image_url: width: 1400 | image_tag: widths: '600,900,1400', sizes: '(max-width: 760px) 50vw, 30vw', loading: 'lazy', alt: s.image_2.alt }}
+    </picture>
+  {%- else -%}
+    <span class="pbk-slot">Second picture</span>
+  {%- endif -%}
+{%- endcapture -%}
+{%- capture copy -%}
+  <div class="pbk-copy">
+    {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+    {%- if s.heading != blank -%}<h2 class="pbk-h">{{ s.heading }}</h2>{%- endif -%}
+    {%- if s.text != blank -%}<p class="pbk-t">{{ s.text }}</p>{%- endif -%}
+    {%- if s.link_label != blank and s.link_url != blank -%}
+      <a class="{% if style == 'full' %}btn btn-pi{% else %}link{% endif %}" href="{{ s.link_url }}">{{ s.link_label }}</a>
+    {%- endif -%}
+  </div>
+{%- endcapture -%}
+
+{%- if has_img -%}
+  <section class="pbk pbk-{{ style }} pbk-img-{{ s.image_side }} pbk-bg-{{ s.background }}" aria-label="{{ s.heading | strip_html | escape }}">
+    {%- case style -%}
+      {%- when 'full' -%}
+        <div class="pbk-full pbk-v-{{ s.valign }}" style="--pbk-dim:{{ s.overlay | divided_by: 100.0 }}">
+          <div class="pbk-media">{{ pic1 }}</div>
+          <div class="container pbk-over">{{ copy }}</div>
+        </div>
+      {%- when 'duo' -%}
+        <div class="container pbk-grid">
+          {{ copy }}
+          <div class="pbk-pair">
+            <div class="pbk-media">{{ pic1 }}</div>
+            <div class="pbk-media">{{ pic2 }}</div>
+          </div>
+        </div>
+      {%- else -%}
+        <div class="container pbk-grid">
+          <div class="pbk-media">{{ pic1 }}</div>
+          {{ copy }}
+        </div>
+    {%- endcase -%}
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Page break",
+  "tag": "div",
+  "class": "pbk-wrap",
+  "settings": [
+    {
+      "type": "select", "id": "style", "label": "Layout", "default": "split",
+      "options": [
+        { "value": "split", "label": "Text + close-up picture" },
+        { "value": "statement", "label": "Picture + big line" },
+        { "value": "full", "label": "Full-width picture, title on top" },
+        { "value": "duo", "label": "Text + two pictures" }
+      ]
+    },
+    { "type": "header", "content": "Pictures" },
+    { "type": "checkbox", "id": "show_placeholder", "label": "Show placeholder until a picture is added", "default": true },
+    { "type": "text", "id": "slot_note", "label": "Placeholder label", "default": "Picture" },
+    { "type": "image_picker", "id": "image", "label": "Picture (wide)" },
+    { "type": "image_picker", "id": "image_mobile", "label": "Picture (tall, for mobile)" },
+    { "type": "image_picker", "id": "image_2", "label": "Second picture (wide)", "info": "Used by \"Text + two pictures\"." },
+    { "type": "image_picker", "id": "image_2_mobile", "label": "Second picture (tall, for mobile)" },
+    {
+      "type": "select", "id": "image_side", "label": "Picture side", "default": "left",
+      "info": "For the side-by-side layouts.",
+      "options": [{ "value": "left", "label": "Left" }, { "value": "right", "label": "Right" }]
+    },
+    { "type": "header", "content": "Text" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "inline_richtext", "id": "heading", "label": "Line", "info": "Italic words get the serif accent." },
+    { "type": "textarea", "id": "text", "label": "Supporting text" },
+    { "type": "text", "id": "link_label", "label": "Link label" },
+    { "type": "url", "id": "link_url", "label": "Link" },
+    { "type": "header", "content": "Look" },
+    {
+      "type": "select", "id": "background", "label": "Background", "default": "ivory",
+      "options": [{ "value": "ivory", "label": "Ivory" }, { "value": "sand", "label": "Sand" }, { "value": "brown", "label": "Brown" }]
+    },
+    {
+      "type": "select", "id": "valign", "label": "Title position (full width)", "default": "bottom",
+      "options": [{ "value": "top", "label": "Top" }, { "value": "center", "label": "Middle" }, { "value": "bottom", "label": "Bottom" }]
+    },
+    { "type": "range", "id": "overlay", "label": "Darken picture (full width)", "min": 0, "max": 70, "step": 5, "unit": "%", "default": 30 }
+  ],
+  "presets": [{ "name": "Page break" }]
+}
+{% endschema %}

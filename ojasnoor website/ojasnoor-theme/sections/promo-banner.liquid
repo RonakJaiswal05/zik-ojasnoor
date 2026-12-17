@@ -1,0 +1,134 @@
+{%- comment -%}
+  Rotating promo banner.
+
+  Up to eight banners are kept ready and one is live at a time, so the slot
+  can be changed every week or two without rebuilding anything — pick the
+  number in "Live banner" and save. Each banner's "Planned for" note is only
+  for the team; it never shows on the site.
+
+  Set "Rotate automatically" to advance on a fixed cadence instead: the
+  banner is chosen from the week number, so it changes on its own and every
+  visitor sees the same one.
+{%- endcomment -%}
+{%- assign count = section.blocks.size -%}
+{%- if count > 0 -%}
+
+  {%- if section.settings.auto -%}
+    {%- comment -%}
+      Week of year / cadence, wrapped to the number of banners. Liquid has no
+      modulo, so subtract whole multiples.
+    {%- endcomment -%}
+    {%- assign week = 'now' | date: '%W' | plus: 0 -%}
+    {%- assign cadence = section.settings.weeks | default: 2 -%}
+    {%- assign step = week | divided_by: cadence -%}
+    {%- assign cycles = step | divided_by: count -%}
+    {%- assign whole = cycles | times: count -%}
+    {%- assign index = step | minus: whole -%}
+    {%- if index >= count -%}{%- assign index = 0 -%}{%- endif -%}
+  {%- else -%}
+    {%- assign index = section.settings.live | default: 1 | minus: 1 -%}
+    {%- if index >= count -%}{%- assign index = 0 -%}{%- endif -%}
+  {%- endif -%}
+
+  {%- assign block = section.blocks[index] -%}
+  {%- assign w = '&width=' -%}
+
+  <section class="promo" {{ block.shopify_attributes }}>
+    <a class="promo-link" href="{{ block.settings.url | default: routes.root_url }}">
+      <picture class="promo-bg">
+        {%- if block.settings.mobile_pick != blank -%}
+          <source media="(max-width: 767px)"
+                  srcset="{{ block.settings.mobile_pick | image_url: width: 600 }} 600w,
+                          {{ block.settings.mobile_pick | image_url: width: 1100 }} 1100w"
+                  sizes="100vw">
+        {%- elsif block.settings.image_mobile != blank -%}
+          <source media="(max-width: 767px)"
+                  srcset="{{ block.settings.image_mobile }}{{ w }}600 600w,
+                          {{ block.settings.image_mobile }}{{ w }}1086 1086w"
+                  sizes="100vw">
+        {%- endif -%}
+        {%- if block.settings.image_pick != blank -%}
+          {{ block.settings.image_pick | image_url: width: 1920 | image_tag:
+               widths: '900,1400,1920', sizes: '100vw', loading: 'lazy',
+               alt: block.settings.heading }}
+        {%- elsif block.settings.image != blank -%}
+          <img src="{{ block.settings.image }}{{ w }}1600"
+               srcset="{{ block.settings.image }}{{ w }}900 900w,
+                       {{ block.settings.image }}{{ w }}1400 1400w,
+                       {{ block.settings.image }}{{ w }}1916 1916w"
+               sizes="100vw"
+               alt="{{ block.settings.heading | escape }}"
+               width="1916" height="821" loading="lazy">
+        {%- else -%}
+          <span class="media-ph image"><span class="ph-label">Banner image</span></span>
+        {%- endif -%}
+      </picture>
+
+      <div class="container promo-in {{ block.settings.align }}">
+        <div class="promo-copy">
+          {%- if block.settings.eyebrow != blank -%}
+            <p class="eyebrow">{{ block.settings.eyebrow }}</p>
+          {%- endif -%}
+          <p class="promo-head">{{ block.settings.heading }}</p>
+          {%- if block.settings.text != blank -%}
+            <p class="small">{{ block.settings.text }}</p>
+          {%- endif -%}
+          {%- if block.settings.cta != blank -%}
+            <span class="btn btn-pi promo-cta">{{ block.settings.cta }}</span>
+          {%- endif -%}
+        </div>
+      </div>
+    </a>
+  </section>
+
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Promo banner",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "range", "id": "live", "label": "Live banner",
+      "min": 1, "max": 8, "step": 1, "default": 1,
+      "info": "Which banner is showing, counting from the top of the list. Ignored when rotating automatically."
+    },
+    { "type": "checkbox", "id": "auto", "label": "Rotate automatically", "default": false },
+    {
+      "type": "range", "id": "weeks", "label": "Weeks per banner",
+      "min": 1, "max": 4, "step": 1, "default": 2,
+      "info": "Only used when rotating automatically."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "banner",
+      "name": "Banner",
+      "settings": [
+        { "type": "text", "id": "plan", "label": "Planned for", "info": "Team note, e.g. 'Weeks 47–48'. Not shown on the site." },
+        { "type": "image_picker", "id": "image_pick", "label": "Image (wide, 16:9 or wider)" },
+        { "type": "image_picker", "id": "mobile_pick", "label": "Mobile image (3:4)" },
+        { "type": "text", "id": "image", "label": "or wide image URL" },
+        { "type": "text", "id": "image_mobile", "label": "or mobile image URL" },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+        { "type": "textarea", "id": "heading", "label": "Heading" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "text", "id": "cta", "label": "Button text", "default": "Discover" },
+        { "type": "url", "id": "url", "label": "Link" },
+        {
+          "type": "select", "id": "align", "label": "Copy position",
+          "options": [
+            { "value": "left", "label": "Left" },
+            { "value": "centre", "label": "Centre" },
+            { "value": "right", "label": "Right" }
+          ],
+          "default": "left"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Promo banner", "blocks": [{ "type": "banner" }, { "type": "banner" }, { "type": "banner" }, { "type": "banner" }] }
+  ]
+}
+{% endschema %}

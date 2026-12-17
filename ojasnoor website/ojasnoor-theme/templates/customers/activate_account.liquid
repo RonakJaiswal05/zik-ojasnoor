@@ -1,0 +1,27 @@
+<section class="phero">
+  <div class="container stack g16">
+    <div class="crumb"><a href="{{ routes.root_url }}">Home</a><span>/</span><span>Activate account</span></div>
+    <p class="eyebrow">Your account</p>
+    <h1 class="h1">Activate account</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow stack g24">
+    {% form 'activate_customer_password' %}
+      {{ form.errors | default_errors }}
+      <div class="field">
+        <label for="ac-pass">Password</label>
+        <input class="input" id="ac-pass" type="password" name="customer[password]" autocomplete="new-password">
+      </div>
+      <div class="field">
+        <label for="ac-conf">Confirm password</label>
+        <input class="input" id="ac-conf" type="password" name="customer[password_confirmation]" autocomplete="new-password">
+      </div>
+      <div class="cta-row">
+        <button class="btn btn-p" type="submit">Activate</button>
+        <button class="btn btn-s" type="submit" name="decline">Decline</button>
+      </div>
+    {% endform %}
+  </div>
+</section>

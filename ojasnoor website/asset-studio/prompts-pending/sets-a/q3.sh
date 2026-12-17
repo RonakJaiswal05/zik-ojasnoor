@@ -1,0 +1,6 @@
+./gen.sh turkish-carpet-v3 turkish-carpet-v3.txt reference/models/faces/ritu-1.jpg reference/models/faces/ritu-2.jpg reference/set-location/sets/turkish-carpet/turkish-carpet-02.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg
+./gen.sh boho-pergola-v3 boho-pergola-v3.txt reference/models/faces/shilpa-1.jpg reference/models/faces/shilpa-2.jpg reference/set-location/sets/boho-pergola/boho-pergola-01.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg
+./gen.sh boho-pergola-v2 boho-pergola-v2.txt reference/set-location/sets/boho-pergola/boho-pergola-01.jpeg reference/set-location/sets/boho-pergola/boho-pergola-02.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg
+./gen.sh rajasthan-palace-v3 rajasthan-palace-v3.txt reference/set-location/sets/rajasthan-palace/rajasthan-palace-05.jpeg reference/set-location/sets/rajasthan-palace/rajasthan-palace-06.jpeg shoot/aura-1.jpg shoot/aura-2.jpg
+./gen.sh boho-pergola-v4 boho-pergola-v4.txt reference/set-location/sets/boho-pergola/boho-pergola-03.jpeg reference/set-location/sets/boho-pergola/boho-pergola-04.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg
+./gen.sh turkish-carpet-v3 turkish-carpet-v3b.txt reference/models/faces/ritu-1.jpg reference/models/faces/ritu-2.jpg reference/set-location/sets/turkish-carpet/turkish-carpet-02.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg

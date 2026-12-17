@@ -1,0 +1,427 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "image-hero",
+      "settings": {
+        "video": "shopify://files/videos/Golden_liquid_ribbon_floating_074babde.mp4",
+        "video_url": "",
+        "image_url": "",
+        "image_asset": "",
+        "image_alt": "",
+        "placeholder_label": "Banner video",
+        "eyebrow": "The heritage + the innovation",
+        "heading": "Botanicals & Actives",
+        "text": ""
+      }
+    },
+    "main": {
+      "type": "page-ingredients",
+      "blocks": {
+        "ing-1": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643",
+            "name": "Shatavari",
+            "latin": "Asparagus racemosus",
+            "benefit": "Deeply nourishing and hydrating. It eases dryness and helps skin feel supple and resilient. Our formulas’ nourishing anchor.",
+            "tags": "Hydrate, Calm"
+          }
+        },
+        "ing-2": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654",
+            "name": "Maṇḍūkaparṇī",
+            "latin": "Centella asiatica",
+            "benefit": "Soothes, strengthens the skin barrier and supports renewal.",
+            "tags": "Calm, Renew"
+          }
+        },
+        "ing-3": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-03_Haridra.png?v=1793170665",
+            "name": "Haridrā",
+            "latin": "Curcuma longa (turmeric)",
+            "benefit": "Restores clarity and a natural, even-toned glow. We use tetrahydrocurcumin, a colourless form that won’t stain. Patch-test advised.",
+            "tags": "Brighten"
+          }
+        },
+        "ing-4": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-04_Kumari.png?v=1793170675",
+            "name": "Kumārī",
+            "latin": "Aloe vera",
+            "benefit": "Replenishes and supports an even, radiant complexion.",
+            "tags": "Hydrate, Brighten"
+          }
+        },
+        "ing-5": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-05_Khadira.png?v=1793170687",
+            "name": "Khadira",
+            "latin": "Acacia catechu",
+            "benefit": "A clarifying, cooling defence against environmental and light stress.",
+            "tags": "Brighten, Calm"
+          }
+        },
+        "ing-6": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-06_Asana.png?v=1793170698",
+            "name": "Asana",
+            "latin": "Pterocarpus marsupium",
+            "benefit": "Pterostilbene from its heartwood supports clarity without the muddy colour of crude extracts.",
+            "tags": "Brighten"
+          }
+        },
+        "ing-7": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-07_Tulasi.png?v=1793170711",
+            "name": "Tulasī",
+            "latin": "Ocimum sanctum",
+            "benefit": "Purifying and clarifying. It helps skin stay calm and balanced. Patch-test advised.",
+            "tags": "Calm"
+          }
+        },
+        "ing-8": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722",
+            "name": "Kumkuma",
+            "latin": "Crocus sativus (saffron)",
+            "benefit": "Prabhā-Vardhaka, radiance-enhancing. It lifts a grey, dull cast.",
+            "tags": "Brighten"
+          }
+        },
+        "ing-9": {
+          "type": "ingredient",
+          "settings": {
+            "group": "botanical",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-09_Njavara-Rice.png?v=1793170733",
+            "name": "Njavara rice",
+            "latin": "Kerala Ṣaṣṭika Śāli",
+            "benefit": "Fermented for light, plumping, softening hydration.",
+            "tags": "Hydrate, Renew"
+          }
+        },
+        "ing-10": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-01_Tetrahydrocurcumin.png?v=1793170743",
+            "name": "Tetrahydrocurcumin",
+            "latin": "From turmeric",
+            "benefit": "Turmeric’s colourless, stable cousin. It supports clarity and even tone, and is studied in lab tyrosinase assays.",
+            "tags": "Brighten"
+          }
+        },
+        "ing-11": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-02_Liposomal-Centella.png?v=1793170754",
+            "name": "Liposomal centella",
+            "latin": "Triterpenes",
+            "benefit": "The triterpenes of Maṇḍūkaparṇī, wrapped in lipid vesicles that mirror skin’s own membranes so they travel deeper.",
+            "tags": "Calm, Renew"
+          }
+        },
+        "ing-12": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-03_Aloesin.png?v=1793170766",
+            "name": "Aloesin",
+            "latin": "From aloe",
+            "benefit": "A brightening, hydrating fraction of aloe.",
+            "tags": "Brighten, Hydrate"
+          }
+        },
+        "ing-13": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-04_Liposomal-Hyaluronic-Acid.png?v=1793170777",
+            "name": "Liposomal hyaluronic acid",
+            "latin": "Hydration",
+            "benefit": "Holds water in the skin and helps prevent moisture loss.",
+            "tags": "Hydrate"
+          }
+        },
+        "ing-14": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-05_Biomimetic-Peptides.png?v=1793170787",
+            "name": "Bio-mimetic peptides",
+            "latin": "Firmness",
+            "benefit": "Support the look of firm, bouncy skin.",
+            "tags": "Renew"
+          }
+        },
+        "ing-15": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-06_Panthenol.png?v=1793170799",
+            "name": "Panthenol",
+            "latin": "Pro-vitamin B5",
+            "benefit": "Softens and calms.",
+            "tags": "Calm"
+          }
+        },
+        "ing-16": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-07_Ceramide-Complex.png?v=1793170810",
+            "name": "Ceramide complex",
+            "latin": "Barrier lipids",
+            "benefit": "Replaces the lipids that keep the barrier intact.",
+            "tags": "Hydrate"
+          }
+        },
+        "ing-17": {
+          "type": "ingredient",
+          "settings": {
+            "group": "active",
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-08_Edelweiss.png?v=1793170822",
+            "name": "Edelweiss",
+            "latin": "Non-classical",
+            "benefit": "A cooling partner to saffron and turmeric that helps protect skin under sunlight.",
+            "tags": "Calm, Brighten"
+          }
+        }
+      },
+      "block_order": [
+        "ing-1",
+        "ing-2",
+        "ing-3",
+        "ing-4",
+        "ing-5",
+        "ing-6",
+        "ing-7",
+        "ing-8",
+        "ing-9",
+        "ing-10",
+        "ing-11",
+        "ing-12",
+        "ing-13",
+        "ing-14",
+        "ing-15",
+        "ing-16",
+        "ing-17"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "",
+        "intro": "Aqueous Ayurveda: the clinical file defends the dose, the classical texts defend the heritage. Every herb is traced to a verse in Ayurveda’s classical literature, and every modern active is used at the level research supports. Nothing is here for the label."
+      }
+    },
+    "citations": {
+      "type": "ingredient-citations",
+      "blocks": {
+        "herb-1": {
+          "type": "herb",
+          "settings": {
+            "name": "Shatavari",
+            "latin": "Asparagus racemosus",
+            "source": "Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186; Charaka’s Vayaḥsthāpana group. Cooling (Śīta), unctuous (Snigdha).",
+            "benefit": "Deeply nourishing and hydrating. It eases dryness and helps skin feel supple and resilient. Our formulas’ nourishing anchor."
+          }
+        },
+        "herb-2": {
+          "type": "herb",
+          "settings": {
+            "name": "Maṇḍūkaparṇī",
+            "latin": "Centella asiatica",
+            "source": "Charaka Saṃhitā, Sūtra Sthāna 4 (Vayaḥsthāpana Mahākaṣāya). Cooling.",
+            "benefit": "Soothes, strengthens the skin barrier and supports renewal."
+          }
+        },
+        "herb-3": {
+          "type": "herb",
+          "settings": {
+            "name": "Haridrā",
+            "latin": "Curcuma longa (turmeric)",
+            "source": "Bhāvaprakāśa, Haritakyādi Varga 197. Warming (Uṣṇa). Described as Varṇyā, complexion-promoting.",
+            "benefit": "Restores clarity and a natural, even-toned glow. We use tetrahydrocurcumin, a colourless form that won’t stain. Patch-test advised."
+          }
+        },
+        "herb-4": {
+          "type": "herb",
+          "settings": {
+            "name": "Kumārī",
+            "latin": "Aloe vera",
+            "source": "Bhāvaprakāśa, Guḍūcyādi Varga 228–229. Cooling. Described as Tvacyā, skin-enriching.",
+            "benefit": "Replenishes and supports an even, radiant complexion."
+          }
+        },
+        "herb-5": {
+          "type": "herb",
+          "settings": {
+            "name": "Khadira",
+            "latin": "Acacia catechu",
+            "source": "Aṣṭāṅga Hṛdaya, Sūtra Sthāna 15 (Āsanādi Gaṇa). Cooling, Varṇya.",
+            "benefit": "A clarifying, cooling defence against environmental and light stress."
+          }
+        },
+        "herb-6": {
+          "type": "herb",
+          "settings": {
+            "name": "Asana",
+            "latin": "Pterocarpus marsupium",
+            "source": "Khadira’s twin in the Āsanādi Gaṇa.",
+            "benefit": "Pterostilbene from its heartwood supports clarity without the muddy colour of crude extracts."
+          }
+        },
+        "herb-7": {
+          "type": "herb",
+          "settings": {
+            "name": "Tulasī",
+            "latin": "Ocimum sanctum",
+            "source": "Bhāvaprakāśa, Puṣpa Varga 62–63. Warming.",
+            "benefit": "Purifying and clarifying. It helps skin stay calm and balanced. Patch-test advised."
+          }
+        },
+        "herb-8": {
+          "type": "herb",
+          "settings": {
+            "name": "Kumkuma",
+            "latin": "Crocus sativus (saffron)",
+            "source": "Eladi group, Aṣṭāṅga Hṛdaya 15.",
+            "benefit": "Prabhā-Vardhaka, radiance-enhancing. It lifts a grey, dull cast."
+          }
+        },
+        "herb-9": {
+          "type": "herb",
+          "settings": {
+            "name": "Njavara rice",
+            "latin": "Kerala Ṣaṣṭika Śāli",
+            "source": "Aṣṭāṅga Hṛdaya, Sūtra Sthāna 17 (Njavarakizhi).",
+            "benefit": "Fermented for light, plumping, softening hydration."
+          }
+        }
+      },
+      "block_order": [
+        "herb-1",
+        "herb-2",
+        "herb-3",
+        "herb-4",
+        "herb-5",
+        "herb-6",
+        "herb-7",
+        "herb-8",
+        "herb-9"
+      ],
+      "settings": {
+        "eyebrow": "Classical source & profile",
+        "heading": "The herbs, cited",
+        "note_eyebrow": "The Eladi Complex",
+        "note": "<p>From the classical Eladi group (Aṣṭāṅga Hṛdaya, Sūtra Sthāna 15), we chose ten brightening herbs, including saffron, nāgakeshara, nutmeg, priyaṅgu and green cardamom.</p>",
+        "background": ""
+      }
+    },
+    "delivery": {
+      "type": "alt-blocks",
+      "blocks": {
+        "row-1": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/b0749b82-3036-458a-bbae-d10ca0a34ee0.png",
+            "image_asset": "",
+            "image_alt": "Golden serum drop falling from a pump",
+            "eyebrow": "Delivery",
+            "heading": "How it all reaches your skin",
+            "body": "<p>Suśruta describes <em>Bhrājaka Pitta</em>, the skin’s own metabolic fire, as the “digester” of everything we apply: oils, pastes, liquids and baths (Suśruta Saṃhitā, Śārīra Sthāna 21.10). Our aqueous base and liposomal carriers are designed to work with it, so the botanicals are absorbed rather than left sitting on top.</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "row-1"
+      ],
+      "settings": {
+        "background": ""
+      }
+    },
+    "cta": {
+      "type": "cta-band",
+      "settings": {
+        "eyebrow": "Put them to work",
+        "heading": "Find the formula for your skin.",
+        "text": "",
+        "primary_text": "Shop by concern",
+        "primary_url": "/pages/shop",
+        "secondary_text": "The Ritual",
+        "secondary_url": "/pages/ritual"
+      }
+    },
+    "page_break_1": {
+      "type": "page-break",
+      "settings": {
+        "style": "duo",
+        "image_side": "right",
+        "eyebrow": "From the source",
+        "heading": "What goes <em>inside</em>.",
+        "text": "Botanicals from Ayurveda, actives from modern science.",
+        "background": "sand",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "",
+        "link_url": "",
+        "image": "shopify://shop_images/ojn26-pb-04-aura-saffron-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-04-aura-saffron-tall.jpg",
+        "image_2": "shopify://shop_images/ojn26-pb-03-ingredients-wide.jpg",
+        "image_2_mobile": "shopify://shop_images/ojn26-pb-03-ingredients-tall.jpg"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "main",
+    "page_break_1",
+    "citations",
+    "delivery",
+    "cta"
+  ]
+}

@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/f52132b2-2cad-4b92-8c92-845c9ef3503d/ojn26-showcase-aura-mobile.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 showcase aura mobile"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

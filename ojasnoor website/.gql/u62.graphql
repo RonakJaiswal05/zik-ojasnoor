@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/49f9620f-14cb-40e1-b1c1-ae1880c18b7c/ojn26-pb-04-aura-saffron-tall.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 pb 04 aura saffron tall"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

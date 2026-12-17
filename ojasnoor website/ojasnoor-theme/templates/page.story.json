@@ -1,0 +1,291 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "image-hero",
+      "settings": {
+        "video": "shopify://files/videos/Woman_walking_along_ocean_path_20261022152826.mp4",
+        "video_url": "",
+        "image_url": "",
+        "image_asset": "",
+        "image_alt": "",
+        "placeholder_label": "Story video",
+        "eyebrow": "Our story",
+        "heading": "Skin's natural light.",
+        "text": ""
+      }
+    },
+    "name": {
+      "type": "rich-text",
+      "settings": {
+        "eyebrow": "What's in a name",
+        "heading": "Ojas is vitality. Noor is light.",
+        "heading_size": "h2",
+        "lead": "<p><i>Ojas</i> is Ayurveda’s word for the body’s vital essence: the inner glow of health that shows on the skin when everything is in balance. <i>Noor</i> means light. Together, OjasNoor is a promise. We won’t try to change your skin. We’ll help it return to its own light.</p>",
+        "body": "",
+        "background": "",
+        "center": false,
+        "tight_top": false
+      }
+    },
+    "origin": {
+      "type": "rich-text",
+      "settings": {
+        "eyebrow": "Where we come from",
+        "heading": "",
+        "heading_size": "h2",
+        "lead": "",
+        "body": "<p>OjasNoor brings together the wisdom of Ayurveda and the precision of modern science. We use heritage botanicals only when they are backed by evidence, and combine them with clinically researched actives to make effective, lightweight skincare. We call this <b>Aqueous Ayurveda</b>: a Phyto-Ayurvedic hybrid carried in water rather than oil.</p><p>Our formulas are rooted in authentic Ayurvedic principles: <i>Raktashodhana</i> (purifying), <i>Pitta-Śamaka</i> (cooling) and <i>Srotoshodhana</i> (clearing the skin’s micro-channels).</p>",
+        "background": "",
+        "center": false,
+        "tight_top": true
+      }
+    },
+    "vm": {
+      "type": "vision-mission",
+      "blocks": {
+        "panel-1": {
+          "type": "panel",
+          "settings": {
+            "eyebrow": "Vision",
+            "text": "To redefine Ayurveda for modern skincare, where heritage meets evidence and healthy radiance becomes effortless."
+          }
+        },
+        "panel-2": {
+          "type": "panel",
+          "settings": {
+            "eyebrow": "Mission",
+            "text": "To create clinically effective, accessible skincare by combining validated Ayurvedic botanicals, proven actives and advanced delivery systems."
+          }
+        }
+      },
+      "block_order": [
+        "panel-1",
+        "panel-2"
+      ],
+      "settings": {}
+    },
+    "feel": {
+      "type": "rich-text",
+      "settings": {
+        "eyebrow": "How we want it to feel",
+        "heading": "Quiet luxury, made approachable.",
+        "heading_size": "h1",
+        "lead": "<p>Elevated without being distant. Rooted in care, guided by clarity, expressed with soft, confident restraint.</p>",
+        "body": "",
+        "background": "bg-sand",
+        "center": true,
+        "tight_top": false
+      }
+    },
+    "alts": {
+      "type": "alt-blocks",
+      "blocks": {
+        "row-1": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/0b684430-5087-46ff-b9d7-89fdb11618c4.png",
+            "image_asset": "",
+            "image_alt": "Golden serum drop falling from a pump",
+            "eyebrow": "The aqueous argument",
+            "heading": "Ayurveda, without the oiliness.",
+            "body": "<p>There’s a myth that “real” Ayurveda lives only in heavy oils and ghee. In fact, the Charaka Saṃhitā (Sūtra Sthāna 4.6) names five foundational ways of preparing herbs: fresh juice, paste, decoction, cold infusion and hot infusion. Most of them are made with water.</p><p>Classical texts reserve heavy oils for deep binding, and water-based preparations for cooling, fast surface absorption and clarity.</p>",
+            "link_text": "Read: The Water and the Oil",
+            "link_url": "/pages/journal-water-based-ayurvedic-skincare"
+          }
+        },
+        "row-2": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/64d18800-4645-4e7a-95ea-033c0642f2b4.png",
+            "image_asset": "",
+            "image_alt": "",
+            "eyebrow": "Every shade is the right shade",
+            "heading": "Glow is not a colour.",
+            "body": "<p>Ayurveda recognises dusky (<em>Kṛṣṇa</em>), wheatish (<em>Śyāma</em>) and fair (<em>Gaura</em>) complexions as equally healthy. We will never promise to change your colour. Instead we focus on <em>Varṇa</em> (an even tone), <em>Kānti</em> (a smooth canvas) and <em>Prabhā</em> (the light your skin reflects).</p>",
+            "link_text": "Meet the botanicals",
+            "link_url": "/pages/ingredients"
+          }
+        }
+      },
+      "block_order": [
+        "row-1",
+        "row-2"
+      ],
+      "settings": {
+        "background": ""
+      }
+    },
+    "founder": {
+      "type": "founder",
+      "blocks": {
+        "c-1": {
+          "type": "chip",
+          "settings": {
+            "text": "Evidence-backed botanicals"
+          }
+        },
+        "c-2": {
+          "type": "chip",
+          "settings": {
+            "text": "Credible actives"
+          }
+        },
+        "c-3": {
+          "type": "chip",
+          "settings": {
+            "text": "Aqueous delivery"
+          }
+        }
+      },
+      "block_order": [
+        "c-1",
+        "c-2",
+        "c-3"
+      ],
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_asset": "",
+        "image_alt": "",
+        "eyebrow": "A note from our founder",
+        "quote": "I wanted skincare that let my skin look like mine, only rested. No filters, no makeup, just consistent care. Every product we create is something I use myself.",
+        "name": "Founder Name",
+        "role": "Founder, OjasNoor"
+      }
+    },
+    "promises": {
+      "type": "promises",
+      "blocks": {
+        "promise-1": {
+          "type": "promise",
+          "settings": {
+            "icon": "leaf",
+            "title": "Evidence-backed botanicals",
+            "text": "Every herb is traced to a classical text."
+          }
+        },
+        "promise-2": {
+          "type": "promise",
+          "settings": {
+            "icon": "check",
+            "title": "Clinically dosed actives",
+            "text": "Used at the levels research supports, never a token sprinkle."
+          }
+        },
+        "promise-3": {
+          "type": "promise",
+          "settings": {
+            "icon": "drop",
+            "title": "Light, aqueous textures",
+            "text": "They sink in within seconds, even in humidity."
+          }
+        },
+        "promise-4": {
+          "type": "promise",
+          "settings": {
+            "icon": "sun",
+            "title": "Honest language",
+            "text": "No whitening, no miracle claims."
+          }
+        },
+        "promise-5": {
+          "type": "promise",
+          "settings": {
+            "icon": "shield",
+            "title": "Cruelty-free",
+            "text": "Never tested on animals."
+          }
+        },
+        "promise-6": {
+          "type": "promise",
+          "settings": {
+            "icon": "clock",
+            "title": "Tested in the lab",
+            "text": "Analytical fingerprinting and heavy-metal and microbial screening for every batch."
+          }
+        }
+      },
+      "block_order": [
+        "promise-1",
+        "promise-2",
+        "promise-3",
+        "promise-4",
+        "promise-5",
+        "promise-6"
+      ],
+      "settings": {
+        "eyebrow": "Our promises",
+        "heading": "What you can expect from every bottle",
+        "background": ""
+      }
+    },
+    "cta": {
+      "type": "cta-band",
+      "settings": {
+        "eyebrow": "",
+        "heading": "Begin your ritual.",
+        "text": "",
+        "primary_text": "The Ritual",
+        "primary_url": "/pages/ritual",
+        "secondary_text": "Read the journal",
+        "secondary_url": "/pages/journal"
+      }
+    },
+    "page_break_1": {
+      "type": "page-break",
+      "settings": {
+        "style": "statement",
+        "image_side": "left",
+        "eyebrow": "",
+        "heading": "Old Ayurvedic wisdom, <em>modern science</em>.",
+        "text": "",
+        "background": "ivory",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "",
+        "link_url": "",
+        "image": "shopify://shop_images/ojn26-pb-04-aura-saffron-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-04-aura-saffron-tall.jpg"
+      }
+    },
+    "page_break_2": {
+      "type": "page-break",
+      "settings": {
+        "style": "full",
+        "image_side": "left",
+        "eyebrow": "OjasNoor",
+        "heading": "Ojas is strength. <em>Noor</em> is light.",
+        "text": "The glow that comes from within.",
+        "background": "ivory",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "Shop the ritual",
+        "link_url": "/collections/all",
+        "image": "shopify://shop_images/ojn26-pb-06-story-courtyard-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-06-story-courtyard-tall.jpg"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "name",
+    "origin",
+    "page_break_2",
+    "vm",
+    "feel",
+    "page_break_1",
+    "alts",
+    "founder",
+    "promises",
+    "cta"
+  ]
+}

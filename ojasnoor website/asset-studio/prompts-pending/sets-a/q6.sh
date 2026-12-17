@@ -1,0 +1,1 @@
+./genc.sh boho-pergola-v3 boho-pergola-v3c.txt reference/models/faces/shilpa-1.jpg reference/models/faces/shilpa-2.jpg reference/set-location/sets/boho-pergola/boho-pergola-02.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg

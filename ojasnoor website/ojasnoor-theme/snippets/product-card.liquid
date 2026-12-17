@@ -1,0 +1,69 @@
+{%- comment -%}
+  The `pc3` card from the design.
+
+  Works two ways. If `product` is a real Shopify product it drives everything
+  and the card is a working add-to-bag. Otherwise the card falls back to the
+  passed-in fields, so the page still renders exactly while the catalogue is
+  being set up.
+
+  Params: product, image (asset filename), image_url (Files URL), title,
+          subtitle, price, url, tag, eyebrow
+
+  Card copy written for the design wins over the product description, which
+  is long-form and reads badly truncated.
+{%- endcomment -%}
+
+{%- assign has_product = false -%}
+{%- if product != blank and product.id -%}{%- assign has_product = true -%}{%- endif -%}
+
+{%- if has_product -%}
+  {%- assign card_url = product.url -%}
+  {%- assign card_title = product.title -%}
+  {%- assign card_sub = subtitle | default: product.description | strip_html | truncate: 96 -%}
+  {%- assign card_price = product.price | money -%}
+{%- else -%}
+  {%- assign card_url = url | default: '#' -%}
+  {%- assign card_title = title -%}
+  {%- assign card_sub = subtitle -%}
+  {%- assign card_price = price -%}
+{%- endif -%}
+
+<article class="pc3">
+  <div class="im">
+    <a href="{{ card_url }}" aria-label="{{ card_title | escape }}">
+      {%- if has_product and product.featured_image -%}
+        {{ product.featured_image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '400,800', alt: card_title }}
+      {%- elsif image_url != blank -%}
+        {%- render 'pic', url: image_url, alt: card_title, width: 800, height: 1000 -%}
+      {%- elsif image != blank -%}
+        <img src="{{ image | asset_url }}" alt="{{ card_title | escape }}" width="800" height="1000" loading="lazy">
+      {%- else -%}
+        <span class="media-ph image"><span class="ph-label">Product image</span></span>
+      {%- endif -%}
+    </a>
+    {%- if tag != blank -%}<span class="tag">{{ tag }}</span>{%- endif -%}
+  </div>
+
+  <div class="bd">
+    {%- if eyebrow != blank -%}<p class="eyebrow">{{ eyebrow }}</p>{%- endif -%}
+    <h3 class="h3"><a href="{{ card_url }}" style="text-decoration:none">{{ card_title }}</a></h3>
+    {%- if card_sub != blank -%}<p class="small">{{ card_sub }}</p>{%- endif -%}
+
+    <div class="ft">
+      <span class="small"><b class="price" style="font-size:15px">{{ card_price }}</b></span>
+
+      {%- if has_product -%}
+        {%- if product.available -%}
+          {%- form 'product', product -%}
+            <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+            <button class="btn btn-p sm" type="submit">Add to Cart</button>
+          {%- endform -%}
+        {%- else -%}
+          <button class="btn btn-p sm" disabled>Sold out</button>
+        {%- endif -%}
+      {%- else -%}
+        <a class="btn btn-p sm" href="{{ card_url }}">Add to Cart</a>
+      {%- endif -%}
+    </div>
+  </div>
+</article>

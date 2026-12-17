@@ -1,0 +1,38 @@
+{%- comment -%}
+  Renders an image from whichever source a section has, in priority order:
+  an uploaded Shopify image, a Content > Files CDN url, or a theme asset.
+
+  CDN urls get a width parameter appended so Shopify resizes on delivery
+  rather than shipping the full original.
+
+  Params: image (image_picker), url (CDN url), asset (filename in assets/),
+          alt, style, width, height, eager (above-the-fold images)
+
+  `eager` matters for anything visible on load: a lazy image inside an
+  iframe, such as the theme editor's preview, may never come into view and
+  so never loads at all.
+{%- endcomment -%}
+{%- assign w = width | default: 1400 -%}
+{%- if eager -%}{%- assign load = 'eager' -%}{%- else -%}{%- assign load = 'lazy' -%}{%- endif -%}
+
+{%- if image != blank -%}
+  {{ image | image_url: width: w | image_tag:
+       loading: load, widths: '400,800,1400', alt: alt, style: style }}
+
+{%- elsif url != blank -%}
+  {%- if url contains '?' -%}
+    {%- assign src = url | append: '&width=' | append: w -%}
+  {%- else -%}
+    {%- assign src = url | append: '?width=' | append: w -%}
+  {%- endif -%}
+  <img src="{{ src }}"
+       alt="{{ alt | escape }}"
+       width="{{ w }}" height="{{ height | default: w }}"
+       loading="{{ load }}"{% if style != blank %} style="{{ style }}"{% endif %}>
+
+{%- elsif asset != blank -%}
+  <img src="{{ asset | asset_url }}"
+       alt="{{ alt | escape }}"
+       width="{{ w }}" height="{{ height | default: w }}"
+       loading="{{ load }}"{% if style != blank %} style="{{ style }}"{% endif %}>
+{%- endif -%}

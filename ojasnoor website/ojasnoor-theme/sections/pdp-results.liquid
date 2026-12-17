@@ -1,0 +1,61 @@
+{%- comment -%}
+  "Results you can see, measured." Before/after on the left, three stat
+  tiles on the right.
+{%- endcomment -%}
+<section class="section" style="padding-top:48px">
+  <div class="container stack g32">
+    <div class="row-between">
+      {%- render 'section-head', eyebrow: section.settings.eyebrow, heading: section.settings.heading -%}
+      {%- if section.settings.note != blank -%}
+        <p class="small">{{ section.settings.note }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="res" style="background:none">
+      <div class="grid" style="grid-template-columns:1.6fr 1fr;gap:24px">
+        <div>
+          {%- if section.settings.image != blank or section.settings.image_url != blank -%}
+            {%- render 'pic', image: section.settings.image, url: section.settings.image_url,
+                  alt: section.settings.image_alt, width: 1000 -%}
+          {%- else -%}
+            <div class="r169"><span class="media-ph image"><span class="ph-label">Before / after</span></span></div>
+          {%- endif -%}
+        </div>
+
+        <div class="stats3">
+          {%- for block in section.blocks -%}
+            <div {{ block.shopify_attributes }}>
+              <b>{{ block.settings.stat }}</b>
+              <span class="small">{{ block.settings.text }}</span>
+            </div>
+          {%- endfor -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "PDP results",
+  "max_blocks": 3,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Clinically measured" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Results you can see, measured." },
+    { "type": "textarea", "id": "note", "label": "Note" },
+    { "type": "image_picker", "id": "image", "label": "Before / after image" },
+    { "type": "text", "id": "image_url", "label": "or Files URL" },
+    { "type": "text", "id": "image_alt", "label": "Image alt text", "default": "Before and after" }
+  ],
+  "blocks": [
+    {
+      "type": "stat", "name": "Stat",
+      "settings": [
+        { "type": "text", "id": "stat", "label": "Figure" },
+        { "type": "textarea", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "PDP results", "blocks": [{ "type": "stat" }, { "type": "stat" }, { "type": "stat" }] }]
+}
+{% endschema %}

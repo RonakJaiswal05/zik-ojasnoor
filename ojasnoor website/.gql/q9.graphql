@@ -1,0 +1,1 @@
+mutation { blogCreate(blog: { title: "Journal", handle: "journal" }) { blog { id handle } userErrors { field message } } }

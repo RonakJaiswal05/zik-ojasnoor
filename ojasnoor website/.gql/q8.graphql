@@ -1,0 +1,1 @@
+query { blogs(first: 50) { nodes { id handle } } }

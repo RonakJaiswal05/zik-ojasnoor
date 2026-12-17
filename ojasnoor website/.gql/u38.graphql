@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/cbb7a129-a0a3-40b5-a6f2-fceb2b6ed1b3/ojn26-gallery-aura-3-props.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 gallery aura 3 props"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

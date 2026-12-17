@@ -1,0 +1,22 @@
+{
+  "aura desktop": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/aura-desktop.png?v=1794206278",
+    "file": "aura-desktop.png",
+    "id": "gid://shopify/MediaImage/35100401008817"
+  },
+  "aura mobile": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/aura-mobile.png?v=1794206289",
+    "file": "aura-mobile.png",
+    "id": "gid://shopify/MediaImage/35100401041585"
+  },
+  "bloom desktop": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/bloom-desktop.png?v=1794206300",
+    "file": "bloom-desktop.png",
+    "id": "gid://shopify/MediaImage/35100401500337"
+  },
+  "bloom mobile": {
+    "url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/bloom-mobile.png?v=1794206312",
+    "file": "bloom-mobile.png",
+    "id": "gid://shopify/MediaImage/35100401631409"
+  }
+}

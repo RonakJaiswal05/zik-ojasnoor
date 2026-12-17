@@ -1,0 +1,8 @@
+mutation {
+  m0: productCreateMedia(productId: "gid://shopify/Product/9185230192817", media: [{ originalSource: "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/oja-timeless-aura.jpg?v=1794209448", alt: "Oja Timeless Aura", mediaContentType: IMAGE }]) {
+    media { ... on MediaImage { id } } mediaUserErrors { field message }
+  }
+  m1: productCreateMedia(productId: "gid://shopify/Product/9185230225585", media: [{ originalSource: "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/oja-midnight-bloom.jpg?v=1794209439", alt: "Oja Midnight Bloom", mediaContentType: IMAGE }]) {
+    media { ... on MediaImage { id } } mediaUserErrors { field message }
+  }
+}

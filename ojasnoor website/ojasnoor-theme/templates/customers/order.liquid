@@ -1,0 +1,25 @@
+<section class="phero">
+  <div class="container stack g16">
+    <div class="crumb"><a href="{{ routes.root_url }}">Home</a><span>/</span><span>Order</span></div>
+    <p class="eyebrow">Your account</p>
+    <h1 class="h1">Order</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container stack g24">
+    <p class="h3">{{ order.name }}</p>
+    <p class="small">Placed {{ order.created_at | date: "%b %d, %Y" }}</p>
+    <div class="tblw">
+      <table class="tbl">
+        <thead><tr><th>Item</th><th>Qty</th><th>Total</th></tr></thead>
+        <tbody>
+          {%- for line in order.line_items -%}
+            <tr><td>{{ line.title }}</td><td>{{ line.quantity }}</td><td>{{ line.final_line_price | money }}</td></tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+    <p class="price">Total {{ order.total_price | money }}</p>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/3c43be85-4e3d-4526-b236-bedd2d16ba92/ojn26-pb-02-ritual-tall.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 pb 02 ritual tall"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

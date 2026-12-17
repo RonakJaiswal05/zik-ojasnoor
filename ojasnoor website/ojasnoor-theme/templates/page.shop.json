@@ -1,0 +1,112 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "shop-page",
+      "settings": {
+        "eyebrow": "Find your ritual",
+        "heading": "What does your skin want today?",
+        "intro": "Ayurveda doesn’t sort skin into “problems.” It reads what is out of balance, whether that’s heat, dryness or congestion, and restores it. Choose what you notice most, and we’ll show you the ritual that brings your skin back to its own natural light."
+      },
+      "blocks": {
+        "concern-1": {
+          "type": "concern",
+          "settings": {
+            "title": "Dullness",
+            "text": "Dullness is lost <i>Prabhā</i>, the light your skin reflects. It isn’t about colour. We restore the glow by cooling and clarifying, never by bleaching."
+          }
+        },
+        "concern-2": {
+          "type": "concern",
+          "settings": {
+            "title": "Dark spots & uneven tone",
+            "text": "Ayurveda links blotchiness to excess local heat. Classical <i>Varṇya</i> herbs help even-toned radiance return, on every skin tone."
+          }
+        },
+        "concern-3": {
+          "type": "concern",
+          "settings": {
+            "title": "Fine lines",
+            "text": "<i>Vayaḥsthāpana</i>, Charaka’s age-sustaining group, helps skin stay resilient. It works by softening the look of fine lines, not by “reversing” time."
+          }
+        },
+        "concern-5": {
+          "type": "concern",
+          "settings": {
+            "title": "Rough texture",
+            "text": "<i>Kānti</i> is a smooth, even canvas. Gentle renewal by night, refinement by day."
+          }
+        },
+        "concern-6": {
+          "type": "concern",
+          "settings": {
+            "title": "Tightness & sensitivity",
+            "text": "Cooling, unctuous botanicals such as Shatavari and centella calm the skin and rebuild its comfort."
+          }
+        },
+        "item-1": {
+          "type": "item",
+          "settings": {
+            "title": "Oja Timeless Aura",
+            "subtitle": "Ayurveda, without the oiliness. The glow of an oil, the lightness of water.",
+            "eyebrow": "Brightening",
+            "tag": "AM",
+            "image_asset": "",
+            "concerns": "Dullness, Dark spots & uneven tone, Rough texture, Dehydration",
+            "url": "/pages/pdp-aura"
+          }
+        },
+        "item-2": {
+          "type": "item",
+          "settings": {
+            "title": "Oja Midnight Bloom",
+            "subtitle": "Repair while you sleep. Wake up to skin that looks like yours, only brighter.",
+            "eyebrow": "Night repair",
+            "tag": "PM",
+            "image_asset": "",
+            "concerns": "Fine lines, Dark spots & uneven tone, Rough texture, Tightness & sensitivity",
+            "url": "/pages/pdp-bloom"
+          }
+        }
+      },
+      "block_order": [
+        "concern-1",
+        "concern-2",
+        "concern-3",
+        "concern-5",
+        "concern-6",
+        "item-1",
+        "item-2"
+      ]
+    },
+    "page_break_1": {
+      "type": "page-break",
+      "settings": {
+        "style": "statement",
+        "image_side": "right",
+        "eyebrow": "",
+        "heading": "Made in India, for <em>skin everywhere</em>.",
+        "text": "",
+        "background": "sand",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "",
+        "link_url": "",
+        "image": "shopify://shop_images/ojn26-pb-05-aura-texture-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-05-aura-texture-tall.jpg"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "page_break_1"
+  ]
+}

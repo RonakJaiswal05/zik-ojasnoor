@@ -1,0 +1,34 @@
+<section class="phero">
+  <div class="container stack g16">
+    <div class="crumb"><a href="{{ routes.root_url }}">Home</a><span>/</span><span>Create account</span></div>
+    <p class="eyebrow">Your account</p>
+    <h1 class="h1">Create account</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow stack g24">
+    {% form 'create_customer' %}
+      {{ form.errors | default_errors }}
+      <div class="fgrid">
+        <div class="field">
+          <label for="cr-first">First name</label>
+          <input class="input" id="cr-first" type="text" name="customer[first_name]" autocomplete="given-name">
+        </div>
+        <div class="field">
+          <label for="cr-last">Last name</label>
+          <input class="input" id="cr-last" type="text" name="customer[last_name]" autocomplete="family-name">
+        </div>
+        <div class="field full">
+          <label for="cr-email">Email</label>
+          <input class="input" id="cr-email" type="email" name="customer[email]" autocomplete="email" required>
+        </div>
+        <div class="field full">
+          <label for="cr-pass">Password</label>
+          <input class="input" id="cr-pass" type="password" name="customer[password]" autocomplete="new-password">
+        </div>
+      </div>
+      <div class="cta-row"><button class="btn btn-p" type="submit">Create account</button></div>
+    {% endform %}
+  </div>
+</section>

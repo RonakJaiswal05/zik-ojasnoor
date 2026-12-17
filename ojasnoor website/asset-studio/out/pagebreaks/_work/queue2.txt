@@ -1,0 +1,4 @@
+pb-shop tall out/pagebreaks/_work/shop2.txt reference/models/faces/ritu-1.jpg reference/models/faces/ritu-2.jpg shoot/aura-1.jpg shoot/bloom-1.jpg
+pb-shop wide out/pagebreaks/_work/shop2.txt reference/models/faces/ritu-1.jpg reference/models/faces/ritu-2.jpg shoot/aura-1.jpg shoot/bloom-1.jpg
+pb-story-1 wide out/pagebreaks/_work/story1b.txt reference/set-location/sets/village-kitchen/village-kitchen-01.jpeg shoot/aura-1.jpg shoot/aura-2.jpg
+pb-story-1 tall out/pagebreaks/_work/story1b.txt reference/set-location/sets/village-kitchen/village-kitchen-01.jpeg shoot/aura-1.jpg shoot/aura-2.jpg

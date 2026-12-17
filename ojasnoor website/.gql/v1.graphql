@@ -1,0 +1,9 @@
+mutation {
+    stagedUploadsCreate(input: [{
+      filename: "ojasnoor-banner-1.mp4", mimeType: "video/mp4", resource: VIDEO,
+      fileSize: "85115030", httpMethod: POST
+    }]) {
+      stagedTargets { url resourceUrl parameters { name value } }
+      userErrors { field message }
+    }
+  }

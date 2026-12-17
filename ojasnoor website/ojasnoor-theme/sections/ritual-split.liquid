@@ -1,0 +1,53 @@
+{%- comment -%}
+  Day / night ritual pair. The second panel carries `.n` for the night
+  treatment. Steps are entered one per line.
+{%- endcomment -%}
+<section class="section" style="padding-top:48px">
+  <div class="container">
+    <div class="rit">
+      {%- for block in section.blocks -%}
+        <div {% if block.settings.night %}class="n"{% endif %} {{ block.shopify_attributes }}>
+          <p class="eyebrow">{{ block.settings.eyebrow }}</p>
+          <h2 class="h2">{{ block.settings.heading }}</h2>
+          <p class="body">{{ block.settings.text }}</p>
+          <ol>
+            {%- assign steps = block.settings.steps | newline_to_br | split: '<br />' -%}
+            {%- for step in steps -%}
+              {%- assign trimmed = step | strip -%}
+              {%- if trimmed != blank -%}<li>{{ trimmed }}</li>{%- endif -%}
+            {%- endfor -%}
+          </ol>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ritual split",
+  "max_blocks": 2,
+  "blocks": [
+    {
+      "type": "ritual",
+      "name": "Ritual",
+      "settings": [
+        { "type": "checkbox", "id": "night", "label": "Night treatment", "default": false },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Prataha Carya" },
+        { "type": "text", "id": "heading", "label": "Heading", "default": "The Sunrise Shield" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "textarea", "id": "steps", "label": "Steps", "info": "One per line", "default": "Cleanse gently.\nMist.\nPress in serum.\nFinish with sunscreen." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ritual split",
+      "blocks": [
+        { "type": "ritual", "settings": { "night": false } },
+        { "type": "ritual", "settings": { "night": true, "eyebrow": "Ratri Carya", "heading": "The Lunar Ritual" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

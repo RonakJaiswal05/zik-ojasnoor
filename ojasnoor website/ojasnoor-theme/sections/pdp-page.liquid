@@ -1,0 +1,331 @@
+{%- comment -%}
+  Product detail, matching the design's `pdp2` layout: thumbnail rail and
+  gallery on the left, buy column on the right.
+
+  On a product template it binds to that product automatically: gallery,
+  title, type, description, price, sizes and add-to-cart all come from
+  Shopify. Section settings and blocks only override or fill in.
+  On a page template, pick the product in the section settings.
+
+  Block types: image (gallery), benefit, video, faq
+{%- endcomment -%}
+{%- if section.settings.product != blank -%}
+  {%- assign product = all_products[section.settings.product] -%}
+{%- endif -%}
+{%- assign has_product = false -%}
+{%- if product != blank and product.id -%}{%- assign has_product = true -%}{%- endif -%}
+{%- assign gallery = section.blocks | where: 'type', 'image' -%}
+{%- comment -%} Product photography first, then any extra gallery blocks. {%- endcomment -%}
+{%- assign p_images = '' | split: '' -%}
+{%- if has_product -%}{%- assign p_images = product.images -%}{%- endif -%}
+{%- assign slide_count = p_images.size | plus: gallery.size -%}
+{%- assign current = product.selected_or_first_available_variant -%}
+{%- assign benefits = section.blocks | where: 'type', 'benefit' -%}
+{%- assign videos = section.blocks | where: 'type', 'video' -%}
+{%- assign faqs = section.blocks | where: 'type', 'faq' -%}
+
+
+<div class="container pdp2" id="pdp" data-pdp-root="{{ section.id }}">
+  <div class="pg">
+    <div class="th">
+      {%- for image in p_images -%}
+        <button aria-label="Image {{ forloop.index }}"
+                aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
+                data-pdp-thumb="{{ forloop.index0 }}" style="position:relative">
+          {{ image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '' }}
+        </button>
+      {%- endfor -%}
+      {%- for block in gallery -%}
+        {%- assign n = forloop.index0 | plus: p_images.size -%}
+        <button aria-label="Image {{ n | plus: 1 }}"
+                aria-current="{% if n == 0 %}true{% else %}false{% endif %}"
+                data-pdp-thumb="{{ n }}" style="position:relative">
+          {%- if block.settings.image_asset != blank or block.settings.image_url != blank -%}
+            {%- render 'pic', url: block.settings.image_url, asset: block.settings.image_asset, alt: '', width: 200, height: 250 -%}
+          {%- else -%}
+            <span class="media-ph image"></span>
+          {%- endif -%}
+        </button>
+      {%- endfor -%}
+    </div>
+
+    <div class="mn">
+      {%- for image in p_images -%}
+        <div class="sl{% if forloop.first %} on{% endif %}" data-pdp-slide="{{ forloop.index0 }}">
+          <div class="zoomable" style="position:absolute;inset:0">
+            {{ image | image_url: width: 1400 | image_tag:
+                 widths: '600,1000,1400', sizes: '(min-width: 990px) 50vw, 100vw',
+                 loading: 'eager', alt: product.title,
+                 style: 'width:100%;height:100%;object-fit:cover' }}
+          </div>
+        </div>
+      {%- endfor -%}
+      {%- for block in gallery -%}
+        {%- assign n = forloop.index0 | plus: p_images.size -%}
+        <div class="sl{% if n == 0 %} on{% endif %}" data-pdp-slide="{{ n }}">
+          <div class="zoomable" style="position:absolute;inset:0">
+            {%- if block.settings.image_asset != blank or block.settings.image_url != blank -%}
+              {%- render 'pic', url: block.settings.image_url, asset: block.settings.image_asset,
+                    alt: section.settings.title, width: 1000, height: 1250,
+                    eager: true,
+                    style: 'width:100%;height:100%;object-fit:cover' -%}
+            {%- else -%}
+              <span class="media-ph image"><span class="ph-label">Product image</span></span>
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endfor -%}
+      <button class="arr" style="left:14px" aria-label="Previous image" data-pdp-step="-1">{%- render 'icon', icon: 'back', cls: 'sm' -%}</button>
+      <button class="arr" style="right:14px" aria-label="Next image" data-pdp-step="1">{%- render 'icon', icon: 'chev', cls: 'sm' -%}</button>
+      {%- if slide_count == 0 -%}
+        <div class="sl on"><span class="media-ph image"><span class="ph-label">Product image</span></span></div>
+      {%- endif -%}
+      <span class="cnt2" data-pdp-count>1 / {{ slide_count | at_least: 1 }}</span>
+    </div>
+  </div>
+
+  <div class="pb">
+    <div class="top">
+      <p class="eyebrow">{{ section.settings.kind | default: product.type }}</p>
+    </div>
+
+    <div class="stack g8">
+      <h1 class="h1" style="font-size:44px">{{ product.title | default: section.settings.title }}</h1>
+      <p class="sub">{{ section.settings.subtitle }}</p>
+    </div>
+
+    <div class="body pdp-desc">{{ section.settings.description | default: product.description }}</div>
+
+    {%- if benefits.size > 0 -%}
+      <div class="ben">
+        {%- for block in benefits -%}
+          <span {{ block.shopify_attributes }}><i>{%- render 'icon', icon: block.settings.icon, cls: 'sm' -%}</i>{{ block.settings.text }}</span>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+    <div class="stack g12">
+      <p class="eyebrow">Size</p>
+      <div class="szs">
+        {%- if has_product and product.has_only_default_variant == false -%}
+          {%- for v in product.variants -%}
+            <button type="button" aria-pressed="{% if v.id == current.id %}true{% else %}false{% endif %}"
+                    data-pdp-variant="{{ v.id }}" data-price="{{ v.price | money | escape }}"
+                    {% unless v.available %}disabled{% endunless %}>{{ v.title }}</button>
+          {%- endfor -%}
+        {%- else -%}
+          <button aria-pressed="true" type="button">{{ section.settings.size }}</button>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:baseline;gap:10px">
+      <span class="price" style="font-size:24px">
+        {%- if has_product -%}<span data-pdp-price>{{ current.price | money }}</span>{%- else -%}{{ section.settings.price }}{%- endif -%}
+      </span>
+      <span class="small">MRP inclusive of all taxes</span>
+    </div>
+
+    <div class="stack g12">
+      {%- if has_product and product.available -%}
+        {%- form 'product', product -%}
+          <input type="hidden" name="id" value="{{ current.id }}" data-pdp-variant-input>
+          <div class="bagrow">
+            <div class="qty lg">
+              <button type="button" data-pdp-qty="-1" aria-label="Decrease">{%- render 'icon', icon: 'minus', cls: 'sm' -%}</button>
+              <span data-pdp-qty-val>1</span>
+              <button type="button" data-pdp-qty="1" aria-label="Increase">{%- render 'icon', icon: 'plus', cls: 'sm' -%}</button>
+            </div>
+            <input type="hidden" name="quantity" value="1" data-pdp-qty-input>
+            <button class="btn btn-p full" type="submit">Add to Cart</button>
+          </div>
+        {%- endform -%}
+      {%- else -%}
+        <div class="bagrow">
+          <div class="qty lg">
+            <button type="button" data-pdp-qty="-1" aria-label="Decrease">{%- render 'icon', icon: 'minus', cls: 'sm' -%}</button>
+            <span data-pdp-qty-val>1</span>
+            <button type="button" data-pdp-qty="1" aria-label="Increase">{%- render 'icon', icon: 'plus', cls: 'sm' -%}</button>
+          </div>
+          <button class="btn btn-p full" disabled>Coming soon</button>
+        </div>
+      {%- endif -%}
+      <a class="btn btn-s full" href="/pages/contact">{%- render 'icon', icon: 'chat', cls: 'sm' -%} Chat with us</a>
+    </div>
+
+    <p class="small">{{ settings.free_shipping_note }}</p>
+    <hr class="hair">
+
+    {%- if videos.size > 0 -%}
+      <div class="www2" data-www>
+        <p class="www2-h">{{ section.settings.videos_heading | default: 'The what, why &amp; how' }}</p>
+        <ul class="www2-row" role="list">
+          {%- for block in videos -%}
+            {%- liquid
+              assign src = block.settings.video_url
+              if block.settings.video != blank
+                assign mp4 = block.settings.video.sources | where: 'format', 'mp4' | sort: 'height' | last
+                assign src = mp4.url
+              endif
+            -%}
+            <li {{ block.shopify_attributes }}>
+              <button class="www2-card" type="button" {% if src != blank %}data-www-src="{{ src }}"{% else %}disabled{% endif %} aria-label="Play: {{ block.settings.title | escape }}">
+                <span class="www2-im">
+                  {%- if block.settings.video != blank -%}
+                    {{ block.settings.video.preview_image | image_url: width: 600 | image_tag: loading: 'lazy', alt: '' }}
+                  {%- elsif block.settings.video_url != blank -%}
+                    <video src="{{ block.settings.video_url }}#t=0.1" muted playsinline preload="metadata" aria-hidden="true"></video>
+                  {%- elsif block.settings.image_asset != blank or block.settings.image_url != blank -%}
+                    {%- render 'pic', url: block.settings.image_url, asset: block.settings.image_asset, alt: '', width: 600, height: 700 -%}
+                  {%- else -%}
+                    <span class="www2-ph">Video</span>
+                  {%- endif -%}
+                  <span class="www2-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span>
+                </span>
+                <span class="www2-t">{{ block.settings.title }}</span>
+              </button>
+            </li>
+          {%- endfor -%}
+        </ul>
+      </div>
+      <dialog class="www2-modal" data-www-modal aria-label="Video">
+        <button class="www2-x" type="button" data-www-close aria-label="Close video">&times;</button>
+        <video controls playsinline data-www-player></video>
+      </dialog>
+    {%- endif -%}
+
+    <div>
+      {%- for block in faqs -%}
+        <div class="acc{% if forloop.first %} open{% endif %}" {{ block.shopify_attributes }}>
+          <button class="acc-h" type="button">{{ block.settings.heading }} <span class="pm"></span></button>
+          <div class="acc-b"><div><div>{{ block.settings.text }}</div></div></div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{%- comment -%}
+  Sticky buy bar. The main add-to-bag scrolls away on a page this long, so
+  it reappears at the foot once the buy column has passed.
+{%- endcomment -%}
+<div class="buybar" data-buybar="{{ section.id }}">
+  <div class="container buybar-in">
+    <div class="bb-t">
+      <b>{{ product.title | default: section.settings.title }}</b>
+      <span class="small">{% if has_product %}<span data-pdp-price>{{ current.price | money }}</span>{% else %}{{ section.settings.price }}{% endif %}</span>
+    </div>
+    {%- if has_product and product.available -%}
+      {%- form 'product', product -%}
+        <input type="hidden" name="id" value="{{ current.id }}" data-pdp-variant-input>
+        <button class="btn btn-p" type="submit">Add to Cart</button>
+      {%- endform -%}
+    {%- else -%}
+      <button class="btn btn-p" disabled>Coming soon</button>
+    {%- endif -%}
+  </div>
+</div>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-pdp-root="{{ section.id }}"]');
+    if (!root) return;
+
+    var slides = root.querySelectorAll('[data-pdp-slide]');
+    var thumbs = root.querySelectorAll('[data-pdp-thumb]');
+    var count  = root.querySelector('[data-pdp-count]');
+    var index  = 0;
+
+    function show(i) {
+      if (!slides.length) return;
+      index = (i + slides.length) % slides.length;
+      slides.forEach(function (s, n) { s.classList.toggle('on', n === index); });
+      thumbs.forEach(function (t, n) { t.setAttribute('aria-current', n === index ? 'true' : 'false'); });
+      if (count) count.textContent = (index + 1) + ' / ' + slides.length;
+    }
+
+    root.addEventListener('click', function (e) {
+      var thumb = e.target.closest('[data-pdp-thumb]');
+      if (thumb) { show(Number(thumb.dataset.pdpThumb)); return; }
+
+      var step = e.target.closest('[data-pdp-step]');
+      if (step) { show(index + Number(step.dataset.pdpStep)); return; }
+
+      var vb = e.target.closest('[data-pdp-variant]');
+      if (vb) {
+        root.querySelectorAll('[data-pdp-variant]').forEach(function (b) { b.setAttribute('aria-pressed', b === vb ? 'true' : 'false'); });
+        document.querySelectorAll('[data-pdp-variant-input]').forEach(function (i) { i.value = vb.dataset.pdpVariant; });
+        document.querySelectorAll('[data-pdp-price]').forEach(function (p) { p.innerHTML = vb.dataset.price; });
+        return;
+      }
+
+      var qty = e.target.closest('[data-pdp-qty]');
+      if (qty) {
+        var val = root.querySelector('[data-pdp-qty-val]');
+        var input = root.querySelector('[data-pdp-qty-input]');
+        var n = Math.max(1, parseInt(val.textContent, 10) + Number(qty.dataset.pdpQty));
+        val.textContent = n;
+        if (input) input.value = n;
+      }
+    });
+
+    var modal = document.querySelector('[data-www-modal]');
+    if (modal) {
+      var player = modal.querySelector('[data-www-player]');
+      root.addEventListener('click', function (e) {
+        var card = e.target.closest('[data-www-src]');
+        if (!card) return;
+        player.src = card.dataset.wwwSrc;
+        if (modal.showModal) modal.showModal(); else modal.setAttribute('open', '');
+        var pr = player.play(); if (pr && pr.catch) pr.catch(function () {});
+      });
+      function closeModal() { player.pause(); player.removeAttribute('src'); player.load(); if (modal.open) modal.close(); }
+      modal.addEventListener('click', function (e) { if (e.target === modal || e.target.closest('[data-www-close]')) closeModal(); });
+      modal.addEventListener('close', function () { player.pause(); });
+    }
+
+    /* Reveal the sticky bar once the main add-to-bag is out of view. */
+    var bar = document.querySelector('[data-buybar="{{ section.id }}"]');
+    var atc = root.querySelector('.bagrow');
+    if (bar && atc && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          bar.classList.toggle('on', !entry.isIntersecting && entry.boundingClientRect.top < 0);
+        });
+      }, { threshold: 0 }).observe(atc);
+    }
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Product page",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Shopify product (optional)" },
+    { "type": "text", "id": "title", "label": "Title" },
+    { "type": "text", "id": "kind", "label": "Kind" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle" },
+    { "type": "text", "id": "size", "label": "Size" },
+    { "type": "text", "id": "price", "label": "Price text" },
+    { "type": "html", "id": "description", "label": "Description" },
+    { "type": "text", "id": "videos_heading", "label": "Video strip heading", "default": "The what, why & how" }
+  ],
+  "blocks": [
+    { "type": "image", "name": "Gallery image", "settings": [
+      { "type": "text", "id": "image_url", "label": "Files image URL" },
+      { "type": "text", "id": "image_asset", "label": "or asset filename" } ] },
+    { "type": "benefit", "name": "Benefit", "settings": [
+      { "type": "text", "id": "icon", "label": "Icon" },
+      { "type": "text", "id": "text", "label": "Text" } ] },
+    { "type": "video", "name": "Video tile", "settings": [
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "video", "id": "video", "label": "Video" },
+      { "type": "text", "id": "video_url", "label": "or video file URL (.mp4)" },
+      { "type": "text", "id": "image_url", "label": "or poster Files URL" },
+      { "type": "text", "id": "image_asset", "label": "or poster asset" } ] },
+    { "type": "faq", "name": "Accordion", "settings": [
+      { "type": "text", "id": "heading", "label": "Heading" },
+      { "type": "html", "id": "text", "label": "Text" } ] }
+  ]
+}
+{% endschema %}

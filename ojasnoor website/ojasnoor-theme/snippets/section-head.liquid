@@ -1,0 +1,9 @@
+{%- comment -%}
+  Eyebrow + heading pair used across every page.
+  Params: eyebrow, heading, cls (default h2), center (bool)
+{%- endcomment -%}
+{%- assign _cls = cls | default: 'h2' -%}
+<div class="sechead{% if center %} center{% endif %}">
+  {%- if eyebrow != blank -%}<p class="eyebrow">{{ eyebrow }}</p>{%- endif -%}
+  <h2 class="{{ _cls }}">{{ heading }}</h2>
+</div>

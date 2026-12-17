@@ -1,0 +1,13 @@
+# sets-c log (14 Dec)
+READY out/sets/village-kitchen-v2.jpg | codex in-scene gen, no labelfix | village-kitchen-01/02, old v2, aura-1/2 | bottle ~310px vs hand wrist-fingertip ~500px (0.62, ~11cm), shorter than mortar width; label clean maroon, all 5 lines correct
+READY out/sets/santorini-v2.jpg | codex in-scene gen, no labelfix | santorini-02/03, bloom-1/3 | bottle 530px vs riser ~805px (0.66x, ~11cm), amphora far bigger; powder blue, label clean maroon, all lines correct; light is soft daylight more than blue hour
+READY out/sets/crater-lake-v4.jpg | codex in-scene gen, no labelfix | crater-lake-02/05, old v4 (composition), bloom-1/2 | bottle 545px vs front tealight glass 355px (1.54x, under the 1.75x limit); planks foreshortened by low camera so plank count is not a valid ruler here; label maroon, lines correct; caveat: bottle reads pale blue-grey under moonlight, Devanagari dot looks like a short dash
+READY out/sets/santorini-v4.jpg | codex in-scene gen, no labelfix | santorini-04/01, bloom-2/3 | bottle 340px vs riser ~570px (0.60x, ~10.5cm); several steps rising behind; blue-hour sky; powder blue, label maroon, all lines correct (small at 1x, legible)
+READY out/sets/crater-lake-v4.jpg | (replaces earlier line) codex in-scene gen try b, no labelfix | crater-lake-02/05, old v4, bloom-1/2 | bottle 720px vs front tealight glass 435px (1.66x, under 1.75x); label maroon, all lines incl. correct ओजस · नूर; bottle pale powder blue under moonlight
+NOTE 16:05 Codex image generation hit the account usage limit ("try again at 8:53 PM"); all 10 try-b jobs after 16:05 returned NO IMAGE. No further generation possible before the 16:25 stop.
+SKIPPED santorini-v1 | try a oversized (bottle ~1010px vs riser ~300px, >3x); try b blocked by Codex usage limit | old file left untouched (still FAIL)
+SKIPPED santorini-v3 | try a oversized (bottle 780px ~2x the cream bowl width, ~20cm); try b blocked by usage limit | old file left untouched
+SKIPPED crater-lake-v2 | try a oversized (bottle ~900px, spans ~5 planks); try b blocked by usage limit | old file left untouched
+SKIPPED crater-lake-v3 | try a oversized (bottle ~885px, ~5 planks); label + cap shape were correct; try b blocked by usage limit | old file left untouched
+SKIPPED village-kitchen-v4 | try a has a PERFECT label (all lines, maroon) but bottle 755px = 1.9x the 400px katori diameter (target 1.5x), so ~25% oversized; try b blocked by usage limit | candidate kept at out/_work/gen/sc-village-kitchen-v4-a.png, not copied to out/sets (lead may choose to accept it over the current garbled-label file)
+SKIPPED boho-pergola-v1 | try a oversized (bottles 550px vs tray ~1300px, 0.42 vs target 0.25), labels clean, no ghosts; try b blocked by usage limit | old file left untouched

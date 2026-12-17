@@ -1,0 +1,68 @@
+{%- comment -%}
+  A+ content: the editorial image modules on a product page (ritual, why,
+  ingredients, how to use, texture, the pair). Each module is a square
+  image with its type already set in the artwork. Two per row on desktop,
+  one per row on phones. The section stays hidden while it has no images.
+{%- endcomment -%}
+{%- liquid
+  assign shown = 0
+  for block in section.blocks
+    if block.settings.image != blank or block.settings.image_url != blank
+      assign shown = shown | plus: 1
+    endif
+  endfor
+-%}
+{%- if shown > 0 or request.design_mode -%}
+<section class="apl" style="--apl-bg: {{ section.settings.background }}">
+  <div class="apl-in">
+    {%- if section.settings.eyebrow != blank or section.settings.heading != blank -%}
+      <header class="apl-head">
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2 class="apl-title">{{ section.settings.heading }}</h2>{%- endif -%}
+      </header>
+    {%- endif -%}
+    <div class="apl-grid">
+      {%- for block in section.blocks -%}
+        {%- if block.settings.image != blank or block.settings.image_url != blank -%}
+          <figure class="apl-item" {{ block.shopify_attributes }}>
+            {%- render 'pic', image: block.settings.image, url: block.settings.image_url,
+                 alt: block.settings.alt, width: 1200, height: 1200 -%}
+          </figure>
+        {%- elsif request.design_mode -%}
+          <figure class="apl-item apl-empty" {{ block.shopify_attributes }}><span>A+ image</span></figure>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "A+ content",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading" },
+    {
+      "type": "select", "id": "background", "label": "Background", "default": "var(--ivory, #fbf8f4)",
+      "options": [
+        { "value": "var(--ivory, #fbf8f4)", "label": "Ivory" },
+        { "value": "var(--sand, #efe6da)", "label": "Sand" },
+        { "value": "#0b1733", "label": "Night" }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "module", "name": "A+ image",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image (square)" },
+        { "type": "text", "id": "image_url", "label": "or Files image URL" },
+        { "type": "text", "id": "alt", "label": "Alt text" }
+      ]
+    }
+  ],
+  "presets": [ { "name": "A+ content", "blocks": [ { "type": "module" }, { "type": "module" } ] } ]
+}
+{% endschema %}

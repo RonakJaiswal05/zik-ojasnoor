@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "journal-article",
+      "settings": {
+        "title": "Tone, Canvas, Light",
+        "category": "Ayurveda 101",
+        "read_time": "6 min read",
+        "dek": "Varṇa, Kānti and Prabhā: three words that dismantle the idea of “fair”.",
+        "image_asset": "",
+        "body": "<p>Language shapes desire. For the better part of a century, the beauty industry across South Asia taught a single word to stand for good skin, and that word was <em>fair</em>. It is worth remembering, then, that the region’s own classical science of the body never used it this way. Ayurveda’s vocabulary for beautiful skin is more exact, more humane and, frankly, more interesting. It separates three things the word “fair” collapses into one.</p> <h2>Varṇa: the tone you were given</h2> <p><b>Varṇa</b> (वर्ण) is complexion, the inherited baseline of pigment that Ayurveda calls <em>prakṛti varṇa</em>, the complexion of one’s nature. The classical texts describe a range of healthy complexions: <em>kṛṣṇa</em>, the dusky; <em>śyāma</em>, the wheatish or tawny; and <em>gaura</em>, the fair. They are described, not ranked. None is presented as a correction of another.</p> <p>This has a precise consequence for how we should read the word <b>varṇya</b>, “beneficial to complexion”, used of certain herbs. A <em>varṇya</em> herb is not one that makes skin paler. It is one that restores a complexion to its clearest and most even expression, a process the texts call <em>varṇa-prasādana</em>: the settling of blotchiness, the softening of marks, the return of evenness, all on the tone a person already has.</p> <div class=\"pull\">A dusky complexion can carry breathtaking radiance; a fair one can look entirely dull. Glow is not a colour.</div> <h2>Kānti: the quality of the canvas</h2> <p>If Varṇa is the pigment, <b>Kānti</b> (कान्ति) is the surface on which it is laid. In this sense it is the texture and uniformity of the skin: smoothness, refined-looking pores and an even density. The texts tie it to <em>twak-sāra</em>, the “essence” of healthy skin tissue, a state in which the skin is well-formed, supple and whole. Kānti responds to the unglamorous disciplines of skincare: gentle renewal of the surface, steady hydration, and a barrier kept intact rather than scoured.</p> <p>It is also, perhaps, the most underrated of the three. Much of what we read as “luminous” skin is really excellent Kānti: a smooth surface returns light coherently, while a rough one scatters it into a matte haze.</p> <h2>Prabhā: the light itself</h2> <p><b>Prabhā</b> (प्रभा) is radiance: the dynamic, light-returning quality we describe as a glow from within. Its independence from colour is the subtle and important insight. Prabhā belongs to every complexion equally, and can be present or absent in any of them. Ayurveda assigns its governance to <em>Bhrājaka Pitta</em>, the metabolic fire seated in the skin (blog 03). When that fire burns evenly, neither inflamed nor sluggish, the skin glows. Herbs described as <em>prabhā-vardhaka</em>, radiance-enhancing, saffron foremost among them, are the tradition’s instruments for bringing that light back.</p> <h2>A better set of questions</h2> <p>Separating tone, canvas and light changes the questions we bring to a product. Not “will this make me fairer?”, but three sharper ones. Will it help my tone settle into evenness (Varṇa)? Will it smooth and plump my surface (Kānti)? Will it give back the light my skin reflects (Prabhā)? These are the three objectives on which every OjasNoor formula is built. Oja Timeless Aura addresses Varṇa and Prabhā through classical complexion herbs and saffron. Oja Midnight Bloom rebuilds Kānti overnight.</p> <h2>Why the words matter</h2> <p>To refuse the vocabulary of whitening is not only a matter of conscience, though it is that too. It is a matter of fidelity. A brand that claims Ayurvedic heritage and then sells fairness has misread its own sources. Ours speak of evenness, clarity and light, and so do we.</p>",
+        "sources": "",
+        "banner_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B02-banner-skin-drinks-light.png?v=1794209220"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "question": "What does varṇya mean in Ayurveda?",
+            "answer": "Varṇya means beneficial to complexion: restoring clarity and an even tone to one’s natural complexion. It does not denote lightening."
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "question": "Can darker skin tones have a glow?",
+            "answer": "Yes. Ayurveda places radiance (Prabhā) independent of colour and describes dusky, wheatish and fair complexions as equally healthy."
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "question": "How do I improve skin texture, or Kānti?",
+            "answer": "Through consistent hydration, gentle surface renewal (ideally at night) and protection of the skin barrier with nourishing, unctuous ingredients."
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

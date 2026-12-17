@@ -1,0 +1,167 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "list": {
+      "type": "journal-index",
+      "settings": {
+        "categories": "All, Rituals, Ingredients, The Science, Ayurveda 101"
+      },
+      "blocks": {
+        "entry-1": {
+          "type": "entry",
+          "settings": {
+            "title": "The Water and the Oil",
+            "category": "The Science",
+            "read_time": "6 min read",
+            "excerpt": "On what makes skincare Ayurvedic, and why it was never only about oil.",
+            "image_asset": "",
+            "url": "/pages/journal-water-based-ayurvedic-skincare",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B04-cover-aqueous-difference.png?v=1794209272"
+          }
+        },
+        "entry-2": {
+          "type": "entry",
+          "settings": {
+            "title": "Tone, Canvas, Light",
+            "category": "Ayurveda 101",
+            "read_time": "6 min read",
+            "excerpt": "Varṇa, Kānti and Prabhā: three words that dismantle the idea of “fair”.",
+            "image_asset": "",
+            "url": "/pages/journal-varna-kanti-prabha-ayurveda-glowing-skin",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B02-cover-skin-drinks-light.png?v=1794209230"
+          }
+        },
+        "entry-3": {
+          "type": "entry",
+          "settings": {
+            "title": "The Fire Within the Skin",
+            "category": "The Science",
+            "read_time": "7 min read",
+            "excerpt": "Bhrājaka Pitta, the seven layers, and an ancient theory of absorption.",
+            "image_asset": "",
+            "url": "/pages/journal-bhrajaka-pitta-seven-layers-of-skin",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B01-cover-ojas-glow.png?v=1794209208"
+          }
+        },
+        "entry-4": {
+          "type": "entry",
+          "settings": {
+            "title": "The Orchestra, Not the Soloist",
+            "category": "The Science",
+            "read_time": "5 min read",
+            "excerpt": "On Saṁyoga, and the quiet intelligence of combination.",
+            "image_asset": "",
+            "url": "/pages/journal-ayurvedic-formulation-synergy",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B07-cover-clinically-dosed.png?v=1794209336"
+          }
+        },
+        "entry-5": {
+          "type": "entry",
+          "settings": {
+            "title": "Two Lives a Day",
+            "category": "Rituals",
+            "read_time": "6 min read",
+            "excerpt": "Dinacharya, the Sunrise Shield and the Lunar Ritual.",
+            "image_asset": "",
+            "url": "/pages/journal-ayurvedic-skincare-routine-morning-night",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B06-cover-rituals-over-routines.png?v=1794209306"
+          }
+        },
+        "entry-6": {
+          "type": "entry",
+          "settings": {
+            "title": "The Constitution of Skin",
+            "category": "Ayurveda 101",
+            "read_time": "6 min read",
+            "excerpt": "Prakriti, and the personal logic beneath every routine.",
+            "image_asset": "",
+            "url": "/pages/journal-vata-pitta-kapha-skin-type",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B09-cover-ingredient-glossary.png?v=1794209367"
+          }
+        },
+        "entry-7": {
+          "type": "entry",
+          "settings": {
+            "title": "Six Seasons, One Skin",
+            "category": "Rituals",
+            "read_time": "6 min read",
+            "excerpt": "Ṛtucaryā, and the art of anticipating change.",
+            "image_asset": "",
+            "url": "/pages/journal-ritucharya-seasonal-skincare-india",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B10-cover-letters-from-formulary.png?v=1794209389"
+          }
+        },
+        "entry-8": {
+          "type": "entry",
+          "settings": {
+            "title": "The Grain of Kings",
+            "category": "Ingredients",
+            "read_time": "7 min read",
+            "excerpt": "Njavara, Njavarakizhi, and the classical science of fermentation.",
+            "image_asset": "",
+            "url": "/pages/journal-njavara-rice-water-for-skin",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B08-cover-njavara-rice.png?v=1794209347"
+          }
+        },
+        "entry-9": {
+          "type": "entry",
+          "settings": {
+            "title": "Saffron, Turmeric and the Eladi Lineage",
+            "category": "Ingredients",
+            "read_time": "7 min read",
+            "excerpt": "Complexion herbs, read without the distortion of fairness.",
+            "image_asset": "",
+            "url": "/pages/journal-saffron-turmeric-eladi-even-skin-tone",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B03-cover-kumkuma-to-curcumin.png?v=1794209252"
+          }
+        },
+        "entry-10": {
+          "type": "entry",
+          "settings": {
+            "title": "On Staying",
+            "category": "Ingredients",
+            "read_time": "7 min read",
+            "excerpt": "Vayaḥsthāpana, Shatavari, Centella, and a more honest idea of time.",
+            "image_asset": "",
+            "url": "/pages/journal-shatavari-centella-skin-longevity",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B05-cover-centella-through-centuries.png?v=1794209283"
+          }
+        }
+      },
+      "block_order": [
+        "entry-1",
+        "entry-2",
+        "entry-3",
+        "entry-4",
+        "entry-5",
+        "entry-6",
+        "entry-7",
+        "entry-8",
+        "entry-9",
+        "entry-10"
+      ]
+    },
+    "banner": {
+      "type": "image-hero",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B01-alt-ojas-glow.png?v=1794209188",
+        "eyebrow": "The Journal",
+        "heading": "Notes on skin, herbs and the texts.",
+        "text": "Where the evidence and the tradition actually meet.",
+        "placeholder_label": "Journal banner"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "list"
+  ]
+}

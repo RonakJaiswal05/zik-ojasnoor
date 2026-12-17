@@ -1,0 +1,31 @@
+{%- paginate collection.products by 12 -%}
+  <section class="phero">
+    <div class="container stack g16">
+      <p class="eyebrow">Shop</p>
+      <h1 class="h1">{{ collection.title }}</h1>
+      {%- if collection.description != blank -%}
+        <p class="lead">{{ collection.description | strip_html }}</p>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stack g32">
+      <div class="grid3 hscroll-m">
+        {%- for product in collection.products -%}
+          {%- render 'product-card', product: product, eyebrow: product.type -%}
+        {%- else -%}
+          <p class="body">No products in this collection yet.</p>
+        {%- endfor -%}
+      </div>
+
+      {%- if paginate.pages > 1 -%}
+        <div class="cta-row">{{ paginate | default_pagination }}</div>
+      {%- endif -%}
+    </div>
+  </section>
+{%- endpaginate -%}
+
+{% schema %}
+{ "name": "Collection", "settings": [] }
+{% endschema %}

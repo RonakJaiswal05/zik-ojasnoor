@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#fff;color:#57311F;padding:20px}
+.a{font:500 60px 'Instrument Sans'} .b{font:400 60px 'Nunito'} .c{font:400 60px serif}</style></head>
+<body><div class="a">Instrument Sans Rag 123</div><div class="b">Nunito Rag 123</div><div class="c">Fallback serif Rag</div>
+<div id="r" style="font:20px monospace"></div>
+<script>document.fonts.ready.then(()=>{document.getElementById('r').textContent=[...document.fonts].filter(f=>f.status=='loaded').map(f=>f.family+' '+f.weight).join(' | ')})</script>
+</body></html>

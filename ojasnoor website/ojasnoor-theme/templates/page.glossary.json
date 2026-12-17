@@ -1,0 +1,159 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "crumb": "Glossary",
+        "eyebrow": "Glossary",
+        "heading": "Ayurvedic words, in plain English.",
+        "lead": "<p>Every Sanskrit word we use, explained. Start here whenever a term on the site or in the journal is new to you.</p>"
+      }
+    },
+    "list": {
+      "type": "page-glossary",
+      "settings": {
+        "primary_text": "Botanicals & Actives",
+        "primary_url": "/pages/ingredients",
+        "secondary_text": "Read the journal",
+        "secondary_url": "/pages/journal"
+      },
+      "blocks": {
+        "term-1": {
+          "type": "term",
+          "settings": {
+            "term": "Ojas",
+            "definition": "The body’s vital essence: the inner glow of health."
+          }
+        },
+        "term-2": {
+          "type": "term",
+          "settings": {
+            "term": "Bhrājaka Pitta",
+            "definition": "The skin’s own metabolic fire. It governs glow, temperature and the absorption of what you apply."
+          }
+        },
+        "term-3": {
+          "type": "term",
+          "settings": {
+            "term": "Varṇa · Kānti · Prabhā",
+            "definition": "Even tone · a smooth canvas · radiance, the light your skin reflects."
+          }
+        },
+        "term-4": {
+          "type": "term",
+          "settings": {
+            "term": "Varṇya",
+            "definition": "Complexion-promoting: improves clarity and even tone, never whitening."
+          }
+        },
+        "term-5": {
+          "type": "term",
+          "settings": {
+            "term": "Rasāyana",
+            "definition": "Rejuvenation: deep nourishment that feeds the skin’s root layers."
+          }
+        },
+        "term-6": {
+          "type": "term",
+          "settings": {
+            "term": "Vayaḥsthāpana",
+            "definition": "Age-sustaining: helps skin stay firm and resilient."
+          }
+        },
+        "term-7": {
+          "type": "term",
+          "settings": {
+            "term": "Tvacya",
+            "definition": "Skin-enriching: good for the skin."
+          }
+        },
+        "term-8": {
+          "type": "term",
+          "settings": {
+            "term": "Śīta · Uṣṇa",
+            "definition": "Cooling · heating potency of a herb."
+          }
+        },
+        "term-9": {
+          "type": "term",
+          "settings": {
+            "term": "Snigdha · Rūkṣa",
+            "definition": "Unctuous and moisturising · dry."
+          }
+        },
+        "term-10": {
+          "type": "term",
+          "settings": {
+            "term": "Srotas",
+            "definition": "The skin’s micro-channels for nourishment and waste."
+          }
+        },
+        "term-11": {
+          "type": "term",
+          "settings": {
+            "term": "Dinacharya · Ṛtucaryā",
+            "definition": "The daily routine · the seasonal routine."
+          }
+        },
+        "term-12": {
+          "type": "term",
+          "settings": {
+            "term": "Sapta Twacha",
+            "definition": "The seven layers of skin in classical anatomy."
+          }
+        },
+        "term-13": {
+          "type": "term",
+          "settings": {
+            "term": "Sandhāna Kalpanā",
+            "definition": "Ayurvedic fermentation pharmacy."
+          }
+        },
+        "term-14": {
+          "type": "term",
+          "settings": {
+            "term": "Mukha Abhyanga",
+            "definition": "Facial massage."
+          }
+        },
+        "term-15": {
+          "type": "term",
+          "settings": {
+            "term": "Prakriti",
+            "definition": "Your natural constitution: Vāta, Pitta or Kapha."
+          }
+        }
+      },
+      "block_order": [
+        "term-1",
+        "term-2",
+        "term-3",
+        "term-4",
+        "term-5",
+        "term-6",
+        "term-7",
+        "term-8",
+        "term-9",
+        "term-10",
+        "term-11",
+        "term-12",
+        "term-13",
+        "term-14",
+        "term-15"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "list"
+  ]
+}

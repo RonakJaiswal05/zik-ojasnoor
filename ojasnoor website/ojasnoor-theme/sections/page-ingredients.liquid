@@ -1,0 +1,171 @@
+{%- comment -%}
+  Botanicals & Actives. One block per ingredient, assigned to a group
+  (botanical or active) and tagged so the chip row can filter client-side.
+{%- endcomment -%}
+{%- comment -%}
+  Grouping is done with an explicit test inside each loop: Liquid's `where`
+  filter cannot traverse a nested path such as 'settings.group', and quietly
+  returns nothing when asked to.
+{%- endcomment -%}
+{%- assign bot_count = 0 -%}
+{%- assign act_count = 0 -%}
+{%- for block in section.blocks -%}
+  {%- if block.settings.group == 'active' -%}
+    {%- assign act_count = act_count | plus: 1 -%}
+  {%- else -%}
+    {%- assign bot_count = bot_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1 class="h1">{{ section.settings.heading }}</h1>
+    <p class="lead">{{ section.settings.intro }}</p>
+  </div>
+</section>
+
+<div class="fbar">
+  <div class="container fbar-in">
+    <div class="seg2" role="group" aria-label="Jump to">
+      <button aria-pressed="true" data-jump="botanicals">Botanicals</button>
+      <button aria-pressed="false" data-jump="actives">Actives</button>
+    </div>
+    <span class="small hide-m">{{ bot_count }} botanicals &middot; {{ act_count }} actives</span>
+  </div>
+</div>
+
+{%- assign filters = 'All,Brighten,Calm,Hydrate,Renew' | split: ',' -%}
+
+<section class="section" id="botanicals">
+  <div class="container stack g32">
+    <div class="row-between">
+      {%- render 'section-head', eyebrow: 'The heritage', heading: 'Our botanicals' -%}
+      <div class="chips">
+        {%- for f in filters -%}
+          <button class="chip" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" data-filter="botanicals" data-tag="{{ f }}">{{ f }}</button>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="grid3" data-grid="botanicals">
+      {%- for block in section.blocks -%}
+        {%- unless block.settings.group == 'active' -%}
+        <div class="icard" data-tags="{{ block.settings.tags | downcase }}" {{ block.shopify_attributes }}>
+          <div class="t">
+            {%- render 'pic', image: block.settings.image, url: block.settings.image_url,
+                  asset: block.settings.image_asset, alt: block.settings.name,
+                  width: 500, eager: true -%}
+          </div>
+          <div class="icp">
+            <p class="eyebrow">{{ block.settings.latin }}</p>
+            <h3 class="h3">{{ block.settings.name }}</h3>
+            <p class="body" style="margin-top:4px">{{ block.settings.benefit }}</p>
+          </div>
+        </div>
+        {%- endunless -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white" id="actives">
+  <div class="container stack g32">
+    <div class="row-between">
+      {%- render 'section-head', eyebrow: 'The innovation', heading: 'Our actives' -%}
+      <div class="chips">
+        {%- for f in filters -%}
+          <button class="chip" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" data-filter="actives" data-tag="{{ f }}">{{ f }}</button>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="grid3" data-grid="actives">
+      {%- for block in section.blocks -%}
+        {%- if block.settings.group == 'active' -%}
+        <div class="icard" data-tags="{{ block.settings.tags | downcase }}" {{ block.shopify_attributes }}>
+          <div class="t">
+            {%- render 'pic', image: block.settings.image, url: block.settings.image_url,
+                  asset: block.settings.image_asset, alt: block.settings.name,
+                  width: 500, eager: true -%}
+          </div>
+          <div class="icp">
+            <p class="eyebrow">{{ block.settings.latin }}</p>
+            <h3 class="h3">{{ block.settings.name }}</h3>
+            <p class="body" style="margin-top:4px">{{ block.settings.benefit }}</p>
+          </div>
+        </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    document.addEventListener('click', function (e) {
+      var jump = e.target.closest('[data-jump]');
+      if (jump) {
+        var target = document.getElementById(jump.dataset.jump);
+        document.querySelectorAll('[data-jump]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b === jump ? 'true' : 'false');
+        });
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+
+      var chip = e.target.closest('[data-filter]');
+      if (!chip) return;
+
+      var which = chip.dataset.filter;
+      var tag   = (chip.dataset.tag || '').toLowerCase();
+      var grid  = document.querySelector('[data-grid="' + which + '"]');
+      if (!grid) return;
+
+      document.querySelectorAll('[data-filter="' + which + '"]').forEach(function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+
+      grid.querySelectorAll('.icard').forEach(function (card) {
+        var tags = (card.dataset.tags || '').toLowerCase();
+        card.hidden = tag !== 'all' && tags.indexOf(tag) === -1;
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Ingredients page",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The heritage + the innovation" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Botanicals & Actives" },
+    { "type": "textarea", "id": "intro", "label": "Intro", "default": "The clinical file defends the dose. The classical texts defend the heritage." }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Ingredient",
+      "settings": [
+        {
+          "type": "select",
+          "id": "group",
+          "label": "Group",
+          "options": [
+            { "value": "botanical", "label": "Botanical" },
+            { "value": "active", "label": "Active" }
+          ],
+          "default": "botanical"
+        },
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "image_asset", "label": "Image asset filename" },
+        { "type": "text", "id": "image_url", "label": "Shopify Files image URL" },
+        { "type": "text", "id": "name", "label": "Name" },
+        { "type": "text", "id": "latin", "label": "Latin name or source" },
+        { "type": "textarea", "id": "benefit", "label": "What it does for skin" },
+        { "type": "text", "id": "tags", "label": "Tags (comma separated)", "info": "Brighten, Calm, Hydrate, Renew" }
+      ]
+    }
+  ]
+}
+{% endschema %}

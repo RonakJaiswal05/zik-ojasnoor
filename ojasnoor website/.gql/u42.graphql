@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/2f5d8cab-e878-494e-b723-0dd069b523a5/ojn26-gallery-bloom-1-front.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 gallery bloom 1 front"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

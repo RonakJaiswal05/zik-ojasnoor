@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/7a4048bd-7dd8-4c51-8ad4-9b459a579b85/ojn26-aplus-aura-3-ingredients.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 aplus aura 3 ingredients"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

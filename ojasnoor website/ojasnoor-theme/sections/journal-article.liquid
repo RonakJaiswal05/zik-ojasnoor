@@ -1,0 +1,90 @@
+{%- comment -%}
+  A journal entry rendered as a page. Used for the design's own articles
+  until they exist as real Shopify blog articles, at which point
+  templates/article.json takes over for /blogs/... URLs.
+{%- endcomment -%}
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">{{ section.settings.category }} &middot; {{ section.settings.read_time }}</p>
+    <h1 class="h1">{{ section.settings.title }}</h1>
+    {%- if section.settings.dek != blank -%}
+      <p class="lead">{{ section.settings.dek }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{%- comment -%} Full-bleed banner. The source crops are 1916 wide. {%- endcomment -%}
+{%- if section.settings.banner_url != blank or section.settings.image_asset != blank -%}
+  <div class="article-banner">
+    {%- if section.settings.banner_url != blank -%}
+      <img src="{{ section.settings.banner_url }}&width=1600"
+           srcset="{{ section.settings.banner_url }}&width=900 900w,
+                   {{ section.settings.banner_url }}&width=1400 1400w,
+                   {{ section.settings.banner_url }}&width=1916 1916w"
+           sizes="100vw"
+           alt="{{ section.settings.title | escape }}"
+           width="1916" height="821" fetchpriority="high">
+    {%- else -%}
+      <img src="{{ section.settings.image_asset | asset_url }}"
+           alt="{{ section.settings.title | escape }}"
+           width="1916" height="821">
+    {%- endif -%}
+  </div>
+{%- endif -%}
+
+<section class="section">
+  <div class="container narrow article">
+    {{ section.settings.body }}
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="stack g16" style="padding-top:24px">
+        <p class="eyebrow">Common questions</p>
+        <div>
+          {%- for block in section.blocks -%}
+            <div class="acc" {{ block.shopify_attributes }}>
+              <button class="acc-h" type="button">{{ block.settings.question }} <span class="pm"></span></button>
+              <div class="acc-b"><div><div><p class="body">{{ block.settings.answer }}</p></div></div></div>
+            </div>
+          {%- endfor -%}
+        </div>
+      </div>
+    {%- endif -%}
+
+    {%- if section.settings.sources != blank -%}
+      <div class="stack g12" style="padding-top:32px">
+        <p class="eyebrow">Sources</p>
+        <p class="small">{{ section.settings.sources }}</p>
+      </div>
+    {%- endif -%}
+
+    <div class="cta-row" style="padding-top:40px">
+      <a class="btn btn-s" href="/pages/journal">All entries</a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Journal article",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title" },
+    { "type": "text", "id": "category", "label": "Category" },
+    { "type": "text", "id": "read_time", "label": "Read time" },
+    { "type": "textarea", "id": "dek", "label": "Standfirst" },
+    { "type": "text", "id": "banner_url", "label": "Banner image URL (wide)" },
+    { "type": "text", "id": "image_asset", "label": "or asset filename" },
+    { "type": "html", "id": "body", "label": "Body" },
+    { "type": "html", "id": "sources", "label": "Sources" }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question" },
+        { "type": "textarea", "id": "answer", "label": "Answer" }
+      ]
+    }
+  ]
+}
+{% endschema %}

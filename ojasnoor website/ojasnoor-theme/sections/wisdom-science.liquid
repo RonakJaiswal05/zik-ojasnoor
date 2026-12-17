@@ -1,0 +1,42 @@
+{%- comment -%}
+  Two-up editorial split. The first half sits on a dark scrim, the second on
+  a light one, matching the `.ws-half.dark` / `.light` treatments.
+{%- endcomment -%}
+<section class="ws">
+  {%- for block in section.blocks -%}
+    <a class="ws-half {{ block.settings.tone }}" href="{{ block.settings.url }}" {{ block.shopify_attributes }}>
+      {%- render 'pic', image: block.settings.image, asset: block.settings.image_asset, alt: block.settings.image_alt -%}
+      <div class="ws-copy{% if block.settings.tone == 'dark' %} on-dark{% endif %}">
+        <p class="eyebrow">{{ block.settings.eyebrow }}</p>
+        <h3 class="h1" style="font-size:40px">{{ block.settings.heading }}</h3>
+        <p>{{ block.settings.text }}</p>
+        <span class="btn {% if block.settings.tone == 'dark' %}btn-si{% else %}btn-s{% endif %}" style="align-self:flex-start;margin-top:8px">{{ block.settings.cta }} &rarr;</span>
+      </div>
+    </a>
+  {%- endfor -%}
+</section>
+
+{% schema %}
+{
+  "name": "Wisdom & science",
+  "max_blocks": 2,
+  "blocks": [
+    {
+      "type": "half",
+      "name": "Half",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "image_asset", "label": "Image asset filename" },
+        { "type": "text", "id": "image_alt", "label": "Image alt text" },
+        { "type": "select", "id": "tone", "label": "Scrim", "options": [ { "value": "dark", "label": "Dark" }, { "value": "light", "label": "Light" } ], "default": "dark" },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The heritage" },
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Ancient Wisdom" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "text", "id": "cta", "label": "Link text", "default": "View our botanicals" },
+        { "type": "url", "id": "url", "label": "Link" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Wisdom & science", "blocks": [{ "type": "half" }, { "type": "half", "settings": { "tone": "light" } }] }]
+}
+{% endschema %}

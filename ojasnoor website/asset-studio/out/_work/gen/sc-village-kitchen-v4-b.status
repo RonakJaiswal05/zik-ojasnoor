@@ -1,0 +1,21 @@
+NO IMAGE for sc-village-kitchen-v4-b (sid=01a2741e-c55e-7f92-8096-2998f22c46e1)
+Reading prompt from stdin...
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.177.1
+--------
+workdir: C:\Users\HP\OneDrive\Desktop\ZIK\Ojasnoor\ojasnoor website\asset-studio
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2741e-c55e-7f92-8096-2998f22c46e1
+--------
+user
+Use your image generation tool to create this image. Attached images, in order: first real film-set photos of the location (recreate this exact location faithfully: same architecture, materials, colours, light; remove all people and wedding props), then real product photos (reproduce the bottle exactly: shape, colour, label). Photorealistic luxury skincare campaign photograph, shot on a Phase One IQ4 medium-format camera with a 120mm macro lens, real optical depth of field, fine natural film grain, true-to-life materials. No illustration, no CGI look, no AI gloss, no text or watermark anywhere except the printed product label. THE PRODUCT (reproduce it exactly as in the attached photos): a pill-shaped bottle with a rounded bottom and a tall cylindrical cap of the same diameter, matte satin finish, blush ivory / warm off-white colour, a thin seam line between cap and body. Printed label on the body in deep maroon-brown ink, centred, top to bottom: small 'oja' mark then 'TIMELESS AURA' in serif capitals; below it 'Firming Radiance Serum'; then the large 'OjasNoor' wordmark with 'ओजस · नूर' in Devanagari under it; then small 'Aloesin-Peptide'. The bottle is upright and faces the camera squarely, exactly the shape and proportions of the photos, about 10.5 cm tall. Scene: the rustic Indian village kitchen set, warm morning window light; the Aura bottle stands on a low carved wooden stand (chowki), with three small brass katoris in front: one of turmeric powder, one of saffron threads, one of milk-white creamy serum. SCALE: each katori is 7 cm in diameter; the bottle is 10.5 cm tall, about 1.5 times a katori's diameter. The katoris sit beside the bottle on the same chowki top, and the bottle is NOT taller than one and a half katori diameters. Camera about 70 cm away, 85mm at f/4, showing the whole chowki with its carved legs and more of the kitchen; the label is still sharp: 'oja TIMELESS AURA', 'Firming Radiance Serum', 'OjasNoor', 'ओजस · नूर', 'Aloesin-Peptide' spelled exactly. The label ink is deep maroon-brown (never navy, never black). Exactly ONE label, printed only on the bottle body below the cap seam; nothing printed on the cap; no text anywhere else in the image (no text on walls, curtains or fabric). The label must be crisp and legible: the camera is close to the product. Any visible serum is an opaque, creamy, milk-white lotion (never golden, clear or gel). FORMAT: portrait 4:5. Alternative take: slightly different camera angle and framing from a first attempt. Photorealistic, no CGI look.
+ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 8:53 PM.
+ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 8:53 PM.

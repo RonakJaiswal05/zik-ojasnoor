@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/c49aec50-fd08-421f-ae78-a1952af4efae/ojn26-pb-06-story-courtyard-wide.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 pb 06 story courtyard wide"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

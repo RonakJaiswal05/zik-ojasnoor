@@ -1,0 +1,100 @@
+{%- comment -%}
+  Search results.
+
+  Shopify searches products, pages and articles. The previous version only
+  rendered products and dropped the rest on the floor, so a search that
+  matched a journal entry showed a result count above an empty grid.
+  Products render as cards; pages and articles render as linked entries.
+{%- endcomment -%}
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">Search</p>
+    <h1 class="h1">
+      {%- if search.performed -%}
+        {{ search.results_count }} result{% unless search.results_count == 1 %}s{% endunless %} for &ldquo;{{ search.terms }}&rdquo;
+      {%- else -%}
+        Search
+      {%- endif -%}
+    </h1>
+
+    <form class="sbox" action="{{ routes.search_url }}" method="get" role="search" style="max-width:560px">
+      {%- render 'icon', icon: 'search', cls: 'sm' -%}
+      <input type="search" name="q" value="{{ search.terms | escape }}"
+             placeholder="Search products, ingredients, concerns" aria-label="Search">
+      <button class="link" type="submit">Search</button>
+    </form>
+  </div>
+</section>
+
+{%- if search.performed -%}
+  {%- paginate search.results by 24 -%}
+
+    {%- comment -%} Products first, as cards. {%- endcomment -%}
+    {%- assign product_count = 0 -%}
+    {%- for item in search.results -%}
+      {%- if item.object_type == 'product' -%}{%- assign product_count = product_count | plus: 1 -%}{%- endif -%}
+    {%- endfor -%}
+
+    {%- if product_count > 0 -%}
+      <section class="section" style="padding-bottom:0">
+        <div class="container stack g24">
+          <p class="eyebrow">Products</p>
+          <div class="grid3 hscroll-m">
+            {%- for item in search.results -%}
+              {%- if item.object_type == 'product' -%}
+                {%- render 'product-card', product: item, eyebrow: item.type -%}
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        </div>
+      </section>
+    {%- endif -%}
+
+    {%- comment -%} Then pages and journal entries, as a readable list. {%- endcomment -%}
+    {%- assign other_count = search.results_count | minus: product_count -%}
+    {%- if other_count > 0 -%}
+      <section class="section">
+        <div class="container stack g24">
+          <p class="eyebrow">Pages &amp; journal</p>
+          <div class="stack g16" style="max-width:760px">
+            {%- for item in search.results -%}
+              {%- unless item.object_type == 'product' -%}
+                <a class="rcard" href="{{ item.url }}" style="text-decoration:none">
+                  <p class="eyebrow">
+                    {%- if item.object_type == 'article' -%}Journal{%- else -%}Page{%- endif -%}
+                  </p>
+                  <p class="h3" style="font-size:17px">{{ item.title }}</p>
+                  {%- if item.content != blank -%}
+                    <p class="small">{{ item.content | strip_html | truncate: 150 }}</p>
+                  {%- endif -%}
+                </a>
+              {%- endunless -%}
+            {%- endfor -%}
+          </div>
+        </div>
+      </section>
+    {%- endif -%}
+
+    {%- if search.results_count == 0 -%}
+      <section class="section">
+        <div class="container empty">
+          <p class="h3">Nothing matched &ldquo;{{ search.terms }}&rdquo;.</p>
+          <p class="small">Try an ingredient, a concern, or browse the ritual.</p>
+          <div class="cta-row" style="justify-content:center">
+            <a class="btn btn-p" href="/pages/shop">Shop by concern</a>
+            <a class="btn btn-s" href="/pages/ingredients">Botanicals &amp; Actives</a>
+          </div>
+        </div>
+      </section>
+    {%- endif -%}
+
+    {%- if paginate.pages > 1 -%}
+      <div class="container cta-row" style="padding-bottom:64px">{{ paginate | default_pagination }}</div>
+    {%- endif -%}
+
+  {%- endpaginate -%}
+{%- endif -%}
+
+{% schema %}
+{ "name": "Search", "settings": [] }
+{% endschema %}

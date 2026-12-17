@@ -1,0 +1,20 @@
+<section class="phero">
+  <div class="container stack g16">
+    <div class="crumb"><a href="{{ routes.root_url }}">Home</a><span>/</span><span>Addresses</span></div>
+    <p class="eyebrow">Your account</p>
+    <h1 class="h1">Addresses</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container stack g24">
+    {%- for address in customer.addresses -%}
+      <div class="rcard">
+        <p class="small">{{ address | format_address }}</p>
+      </div>
+    {%- else -%}
+      <p class="body">No saved addresses.</p>
+    {%- endfor -%}
+    <a class="link" href="{{ routes.account_url }}">Back to account &rarr;</a>
+  </div>
+</section>

@@ -1,0 +1,79 @@
+{%- comment -%}
+  The real blog index, styled like the journal page. Categories are built
+  from the articles' own first tag, so the chip row needs no configuration.
+{%- endcomment -%}
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">The Journal</p>
+    <h1 class="h1">{{ blog.title }}</h1>
+    {%- if section.settings.intro != blank -%}
+      <p class="lead">{{ section.settings.intro }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{%- paginate blog.articles by 12 -%}
+  <section class="section" style="padding-top:48px" data-blog-root>
+    <div class="container stack g32">
+      {%- if blog.all_tags.size > 0 -%}
+        <div class="chips">
+          <button class="chip" aria-pressed="true" data-cat="all">All</button>
+          {%- for tag in blog.all_tags -%}
+            <button class="chip" aria-pressed="false" data-cat="{{ tag | downcase | handle }}">{{ tag }}</button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+      <div class="grid3 hscroll-m">
+        {%- for article in blog.articles -%}
+          <a class="jcard" href="{{ article.url }}" data-cat="{{ article.tags.first | downcase | handle }}">
+            <div class="imgw">
+              {%- if article.image -%}
+                {{ article.image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '400,800', alt: article.title }}
+              {%- endif -%}
+            </div>
+            <p class="eyebrow">
+              {%- if article.tags.first != blank -%}{{ article.tags.first }} &middot; {% endif -%}
+              {{ article.published_at | date: '%b %d, %Y' }}
+            </p>
+            <p class="h3">{{ article.title }}</p>
+            <p class="small">{{ article.excerpt_or_content | strip_html | truncate: 100 }}</p>
+          </a>
+        {%- else -%}
+          <p class="body">No entries yet.</p>
+        {%- endfor -%}
+      </div>
+
+      {%- if paginate.pages > 1 -%}
+        <div class="cta-row">{{ paginate | default_pagination }}</div>
+      {%- endif -%}
+    </div>
+  </section>
+{%- endpaginate -%}
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-blog-root]');
+    if (!root) return;
+    root.addEventListener('click', function (e) {
+      var chip = e.target.closest('.chip[data-cat]');
+      if (!chip) return;
+      var cat = chip.dataset.cat;
+      root.querySelectorAll('.chip').forEach(function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      root.querySelectorAll('.jcard').forEach(function (card) {
+        card.hidden = cat !== 'all' && card.dataset.cat !== cat;
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Blog",
+  "settings": [
+    { "type": "textarea", "id": "intro", "label": "Intro", "default": "Notes on skin, herbs and the texts." }
+  ]
+}
+{% endschema %}

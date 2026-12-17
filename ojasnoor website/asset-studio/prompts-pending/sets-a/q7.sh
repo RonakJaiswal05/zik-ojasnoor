@@ -1,0 +1,2 @@
+./gen.sh rajasthan-palace-v4 rajasthan-palace-v4b.txt reference/models/faces/ritu-1.jpg reference/models/faces/ritu-2.jpg reference/set-location/sets/rajasthan-palace/rajasthan-palace-01.jpeg shoot/aura-1.jpg
+./gen.sh rajasthan-palace-v2 rajasthan-palace-v2b.txt reference/set-location/sets/rajasthan-palace/rajasthan-palace-03.jpeg reference/set-location/sets/rajasthan-palace/rajasthan-palace-04.jpeg shoot/aura-1.jpg shoot/aura-3.jpg

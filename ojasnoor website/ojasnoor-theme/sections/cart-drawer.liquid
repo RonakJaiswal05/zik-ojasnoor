@@ -1,0 +1,126 @@
+{%- comment -%}
+  Slide-out bag. Rendered inside the drawer shell in theme.liquid and
+  re-fetched through the Section Rendering API (`?sections=cart-drawer`)
+  after every cart mutation, so the markup here is the single source of
+  truth for the drawer's contents.
+{%- endcomment -%}
+<div class="dr-h">
+  <p class="h3">Your bag ({{ cart.item_count }})</p>
+  <button class="ibtn" aria-label="Close bag" data-act="closeAll">
+    {%- render 'icon', icon: 'close' -%}
+  </button>
+</div>
+
+{%- if cart.item_count > 0 -%}
+  <div class="dr-b stack g16">
+    <p class="small" style="color:var(--brown);display:flex;gap:8px;align-items:center">
+      {%- render 'icon', icon: 'truck', cls: 'sm' -%}
+      {{ settings.free_shipping_note }}
+    </p>
+
+    <div>
+      {%- for item in cart.items -%}
+        <div class="cline" data-line="{{ forloop.index }}">
+          <div class="thumb">
+            <a href="{{ item.url }}">
+              {%- if item.image -%}
+                {{ item.image | image_url: width: 200 | image_tag: loading: 'lazy', alt: item.title }}
+              {%- endif -%}
+            </a>
+          </div>
+
+          <div class="cl-m">
+            {%- if item.product.type != blank -%}
+              <p class="eyebrow">{{ item.product.type }}</p>
+            {%- endif -%}
+            <p class="h3" style="font-size:15px">
+              <a href="{{ item.url }}" style="text-decoration:none">{{ item.product.title }}</a>
+            </p>
+            {%- unless item.variant.title contains 'Default' -%}
+              <p class="small">{{ item.variant.title }}</p>
+            {%- endunless -%}
+          </div>
+
+          <div class="cl-r">
+            <span class="price" style="font-size:15px">{{ item.final_line_price | money }}</span>
+
+            <div class="qty">
+              <button aria-label="Decrease" data-cart-qty="{{ forloop.index }}" data-to="{{ item.quantity | minus: 1 }}">&minus;</button>
+              <span>{{ item.quantity }}</span>
+              <button aria-label="Increase" data-cart-qty="{{ forloop.index }}" data-to="{{ item.quantity | plus: 1 }}">+</button>
+            </div>
+
+            <button class="rm" data-cart-qty="{{ forloop.index }}" data-to="0">Remove</button>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    {%- comment -%}
+      "Complete the routine": the first upsell block whose product is not
+      already in the bag.
+    {%- endcomment -%}
+    {%- assign upsell = null -%}
+    {%- for block in section.blocks -%}
+      {%- assign candidate = all_products[block.settings.product] -%}
+      {%- if candidate == blank or upsell != null -%}{%- continue -%}{%- endif -%}
+      {%- assign in_cart = false -%}
+      {%- for item in cart.items -%}
+        {%- if item.product.id == candidate.id -%}{%- assign in_cart = true -%}{%- endif -%}
+      {%- endfor -%}
+      {%- unless in_cart -%}{%- assign upsell = candidate -%}{%- endunless -%}
+    {%- endfor -%}
+
+    {%- if upsell != null -%}
+      <div class="upsell">
+        <div class="thumb">
+          {%- if upsell.featured_image -%}
+            {{ upsell.featured_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: upsell.title }}
+          {%- endif -%}
+        </div>
+        <div class="stack g8">
+          <p class="eyebrow">Complete the routine</p>
+          <p class="h3" style="font-size:15px">{{ upsell.title }}</p>
+          <p class="small">{{ upsell.price | money }}</p>
+        </div>
+        {%- form 'product', upsell -%}
+          <input type="hidden" name="id" value="{{ upsell.selected_or_first_available_variant.id }}">
+          <button class="btn btn-s sm" type="submit">Add</button>
+        {%- endform -%}
+      </div>
+    {%- endif -%}
+  </div>
+
+  <div class="dr-f">
+    <div class="srow tot" style="border:0;padding:0">
+      <span>Subtotal</span><span>{{ cart.total_price | money }}</span>
+    </div>
+    <p class="small" style="margin-top:-6px">Shipping calculated at checkout</p>
+    <a class="btn btn-p full" href="{{ routes.cart_url }}/checkout">Checkout</a>
+    <a class="link" style="align-self:center" href="{{ routes.cart_url }}">View bag</a>
+  </div>
+{%- else -%}
+  <div class="dr-b">
+    <div class="empty">
+      <p class="h3">Your bag is empty.</p>
+      <p class="small">Your ritual is waiting.</p>
+      <a class="btn btn-p" href="{{ routes.all_products_collection_url }}">Find your ritual</a>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Cart drawer",
+  "max_blocks": 4,
+  "blocks": [
+    {
+      "type": "upsell",
+      "name": "Upsell product",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product" }
+      ]
+    }
+  ]
+}
+{% endschema %}

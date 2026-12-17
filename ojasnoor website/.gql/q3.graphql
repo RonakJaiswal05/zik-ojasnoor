@@ -1,0 +1,20 @@
+mutation {
+  c0: pageCreate(page: { title: "Journal", handle: "journal", templateSuffix: "journal", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c1: pageCreate(page: { title: "Shop by Concern", handle: "shop", templateSuffix: "shop", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c2: pageCreate(page: { title: "Oja Timeless Aura", handle: "pdp-aura", templateSuffix: "pdp-aura", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c3: pageCreate(page: { title: "Oja Midnight Bloom", handle: "pdp-bloom", templateSuffix: "pdp-bloom", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c4: pageCreate(page: { title: "Rice Milk Spray", handle: "pdp-rice", templateSuffix: "pdp-rice", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c5: pageCreate(page: { title: "The Water and the Oil", handle: "journal-water-based-ayurvedic-skincare", templateSuffix: "journal-water-based-ayurvedic-skincare", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+}

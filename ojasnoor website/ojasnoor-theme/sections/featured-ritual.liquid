@@ -1,0 +1,120 @@
+{%- comment -%}
+  "The ritual collection": product cards plus a bundle strip.
+
+  Products attach themselves. In order of preference:
+    1. Blocks, each pointing at a Shopify product — for a hand-picked order
+       and card copy written for the design.
+    2. The chosen collection, if there are no blocks.
+    3. Every product in the store, if neither is set.
+
+  Image, title, price, link and add-to-cart all come from the product. The
+  block's text fields only show while a product is not yet available to the
+  Online Store, so the row is never empty.
+{%- endcomment -%}
+{%- assign limit = section.settings.limit -%}
+{%- if section.settings.collection != blank -%}
+  {%- assign source = section.settings.collection.products -%}
+{%- else -%}
+  {%- assign source = collections.all.products -%}
+{%- endif -%}
+
+<section class="section" style="padding-bottom:0">
+  <div class="container stack g32">
+    <div class="row-between" style="align-items:center">
+      {%- render 'section-head', eyebrow: section.settings.eyebrow, heading: section.settings.heading -%}
+      <a class="link" href="{{ section.settings.link_url | default: routes.all_products_collection_url }}">Shop all &rarr;</a>
+    </div>
+
+    <div class="grid3 hscroll-m">
+      {%- if section.blocks.size > 0 -%}
+        {%- for block in section.blocks limit: limit -%}
+          {%- render 'product-card',
+                product: all_products[block.settings.product],
+                image: block.settings.image,
+                image_url: block.settings.image_url,
+                title: block.settings.title,
+                subtitle: block.settings.subtitle,
+                price: block.settings.price,
+                url: block.settings.url,
+                tag: block.settings.tag,
+                eyebrow: block.settings.eyebrow -%}
+        {%- endfor -%}
+      {%- else -%}
+        {%- for item in source limit: limit -%}
+          {%- render 'product-card', product: item, eyebrow: item.type -%}
+        {%- endfor -%}
+      {%- endif -%}
+    </div>
+
+    {%- if section.settings.bundle_heading != blank -%}
+      <div class="bundle2">
+        <div class="bimgs">
+          {%- if section.blocks.size > 0 -%}
+            {%- for block in section.blocks limit: limit -%}
+              {%- assign p = all_products[block.settings.product] -%}
+              <div style="background:{{ block.settings.tint | default: '#EDE0CD' }};position:relative;overflow:hidden">
+                {%- if p != blank and p.featured_image -%}
+                  {{ p.featured_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '', style: 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover' }}
+                {%- elsif block.settings.image_url != blank -%}
+                  {%- render 'pic', url: block.settings.image_url, alt: '', width: 200,
+                        style: 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover' -%}
+                {%- endif -%}
+              </div>
+            {%- endfor -%}
+          {%- else -%}
+            {%- for item in source limit: limit -%}
+              <div style="background:#EDE0CD;position:relative;overflow:hidden">
+                {%- if item.featured_image -%}
+                  {{ item.featured_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '', style: 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover' }}
+                {%- endif -%}
+              </div>
+            {%- endfor -%}
+          {%- endif -%}
+        </div>
+        <div class="stack g8" style="flex:1;min-width:0">
+          <p class="h3">{{ section.settings.bundle_heading }}</p>
+          <p class="small">{{ section.settings.bundle_text }}</p>
+        </div>
+        <a class="btn btn-p" href="{{ section.settings.bundle_url | default: routes.all_products_collection_url }}">{{ section.settings.bundle_cta }}</a>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured ritual",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The ritual collection" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Two products. One considered ritual." },
+    { "type": "collection", "id": "collection", "label": "Collection", "info": "Used when there are no product blocks. Leave empty for all products." },
+    { "type": "range", "id": "limit", "label": "Products shown", "min": 2, "max": 6, "step": 1, "default": 3 },
+    { "type": "url", "id": "link_url", "label": "Shop all link" },
+    { "type": "text", "id": "bundle_heading", "label": "Bundle heading" },
+    { "type": "text", "id": "bundle_text", "label": "Bundle text" },
+    { "type": "text", "id": "bundle_cta", "label": "Bundle button", "default": "Add the set" },
+    { "type": "url", "id": "bundle_url", "label": "Bundle link" }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Product",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product" },
+        { "type": "textarea", "id": "subtitle", "label": "Card text", "info": "Leave empty to use the product description." },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+        { "type": "text", "id": "tag", "label": "Corner tag" },
+        { "type": "text", "id": "tint", "label": "Bundle tile colour" },
+        { "type": "header", "content": "Fallback", "info": "Shown only until the product is available to the Online Store." },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "text", "id": "price", "label": "Price text" },
+        { "type": "text", "id": "image_url", "label": "Image URL" },
+        { "type": "text", "id": "image", "label": "or theme asset" },
+        { "type": "url", "id": "url", "label": "Link" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Featured ritual" }]
+}
+{% endschema %}

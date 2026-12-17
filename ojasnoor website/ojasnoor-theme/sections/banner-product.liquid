@@ -1,0 +1,158 @@
+{%- comment -%}
+  Banner – Product stage. One product on a coloured stage. Image, name, price and link come from the product.
+  Revolves through its slides; rendering lives in snippets/banner-slides.
+{%- endcomment -%}
+{%- render 'banner-slides', section: section, style: 'product', default_align: 'right' -%}
+
+{% schema %}
+{
+  "name": "Banner – Product stage",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Change slides automatically",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "speed",
+      "label": "Seconds per slide",
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "unit": "s",
+      "default": 6
+    },
+    {
+      "type": "select",
+      "id": "height",
+      "label": "Height",
+      "options": [
+        {
+          "value": "wide",
+          "label": "Wide banner"
+        },
+        {
+          "value": "tall",
+          "label": "Tall"
+        },
+        {
+          "value": "screen",
+          "label": "Full screen"
+        }
+      ],
+      "default": "tall"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Accessible name",
+      "default": "Featured"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "text",
+          "id": "plan",
+          "label": "Planned for",
+          "info": "Team note, e.g. 'Weeks 47–48'. Not shown on the site."
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "select",
+          "id": "align",
+          "label": "Copy position",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "right",
+          "info": "Which side the copy sits on."
+        },
+        {
+          "type": "color",
+          "id": "bg",
+          "label": "Panel colour",
+          "default": "#EDE0CD"
+        },
+        {
+          "type": "header",
+          "content": "Image (optional)",
+          "info": "Leave empty to use the product photo."
+        },
+        {
+          "type": "image_picker",
+          "id": "image_pick",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "image",
+          "label": "or image URL"
+        },
+        {
+          "type": "header",
+          "content": "Copy"
+        },
+        {
+          "type": "text",
+          "id": "eyebrow",
+          "label": "Eyebrow"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "label": "Heading",
+          "info": "Leave empty to use the product name."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "cta",
+          "label": "Button text",
+          "default": "Shop now"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Link",
+          "info": "Leave empty to link to the product."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Banner – Product stage",
+      "blocks": [
+        {
+          "type": "slide"
+        },
+        {
+          "type": "slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

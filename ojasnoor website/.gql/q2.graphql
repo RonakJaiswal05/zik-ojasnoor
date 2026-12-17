@@ -1,0 +1,20 @@
+mutation {
+  c0: pageCreate(page: { title: "Our Story", handle: "story", templateSuffix: "story", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c1: pageCreate(page: { title: "The Ritual", handle: "ritual", templateSuffix: "ritual", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c2: pageCreate(page: { title: "Botanicals & Actives", handle: "ingredients", templateSuffix: "ingredients", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c3: pageCreate(page: { title: "Glossary", handle: "glossary", templateSuffix: "glossary", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c4: pageCreate(page: { title: "FAQ", handle: "faq", templateSuffix: "faq", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+  c5: pageCreate(page: { title: "Policies", handle: "policies", templateSuffix: "policies", isPublished: true }) {
+    page { handle } userErrors { field message }
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "src": "C:/Users/HP/Downloads/Ojasnoor (Banner 1).mp4",
+    "name": "ojasnoor-banner-1.mp4",
+    "id": "gid://shopify/Video/35444830109873",
+    "status": "READY",
+    "filename": "ojasnoor-banner-1.mp4",
+    "sources": [
+      "480p mp4",
+      "1080p mp4",
+      "720p mp4",
+      "1080p m3u8"
+    ]
+  },
+  {
+    "src": "C:/Users/HP/Downloads/Ojasnoor (Banner 2).mp4",
+    "name": "ojasnoor-banner-2.mp4",
+    "id": "gid://shopify/Video/35444834730161",
+    "status": "READY",
+    "filename": "ojasnoor-banner-2.mp4",
+    "sources": [
+      "480p mp4",
+      "1080p mp4",
+      "720p mp4",
+      "1080p m3u8"
+    ]
+  }
+]

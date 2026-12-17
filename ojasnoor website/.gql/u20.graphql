@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/2a468820-6223-47eb-bffa-b6ec5a57ae1f/ojn26-aplus-bloom-5-texture.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 aplus bloom 5 texture"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

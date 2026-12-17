@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "journal-article",
+      "settings": {
+        "title": "Six Seasons, One Skin",
+        "category": "Rituals",
+        "read_time": "6 min read",
+        "dek": "Ṛtucaryā, and the art of anticipating change.",
+        "image_asset": "",
+        "body": "<p>Western skincare tends to plan in four seasons, if it plans seasonally at all. The subcontinent has always counted six: late winter, spring, summer, monsoon, autumn and early winter. Anyone who has lived through a Delhi December and then a Kolkata July knows the skin feels each one distinctly. Ayurveda’s seasonal practice, <b>Ṛtucaryā</b>, adapts daily conduct to the turning year, on the understanding that the doshas themselves rise and recede with the weather.</p> <h2>The grammar of change</h2> <p>The texts describe a three-part movement for each dosha. First it <b>accumulates</b> quietly (<em>chaya</em>), then it <b>aggravates</b> and becomes visible (<em>prakopa</em>), and finally it <b>subsides</b> (<em>praśama</em>). The elegance of the model lies in its foresight. The most skilful time to address an imbalance is before it shows. Seasonal skincare, rightly practised, is not reactive but anticipatory.</p> <h2>Late winter into spring: Śiśira and Vasanta</h2> <p>The cold leaves its dryness. Then, as spring warms, Kapha begins to move and skin can feel heavy, sluggish and dull. The task is to nourish and renew. Use unctuous, cooling layers built on Shatavari to repair winter’s dryness. As spring settles in, reintroduce gentle evening renewal to lift the tired surface. Oja Midnight Bloom anchors this part of the year.</p> <h2>Summer into autumn: Grīṣma and Śarad</h2> <p>Heat, sweat, sun and water loss. Pitta reaches its height, and with it come flushing, sensitivity and the deepening of uneven tone. The task is to cool and protect: śīta, cooling, botanicals such as aloe, clarifying actives for evenness, and sunscreen without exception. Oja Timeless Aura leads by day. A chilled mist is the simplest, most effective way to calm an overheated skin.</p> <div class=\"pull\">The most skilful time to address an imbalance is before it shows.</div> <h2>Monsoon into early winter: Varṣā and Hemanta</h2> <p>The rains bring humidity, congestion and the breakouts that come with them. Then, as the air turns, dryness returns. The body’s fire and Vāta are both unsettled. The task is to purify and rebuild. During the rains, choose light, non-greasy textures and purifying botanicals such as Tulsi (patch-test first). As winter approaches, turn to barrier-strengthening centella. It is in the monsoon, above all, that heavy oils feel most mistaken and aqueous formulas most at home.</p> <table class=\"t\"> <tr><th>Season</th><th>Tendency</th><th>Emphasis</th><th>Lead</th></tr> <tr><td>Śiśira → Vasanta</td><td>Dryness, then Kapha</td><td>Nourish, renew</td><td>Midnight Bloom</td></tr> <tr><td>Grīṣma → Śarad</td><td>Pitta; water loss</td><td>Cool, protect</td><td>Timeless Aura</td></tr> <tr><td>Varṣā → Hemanta</td><td>Vāta and fire unsettled</td><td>Purify, rebuild</td><td>Midnight Bloom</td></tr> </table>",
+        "sources": "",
+        "banner_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B10-banner-letters-from-formulary.png?v=1794209378"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "question": "What are the six Ayurvedic seasons?",
+            "answer": "Śiśira (late winter), Vasanta (spring), Grīṣma (summer), Varṣā (monsoon), Śarad (autumn) and Hemanta (early winter)."
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "question": "How should I change my skincare for the monsoon?",
+            "answer": "Favour light, non-greasy hydration, gentle purification and barrier support, and set heavy oils aside until the air dries."
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

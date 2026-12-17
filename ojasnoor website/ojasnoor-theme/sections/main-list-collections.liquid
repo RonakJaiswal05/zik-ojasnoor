@@ -1,0 +1,17 @@
+<section class="phero">
+  <div class="container stack g16"><h1 class="h1">Collections</h1></div>
+</section>
+<section class="section">
+  <div class="container grid3 hscroll-m">
+    {%- for collection in collections -%}
+      <a class="jcard" href="{{ collection.url }}">
+        <div class="imgw">{%- if collection.featured_image -%}{{ collection.featured_image | image_url: width: 800 | image_tag: loading: "lazy", alt: collection.title }}{%- endif -%}</div>
+        <p class="h3">{{ collection.title }}</p>
+      </a>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Collections list", "settings": [] }
+{% endschema %}

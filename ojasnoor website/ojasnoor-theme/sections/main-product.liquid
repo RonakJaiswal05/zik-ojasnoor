@@ -1,0 +1,222 @@
+{%- comment -%} PDP: sticky gallery left, buy column right. {%- endcomment -%}
+
+<div class="pdp">
+  <div class="gal">
+    <div class="thumbs">
+      {%- for image in product.images limit: 5 -%}
+        <button aria-current="{% if forloop.first %}true{% else %}false{% endif %}" data-gal-thumb="{{ forloop.index0 }}">
+          {{ image | image_url: width: 160 | image_tag: loading: 'lazy', alt: image.alt }}
+        </button>
+      {%- endfor -%}
+    </div>
+    <div class="gmain">
+      {%- for image in product.images limit: 5 -%}
+        <div class="slide{% if forloop.first %} on{% endif %}" data-gal-slide="{{ forloop.index0 }}">
+          {{ image | image_url: width: 1200 | image_tag: widths: '600,1200', alt: image.alt }}
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+
+  <div class="buy">
+    <p class="eyebrow">{{ product.type }}</p>
+    <h1 class="h1">{{ product.title }}</h1>
+
+    {%- assign current = product.selected_or_first_available_variant -%}
+
+    <div class="pp">
+      <span class="price" data-price>{{ current.price | money }}</span>
+      <s data-compare {% unless current.compare_at_price > current.price %}hidden{% endunless %}>
+        {{ current.compare_at_price | money }}
+      </s>
+    </div>
+
+    {%- form 'product', product -%}
+      {%- unless product.has_only_default_variant -%}
+        {%- for option in product.options_with_values -%}
+          <div class="stack g8">
+            <p class="eyebrow">{{ option.name }}</p>
+            <div class="vsel" data-option-index="{{ forloop.index0 }}">
+              {%- for value in option.values -%}
+                <button type="button"
+                        data-option-value="{{ value | escape }}"
+                        aria-pressed="{% if option.selected_value == value %}true{% else %}false{% endif %}">
+                  {{ value }}
+                </button>
+              {%- endfor -%}
+            </div>
+          </div>
+        {%- endfor -%}
+      {%- endunless -%}
+
+      {%- comment -%}
+        The option buttons above drive this. Money formatting stays in Liquid
+        via the variant payload below, so the JS never formats currency.
+      {%- endcomment -%}
+      <input type="hidden" name="id" value="{{ current.id }}" data-variant-id>
+
+      <div class="atc">
+        <div class="qty lg">
+          <button type="button" data-qty="-1">&minus;</button>
+          <span data-qty-val>1</span>
+          <button type="button" data-qty="1">+</button>
+        </div>
+        <input type="hidden" name="quantity" value="1" data-qty-input>
+        <button class="btn btn-p full" type="submit" data-add-button {% unless current.available %}disabled{% endunless %}>
+          {% if current.available %}Add to Cart{% else %}Sold out{% endif %}
+        </button>
+      </div>
+    {%- endform -%}
+
+    <script type="application/json" data-variant-data>
+      [
+        {%- for variant in product.variants -%}
+          {
+            "id": {{ variant.id }},
+            "options": {{ variant.options | json }},
+            "available": {{ variant.available }},
+            "price": {{ variant.price | money | json }},
+            "compareAt": {{ variant.compare_at_price | money | json }},
+            "onSale": {% if variant.compare_at_price > variant.price %}true{% else %}false{% endif %}
+          }{%- unless forloop.last -%},{%- endunless -%}
+        {%- endfor -%}
+      ]
+    </script>
+
+    <div class="trow">
+      <span>{%- render 'icon', icon: 'leaf', cls: 'sm' -%} Ayurvedic botanicals</span>
+      <span>{%- render 'icon', icon: 'shield', cls: 'sm' -%} Dermatologically tested</span>
+      <span>{%- render 'icon', icon: 'truck', cls: 'sm' -%} {{ settings.free_shipping_note }}</span>
+    </div>
+
+    <div class="stack">
+      <div class="acc open">
+        <button class="acc-h" type="button">Description <span class="pm"></span></button>
+        <div class="acc-b"><div><div>{{ product.description }}</div></div></div>
+      </div>
+      {%- for block in section.blocks -%}
+        <div class="acc" {{ block.shopify_attributes }}>
+          <button class="acc-h" type="button">{{ block.settings.heading }} <span class="pm"></span></button>
+          <div class="acc-b"><div><div>{{ block.settings.text }}</div></div></div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var gal = document.querySelector('.pdp');
+    if (!gal) return;
+    gal.addEventListener('click', function (e) {
+      var thumb = e.target.closest('[data-gal-thumb]');
+      if (thumb) {
+        var i = thumb.dataset.galThumb;
+        gal.querySelectorAll('[data-gal-thumb]').forEach(function (t) {
+          t.setAttribute('aria-current', t === thumb ? 'true' : 'false');
+        });
+        gal.querySelectorAll('[data-gal-slide]').forEach(function (s) {
+          s.classList.toggle('on', s.dataset.galSlide === i);
+        });
+        return;
+      }
+      var q = e.target.closest('[data-qty]');
+      if (q) {
+        var val = gal.querySelector('[data-qty-val]');
+        var input = gal.querySelector('[data-qty-input]');
+        var n = Math.max(1, parseInt(val.textContent, 10) + parseInt(q.dataset.qty, 10));
+        val.textContent = n;
+        if (input) input.value = n;
+      }
+    });
+
+    /* ---------- Variants ----------
+       Option buttons are the control; the hidden `id` input is what the
+       form actually submits. Prices come pre-formatted from Liquid. */
+    var dataEl = gal.querySelector('[data-variant-data]');
+    if (!dataEl) return;
+
+    var variants;
+    try { variants = JSON.parse(dataEl.textContent); } catch (err) { return; }
+    if (!variants || !variants.length) return;
+
+    var idInput   = gal.querySelector('[data-variant-id]');
+    var priceEl   = gal.querySelector('[data-price]');
+    var compareEl = gal.querySelector('[data-compare]');
+    var addButton = gal.querySelector('[data-add-button]');
+    var groups    = Array.prototype.slice.call(gal.querySelectorAll('[data-option-index]'));
+
+    function selectedOptions() {
+      return groups.map(function (group) {
+        var on = group.querySelector('[aria-pressed="true"]');
+        return on ? on.dataset.optionValue : null;
+      });
+    }
+
+    function findVariant(chosen) {
+      return variants.filter(function (v) {
+        return chosen.every(function (value, i) {
+          return value === null || v.options[i] === value;
+        });
+      })[0];
+    }
+
+    function apply(variant) {
+      if (!variant) {
+        if (addButton) {
+          addButton.disabled = true;
+          addButton.textContent = 'Unavailable';
+        }
+        return;
+      }
+
+      if (idInput) idInput.value = variant.id;
+      if (priceEl) priceEl.textContent = variant.price;
+
+      if (compareEl) {
+        compareEl.textContent = variant.compareAt;
+        compareEl.hidden = !variant.onSale;
+      }
+
+      if (addButton) {
+        addButton.disabled = !variant.available;
+        addButton.textContent = variant.available ? 'Add to Cart' : 'Sold out';
+      }
+
+      /* Keep the URL shareable without adding history entries. */
+      if (window.history && window.history.replaceState) {
+        var url = new URL(window.location.href);
+        url.searchParams.set('variant', variant.id);
+        window.history.replaceState({}, '', url.toString());
+      }
+    }
+
+    gal.addEventListener('click', function (e) {
+      var button = e.target.closest('[data-option-value]');
+      if (!button) return;
+
+      var group = button.closest('[data-option-index]');
+      group.querySelectorAll('[data-option-value]').forEach(function (b) {
+        b.setAttribute('aria-pressed', b === button ? 'true' : 'false');
+      });
+
+      apply(findVariant(selectedOptions()));
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Product",
+  "blocks": [
+    {
+      "type": "accordion",
+      "name": "Accordion row",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading", "default": "How to use" },
+        { "type": "richtext", "id": "text", "label": "Text" }
+      ]
+    }
+  ]
+}
+{% endschema %}

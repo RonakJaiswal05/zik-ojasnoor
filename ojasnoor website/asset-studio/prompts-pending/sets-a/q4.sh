@@ -1,0 +1,1 @@
+./gen.sh turkish-carpet-v2 turkish-carpet-v2b.txt reference/models/faces/shilpa-1.jpg reference/models/faces/shilpa-2.jpg reference/set-location/sets/turkish-carpet/turkish-carpet-01.jpeg shoot/aura-1.jpg shoot/bloom-1.jpg

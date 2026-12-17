@@ -1,0 +1,124 @@
+{%- comment -%}
+  Contact: details column on the left, Shopify's contact form on the right,
+  then a short FAQ band. Uses the native `contact` form so submissions reach
+  the store's notification email.
+{%- endcomment -%}
+<section class="phero">
+  <div class="container stack g16">
+    <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    <h1 class="h1">{{ section.settings.heading }}</h1>
+    <p class="lead">{{ section.settings.intro }}</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:56px">
+  <div class="container split" style="align-items:start;gap:72px">
+    <div class="stack g32">
+      {%- if section.settings.email != blank -%}
+        <div class="stack g8">
+          <p class="eyebrow">Email</p>
+          <p class="copytxt">{{ section.settings.email }}</p>
+        </div>
+      {%- endif -%}
+
+      {%- if section.settings.phone != blank -%}
+        <div class="stack g8">
+          <p class="eyebrow">Phone &amp; WhatsApp</p>
+          <p class="copytxt">{{ section.settings.phone }}</p>
+        </div>
+      {%- endif -%}
+
+      {%- if section.settings.hours != blank -%}
+        <div class="stack g8">
+          <p class="eyebrow">Hours</p>
+          <p class="body">{{ section.settings.hours }}</p>
+        </div>
+      {%- endif -%}
+    </div>
+
+    {% form 'contact', class: 'stack g16' %}
+      {%- if form.posted_successfully? -%}
+        <div class="note ok">
+          {%- render 'icon', icon: 'check', cls: 'sm' -%}
+          <span>Thank you. We reply within one working day.</span>
+        </div>
+      {%- endif -%}
+      {{ form.errors | default_errors }}
+
+      <div class="fgrid">
+        <div class="field">
+          <label for="cName">Name</label>
+          <input class="input" id="cName" name="contact[name]" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="cMail">Email</label>
+          <input class="input" id="cMail" name="contact[email]" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="cPhone">Phone (optional)</label>
+          <input class="input" id="cPhone" name="contact[phone]" inputmode="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="cSub">Subject</label>
+          <select class="select" id="cSub" name="contact[subject]">
+            <option>My order</option>
+            <option>Product advice</option>
+            <option>Ingredients</option>
+            <option>Press &amp; partnerships</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="cMsg">Message</label>
+          <textarea class="textarea" id="cMsg" name="contact[body]" required></textarea>
+        </div>
+      </div>
+
+      <button class="btn btn-p" type="submit" style="align-self:flex-start">Send message</button>
+    {% endform %}
+  </div>
+</section>
+
+{%- if section.blocks.size > 0 -%}
+  <section class="section bg-sand">
+    <div class="container narrow stack g32">
+      {%- render 'section-head', eyebrow: 'Quick answers', heading: 'Before you write' -%}
+      <div>
+        {%- for block in section.blocks -%}
+          <div class="acc" {{ block.shopify_attributes }}>
+            <button class="acc-h" type="button">{{ block.settings.question }} <span class="pm"></span></button>
+            <div class="acc-b"><div><div><p class="body">{{ block.settings.answer }}</p></div></div></div>
+          </div>
+        {%- endfor -%}
+      </div>
+      {%- if section.settings.faq_url != blank -%}
+        <a class="link" style="align-self:flex-start" href="{{ section.settings.faq_url }}">See all FAQs</a>
+      {%- endif -%}
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Contact page",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Contact" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "We'd love to hear from you" },
+    { "type": "textarea", "id": "intro", "label": "Intro", "default": "Ask us about your skin, an order or an ingredient. A real person replies within one working day." },
+    { "type": "text", "id": "email", "label": "Email", "default": "hello@ojasnoor.com" },
+    { "type": "text", "id": "phone", "label": "Phone" },
+    { "type": "text", "id": "hours", "label": "Hours", "default": "Monday to Saturday, 10 am - 6 pm IST" },
+    { "type": "url", "id": "faq_url", "label": "FAQ link" }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "Quick answer",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question" },
+        { "type": "textarea", "id": "answer", "label": "Answer" }
+      ]
+    }
+  ]
+}
+{% endschema %}

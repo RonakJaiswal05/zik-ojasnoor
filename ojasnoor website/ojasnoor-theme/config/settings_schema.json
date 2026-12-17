@@ -1,0 +1,27 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "OjasNoor",
+    "theme_version": "1.0.0",
+    "theme_author": "Zik Digital",
+    "theme_documentation_url": "https://shopify.dev",
+    "theme_support_url": "https://shopify.dev"
+  },
+  {
+    "name": "Brand",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_tagline",
+        "label": "Tagline",
+        "default": "Botanicals, clinically dosed. Light, made visible."
+      },
+      {
+        "type": "text",
+        "id": "free_shipping_note",
+        "label": "Free shipping threshold note",
+        "default": "Free shipping above \u20b92000"
+      }
+    ]
+  }
+]

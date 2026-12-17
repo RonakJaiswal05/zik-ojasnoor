@@ -1,0 +1,66 @@
+{%- comment -%}
+  Narrow editorial text block. Background and top padding are settings so the
+  same section can butt up against the one above it.
+{%- endcomment -%}
+<section class="section {{ section.settings.background }}"
+         {% if section.settings.tight_top %}style="padding-top:0"{% endif %}>
+  <div class="container narrow stack g24{% if section.settings.center %} center-stack{% endif %}"
+       {% if section.settings.center %}style="text-align:center;align-items:center"{% endif %}>
+    {%- if section.settings.eyebrow != blank -%}
+      <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+    {%- endif -%}
+
+    {%- if section.settings.heading != blank -%}
+      <p class="{{ section.settings.heading_size }}"
+         {% if section.settings.heading_size == 'h2' %}style="font-weight:400"{% endif %}>
+        {{ section.settings.heading }}
+      </p>
+    {%- endif -%}
+
+    {%- if section.settings.lead != blank -%}
+      <p class="lead"{% if section.settings.center %} style="text-align:center"{% endif %}>{{ section.settings.lead }}</p>
+    {%- endif -%}
+
+    {%- if section.settings.body != blank -%}
+      <div class="stack g16">{{ section.settings.body }}</div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rich text",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h1", "label": "Large" },
+        { "value": "h2", "label": "Medium" },
+        { "value": "h3", "label": "Small" }
+      ],
+      "default": "h2"
+    },
+    { "type": "richtext", "id": "lead", "label": "Lead" },
+    { "type": "richtext", "id": "body", "label": "Body" },
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "", "label": "Ivory" },
+        { "value": "bg-white", "label": "White" },
+        { "value": "bg-sand", "label": "Sand" },
+        { "value": "bg-sage", "label": "Sage" }
+      ],
+      "default": ""
+    },
+    { "type": "checkbox", "id": "center", "label": "Centre the text", "default": false },
+    { "type": "checkbox", "id": "tight_top", "label": "Remove top padding", "default": false }
+  ],
+  "presets": [{ "name": "Rich text" }]
+}
+{% endschema %}

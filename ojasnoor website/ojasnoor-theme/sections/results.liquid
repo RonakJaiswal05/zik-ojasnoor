@@ -1,0 +1,230 @@
+{%- comment -%}
+  Clinical results, product by product.
+
+  One "Result" block per product tested. Each block is a single panel: the
+  before/after comparison on the left and, on the right, the product the
+  figures were measured on, the figures themselves and the way to buy it.
+  With more than one block, tabs switch between products.
+
+  The product is attached automatically from the block's product picker:
+  image, name, type, price and link all come from Shopify. The text fields
+  under "Fallback" are only used while the product is not yet available to
+  the Online Store.
+
+  Figures are entered, never derived. A block with no figures shows none.
+{%- endcomment -%}
+{%- assign result_blocks = section.blocks | where: 'type', 'result' -%}
+
+<section class="section res2" data-res="{{ section.id }}">
+  <div class="container stack g32">
+    <div class="res2-head">
+      <div class="stack g12">
+        {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 class="h2">{{ section.settings.heading }}</h2>
+        {%- if section.settings.text != blank -%}<p class="body">{{ section.settings.text }}</p>{%- endif -%}
+      </div>
+
+      {%- if result_blocks.size > 1 -%}
+        <div class="res2-tabs" role="tablist" aria-label="Choose a product">
+          {%- for block in result_blocks -%}
+            {%- assign p = all_products[block.settings.product] -%}
+            <button type="button" role="tab" id="rt-{{ block.id }}"
+                    aria-controls="rp-{{ block.id }}"
+                    aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+                    data-res-tab="{{ forloop.index0 }}">
+              {{- p.title | default: block.settings.name -}}
+            </button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    {%- for block in result_blocks -%}
+      {%- assign p = all_products[block.settings.product] -%}
+      {%- assign has_p = false -%}
+      {%- if p != blank and p.id -%}{%- assign has_p = true -%}{%- endif -%}
+
+      {%- if has_p -%}
+        {%- assign p_name = p.title -%}
+        {%- assign p_url = p.url -%}
+        {%- assign p_kind = p.type -%}
+      {%- else -%}
+        {%- assign p_name = block.settings.name -%}
+        {%- assign p_url = block.settings.url | default: '#' -%}
+        {%- assign p_kind = block.settings.kind -%}
+      {%- endif -%}
+
+      <div class="res2-panel" id="rp-{{ block.id }}" data-res-panel="{{ forloop.index0 }}"
+           {% if result_blocks.size > 1 %}role="tabpanel" aria-labelledby="rt-{{ block.id }}"{% endif %}
+           {% unless forloop.first %}hidden{% endunless %} {{ block.shopify_attributes }}>
+
+        {%- comment -%} Before / after {%- endcomment -%}
+        <div class="ba2" data-ba style="--x:50%">
+          {%- assign has_before = false -%}
+          {%- if block.settings.before_image != blank or block.settings.before_url != blank -%}{%- assign has_before = true -%}{%- endif -%}
+          {%- assign has_after = false -%}
+          {%- if block.settings.after_image != blank or block.settings.after_url != blank -%}{%- assign has_after = true -%}{%- endif -%}
+
+          <div class="ba2-layer ba2-before">
+            {%- if has_before -%}
+              {%- render 'pic', image: block.settings.before_image, url: block.settings.before_url,
+                    alt: block.settings.before_label, width: 1000, height: 1100 -%}
+            {%- else -%}
+              <span class="ba2-empty">Before<small>Photograph to come</small></span>
+            {%- endif -%}
+          </div>
+
+          <div class="ba2-layer ba2-after">
+            {%- if has_after -%}
+              {%- render 'pic', image: block.settings.after_image, url: block.settings.after_url,
+                    alt: block.settings.after_label, width: 1000, height: 1100 -%}
+            {%- else -%}
+              <span class="ba2-empty">After<small>Photograph to come</small></span>
+            {%- endif -%}
+          </div>
+
+          <span class="tag ba2-lab" style="left:16px">{{ block.settings.before_label }}</span>
+          <span class="tag ba2-lab" style="right:16px">{{ block.settings.after_label }}</span>
+
+          <div class="ba2-handle" aria-hidden="true">
+            <i>{%- render 'icon', icon: 'back', cls: 'sm' -%}{%- render 'icon', icon: 'chev', cls: 'sm' -%}</i>
+          </div>
+
+          <input class="ba2-range" type="range" min="0" max="100" value="50"
+                 aria-label="Compare {{ block.settings.before_label | escape }} and {{ block.settings.after_label | escape }}">
+        </div>
+
+        {%- comment -%} The product and its figures {%- endcomment -%}
+        <div class="res2-copy">
+          <a class="res2-prod" href="{{ p_url }}">
+            <span class="res2-shot">
+              {%- if has_p and p.featured_image -%}
+                {{ p.featured_image | image_url: width: 300 | image_tag: loading: 'lazy', alt: p_name }}
+              {%- elsif block.settings.image_url != blank -%}
+                {%- render 'pic', url: block.settings.image_url, alt: p_name, width: 300 -%}
+              {%- endif -%}
+            </span>
+            <span class="stack g4">
+              <span class="eyebrow">{{ block.settings.tested_label }}</span>
+              <span class="h3">{{ p_name }}</span>
+              {%- if p_kind != blank -%}<span class="small">{{ p_kind }}</span>{%- endif -%}
+            </span>
+          </a>
+
+          {%- capture stats -%}
+            {%- if block.settings.stat_1 != blank -%}<div class="res2-stat"><b>{{ block.settings.stat_1 }}</b><p class="small">{{ block.settings.stat_1_text }}</p></div>{%- endif -%}
+            {%- if block.settings.stat_2 != blank -%}<div class="res2-stat"><b>{{ block.settings.stat_2 }}</b><p class="small">{{ block.settings.stat_2_text }}</p></div>{%- endif -%}
+            {%- if block.settings.stat_3 != blank -%}<div class="res2-stat"><b>{{ block.settings.stat_3 }}</b><p class="small">{{ block.settings.stat_3_text }}</p></div>{%- endif -%}
+          {%- endcapture -%}
+          {%- if stats != blank -%}<div class="res2-stats">{{ stats }}</div>{%- endif -%}
+
+          {%- if block.settings.note != blank -%}
+            <p class="small res2-note">{{ block.settings.note }}</p>
+          {%- endif -%}
+
+          <div class="cta-row res2-cta">
+            {%- if has_p and p.available -%}
+              {%- form 'product', p -%}
+                <input type="hidden" name="id" value="{{ p.selected_or_first_available_variant.id }}">
+                <button class="btn btn-p" type="submit">Add to Cart &middot; {{ p.price | money }}</button>
+              {%- endform -%}
+            {%- else -%}
+              <a class="btn btn-p" href="{{ p_url }}">Shop {{ p_name }}</a>
+            {%- endif -%}
+            {%- if block.settings.link_url != blank -%}
+              <a class="link" href="{{ block.settings.link_url }}">{{ block.settings.link_text }}</a>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-res="{{ section.id }}"]');
+    if (!root) return;
+
+    /* Product tabs */
+    var tabs = root.querySelectorAll('[data-res-tab]');
+    var panels = root.querySelectorAll('[data-res-panel]');
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var i = tab.dataset.resTab;
+        tabs.forEach(function (t) { t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
+        panels.forEach(function (p) { p.hidden = p.dataset.resPanel !== i; });
+      });
+    });
+
+    /* Before / after drag. The range input is the keyboard control. */
+    root.querySelectorAll('[data-ba]').forEach(function (ba) {
+      var input = ba.querySelector('.ba2-range');
+      var dragging = false;
+      function setX(pct) {
+        pct = Math.max(0, Math.min(100, pct));
+        ba.style.setProperty('--x', pct + '%');
+        if (input) input.value = pct;
+      }
+      function fromPointer(e) {
+        var r = ba.getBoundingClientRect();
+        setX(((e.clientX - r.left) / r.width) * 100);
+      }
+      ba.addEventListener('pointerdown', function (e) {
+        dragging = true; fromPointer(e);
+        try { ba.setPointerCapture(e.pointerId); } catch (err) {}
+      });
+      ba.addEventListener('pointermove', function (e) { if (dragging) fromPointer(e); });
+      ba.addEventListener('pointerup', function () { dragging = false; });
+      ba.addEventListener('pointercancel', function () { dragging = false; });
+      if (input) input.addEventListener('input', function () { setX(Number(input.value)); });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Clinical results",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Clinical results" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Real skin, measured." },
+    { "type": "textarea", "id": "text", "label": "Intro" }
+  ],
+  "blocks": [
+    {
+      "type": "result",
+      "name": "Result",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product tested" },
+        { "type": "text", "id": "tested_label", "label": "Product label", "default": "Tested on" },
+
+        { "type": "header", "content": "Before / after" },
+        { "type": "image_picker", "id": "before_image", "label": "Before image" },
+        { "type": "text", "id": "before_url", "label": "or before image URL" },
+        { "type": "text", "id": "before_label", "label": "Before label", "default": "Week 0" },
+        { "type": "image_picker", "id": "after_image", "label": "After image" },
+        { "type": "text", "id": "after_url", "label": "or after image URL" },
+        { "type": "text", "id": "after_label", "label": "After label", "default": "Week 4" },
+
+        { "type": "header", "content": "Figures" },
+        { "type": "text", "id": "stat_1", "label": "Figure 1" },
+        { "type": "text", "id": "stat_1_text", "label": "Figure 1 text" },
+        { "type": "text", "id": "stat_2", "label": "Figure 2" },
+        { "type": "text", "id": "stat_2_text", "label": "Figure 2 text" },
+        { "type": "text", "id": "stat_3", "label": "Figure 3" },
+        { "type": "text", "id": "stat_3_text", "label": "Figure 3 text" },
+        { "type": "textarea", "id": "note", "label": "Study note", "info": "Panel size, duration, method." },
+        { "type": "text", "id": "link_text", "label": "Link text", "default": "See the study" },
+        { "type": "url", "id": "link_url", "label": "Link" },
+
+        { "type": "header", "content": "Fallback", "info": "Used only until the product is available to the Online Store." },
+        { "type": "text", "id": "name", "label": "Product name" },
+        { "type": "text", "id": "kind", "label": "Product type" },
+        { "type": "text", "id": "image_url", "label": "Product image URL" },
+        { "type": "url", "id": "url", "label": "Product link" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Clinical results", "blocks": [{ "type": "result" }] }]
+}
+{% endschema %}

@@ -1,0 +1,29 @@
+mutation {
+  c0: productCreate(product: {
+    title: "Oja Timeless Aura",
+    handle: "pdp-aura",
+    descriptionHtml: "<p>The glow of a classical face oil, in a serum as light as water. Timeless Aura gathers ten complexion herbs from the Eladi tradition, saffron for luminosity and colourless turmeric for clarity. Together they help skin look even-toned, clear and lit from within, without a trace of greasiness.</p>",
+    productType: "Brightening Serum",
+    vendor: "OjasNoor",
+    tags: "Dullness, Dark spots & uneven tone, Rough texture, Dehydration",
+    status: ACTIVE
+  }) { product { handle } userErrors { field message } }
+  c1: productCreate(product: {
+    title: "Oja Midnight Bloom",
+    handle: "pdp-bloom",
+    descriptionHtml: "<p>Your skin lives two lives every day. By night, Ayurveda turns from defence to nourishment, a ritual called <i>Rātri Caryā</i>. Midnight Bloom feeds the skin’s deepest layers while you sleep, with Shatavari, centella and aloe in a water-light base. You wake to skin that feels plumper and softer, and looks rested.</p>",
+    productType: "Night Renewal Serum",
+    vendor: "OjasNoor",
+    tags: "Fine lines, Dark spots & uneven tone, Rough texture, Tightness & sensitivity",
+    status: ACTIVE
+  }) { product { handle } userErrors { field message } }
+  c2: productCreate(product: {
+    title: "Rice Milk Spray",
+    handle: "pdp-rice",
+    descriptionHtml: "<p>In Kerala, the royal rejuvenation ritual of <i>Njavarakizhi</i> warms Njavara rice in milk and herbs and presses it into the skin. Rice Milk Spray carries that heritage in a fine, milky mist. We ferment authentic Kerala Njavara rice, which makes it light, quick to absorb and free of stickiness. Mist on to soften, plump and wake up a tired complexion, any time of day.</p>",
+    productType: "Hydrating Mist",
+    vendor: "OjasNoor",
+    tags: "Dehydration, Dullness, Fine lines, Tightness & sensitivity",
+    status: ACTIVE
+  }) { product { handle } userErrors { field message } }
+}

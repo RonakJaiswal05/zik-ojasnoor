@@ -1,0 +1,99 @@
+{%- comment -%}
+  Journal index with category filtering. Reads real Shopify articles when a
+  blog is selected, and otherwise renders the entries held as blocks, so the
+  page is complete before the blog is populated.
+{%- endcomment -%}
+{%- assign blog_object = blogs[section.settings.blog] -%}
+{%- assign use_blog = false -%}
+{%- if blog_object != blank and blog_object.articles_count > 0 -%}
+  {%- assign use_blog = true -%}
+{%- endif -%}
+
+<section class="section" style="padding-top:48px" data-journal-root="{{ section.id }}">
+  <div class="container stack g32">
+    {%- if section.settings.categories != blank -%}
+      {%- assign cats = section.settings.categories | split: ',' -%}
+      <div class="chips">
+        <button class="chip" aria-pressed="true" data-cat="all">All</button>
+        {%- for cat in cats -%}
+          <button class="chip" aria-pressed="false" data-cat="{{ cat | strip | downcase }}">{{ cat | strip }}</button>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+    <div class="grid3 hscroll-m">
+      {%- if use_blog -%}
+        {%- for article in blog_object.articles -%}
+          <a class="jcard" href="{{ article.url }}" data-cat="{{ article.tags.first | downcase }}">
+            <div class="imgw">
+              {%- if article.image -%}
+                {{ article.image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '400,800', alt: article.title }}
+              {%- endif -%}
+            </div>
+            <p class="eyebrow">{{ article.tags.first }}</p>
+            <p class="h3">{{ article.title }}</p>
+            <p class="small">{{ article.excerpt_or_content | strip_html | truncate: 100 }}</p>
+          </a>
+        {%- endfor -%}
+      {%- else -%}
+        {%- for block in section.blocks -%}
+          <a class="jcard" href="{{ block.settings.url | default: '#' }}"
+             data-cat="{{ block.settings.category | downcase }}" {{ block.shopify_attributes }}>
+            <div class="imgw">
+              {%- render 'pic', image: block.settings.image, url: block.settings.image_url,
+                    asset: block.settings.image_asset, alt: block.settings.title,
+                    width: 800, height: 450, eager: true -%}
+            </div>
+            <p class="eyebrow">{{ block.settings.category }} &middot; {{ block.settings.read_time }}</p>
+            <p class="h3">{{ block.settings.title }}</p>
+            <p class="small">{{ block.settings.excerpt }}</p>
+          </a>
+        {%- endfor -%}
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-journal-root="{{ section.id }}"]');
+    if (!root) return;
+    root.addEventListener('click', function (e) {
+      var chip = e.target.closest('[data-cat]');
+      if (!chip || !chip.classList.contains('chip')) return;
+      var cat = chip.dataset.cat;
+      root.querySelectorAll('.chip').forEach(function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      root.querySelectorAll('.jcard').forEach(function (card) {
+        card.hidden = cat !== 'all' && card.dataset.cat !== cat;
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Journal index",
+  "settings": [
+    { "type": "blog", "id": "blog", "label": "Blog (optional)" },
+    { "type": "text", "id": "categories", "label": "Categories", "info": "Comma separated" }
+  ],
+  "blocks": [
+    {
+      "type": "entry",
+      "name": "Entry",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "text", "id": "category", "label": "Category" },
+        { "type": "text", "id": "read_time", "label": "Read time" },
+        { "type": "textarea", "id": "excerpt", "label": "Excerpt" },
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "image_url", "label": "Cover image URL" },
+        { "type": "text", "id": "image_asset", "label": "or asset filename" },
+        { "type": "url", "id": "url", "label": "Link" }
+      ]
+    }
+  ]
+}
+{% endschema %}

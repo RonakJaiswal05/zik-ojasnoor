@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/76700013-7a0f-4a41-852c-576604d50d41/ojn26-gallery-aura-2-dark.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 gallery aura 2 dark"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

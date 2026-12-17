@@ -1,0 +1,249 @@
+{%- comment -%}
+  Shared renderer for the banner sections. Each banner section passes its
+  own fixed style, so the editor shows one section per look and each one
+  revolves through its own slides.
+
+  Params: section, style, default_align
+
+  Styles:
+    overlay  — full-bleed photo, copy laid over it (left, centre or right)
+    split    — photo on one half, a colour panel with copy and up to three
+               tiles (products or ingredients) on the other
+    product  — a tinted stage for one product; image, name and price come
+               from Shopify automatically once the product is on the store
+    artwork  — finished campaign artwork with the words already in the
+               image; the whole slide is the link
+    video    — looping video with copy over it
+
+  Slides change on their own every few seconds, can be swiped, and have
+  dots, arrows and a pause button. Hide a slide with its eye icon in the
+  editor to take it out of rotation without deleting it.
+{%- endcomment -%}
+{%- liquid
+  assign slides = section.blocks
+  assign count = slides.size
+  assign w = '&width='
+-%}
+
+{%- if count > 0 -%}
+<section class="bss bss-s-{{ style }} bss-h-{{ section.settings.height }}" data-bss="{{ section.id }}"
+         aria-roledescription="carousel" aria-label="{{ section.settings.label | escape }}"
+         style="--bss-ms:{{ section.settings.speed | times: 1000 }}ms">
+  <div class="bss-track">
+    {%- for block in slides -%}
+      {%- liquid
+        assign b = block.settings
+        assign st = style
+        assign al = b.align | default: default_align
+        assign eager = false
+        if forloop.first
+          assign eager = true
+        endif
+        assign p = all_products[b.product]
+        assign has_p = false
+        if p != blank and p.id
+          assign has_p = true
+        endif
+        assign link = b.url
+        if has_p and link == blank
+          assign link = p.url
+        endif
+      -%}
+      <div class="bss-slide bss-{{ st }} bss-a-{{ al }}{% if b.dark_text %} bss-dark{% endif %}{% if forloop.first %} is-on{% endif %}"
+           role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ count }}"
+           {% unless forloop.first %}aria-hidden="true"{% endunless %}
+           data-bss-slide="{{ forloop.index0 }}"
+           style="--bss-bg:{{ b.bg | default: '#EDE0CD' }}" {{ block.shopify_attributes }}>
+
+        {%- comment -%} ---------- Media layer ---------- {%- endcomment -%}
+        {%- capture media -%}
+          {%- if st == 'video' and b.video != blank -%}
+            {{ b.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, playsinline: true, image_size: '1920x' }}
+          {%- elsif st == 'video' and b.video_url != blank -%}
+            <video src="{{ b.video_url }}" autoplay loop muted playsinline preload="metadata"></video>
+          {%- else -%}
+            <picture>
+              {%- if b.mobile_pick != blank -%}
+                <source media="(max-width: 767px)" srcset="{{ b.mobile_pick | image_url: width: 600 }} 600w, {{ b.mobile_pick | image_url: width: 1100 }} 1100w" sizes="100vw">
+              {%- elsif b.image_mobile != blank -%}
+                <source media="(max-width: 767px)" srcset="{{ b.image_mobile }}{{ w }}600 600w, {{ b.image_mobile }}{{ w }}1100 1100w" sizes="100vw">
+              {%- endif -%}
+              {%- if b.image_pick != blank -%}
+                {%- assign alt_txt = b.heading | strip_html -%}
+                {{ b.image_pick | image_url: width: 1920 | image_tag: widths: '800,1200,1600,1920', sizes: '100vw', alt: alt_txt, loading: 'lazy' }}
+              {%- elsif b.image != blank -%}
+                <img src="{{ b.image }}{{ w }}1600" srcset="{{ b.image }}{{ w }}800 800w, {{ b.image }}{{ w }}1200 1200w, {{ b.image }}{{ w }}1600 1600w, {{ b.image }}{{ w }}1920 1920w"
+                     sizes="{% if st == 'split' %}(min-width: 768px) 50vw, {% endif %}100vw"
+                     alt="{{ b.heading | strip_html | escape }}" width="1920" height="1080"
+                     loading="{% if eager %}eager{% else %}lazy{% endif %}">
+              {%- else -%}
+                <span class="media-ph image"><span class="ph-label">Slide image</span></span>
+              {%- endif -%}
+            </picture>
+          {%- endif -%}
+        {%- endcapture -%}
+
+        {%- comment -%} ---------- Copy ---------- {%- endcomment -%}
+        {%- capture copy -%}
+          <div class="bss-copy">
+            {%- if b.eyebrow != blank -%}<p class="eyebrow">{{ b.eyebrow }}</p>{%- endif -%}
+            {%- if st == 'product' and has_p and b.heading == blank -%}
+              <h2 class="bss-head">{{ p.title }}</h2>
+            {%- elsif b.heading != blank -%}
+              <h2 class="bss-head">{{ b.heading }}</h2>
+            {%- endif -%}
+            {%- if b.text != blank -%}<p class="bss-text">{{ b.text }}</p>{%- endif -%}
+
+            {%- if st == 'split' -%}
+              {%- capture tiles -%}
+                {%- if b.products != blank -%}
+                  {%- for tp in b.products limit: 3 -%}
+                    <a class="bss-tile" href="{{ tp.url }}"><span class="bss-tile-im">{{ tp.featured_image | image_url: width: 300 | image_tag: loading: 'lazy', alt: tp.title }}</span><span class="small">{{ tp.title }}</span></a>
+                  {%- endfor -%}
+                {%- else -%}
+                  {%- for n in (1..3) -%}
+                    {%- assign tk = 'tile' | append: n | append: '_url' -%}
+                    {%- assign tn = 'tile' | append: n | append: '_name' -%}
+                    {%- if b[tk] != blank -%}
+                      <span class="bss-tile"><span class="bss-tile-im"><img src="{{ b[tk] }}{{ w }}300" alt="{{ b[tn] | escape }}" width="300" height="300" loading="lazy"></span>{%- if b[tn] != blank -%}<span class="small">{{ b[tn] }}</span>{%- endif -%}</span>
+                    {%- endif -%}
+                  {%- endfor -%}
+                {%- endif -%}
+              {%- endcapture -%}
+              {%- if tiles != blank -%}<div class="bss-tiles">{{ tiles }}</div>{%- endif -%}
+            {%- endif -%}
+
+            {%- if st == 'product' and has_p -%}
+              <p class="bss-price">{{ p.price | money }}</p>
+            {%- endif -%}
+
+            {%- if b.cta != blank -%}
+              <a class="btn {% if st == 'split' or st == 'product' or b.dark_text %}btn-p{% else %}btn-pi{% endif %} bss-cta" href="{{ link | default: '#' }}"
+                 {% unless forloop.first %}tabindex="-1"{% endunless %}>{{ b.cta }}</a>
+            {%- endif -%}
+          </div>
+        {%- endcapture -%}
+
+        {%- case st -%}
+          {%- when 'artwork' -%}
+            <a class="bss-media bss-full" href="{{ link | default: '#' }}" aria-label="{{ b.heading | strip_html | default: 'Banner' | escape }}"
+               {% unless forloop.first %}tabindex="-1"{% endunless %}>{{ media }}</a>
+
+          {%- when 'split' -%}
+            <div class="bss-media">{{ media }}</div>
+            <div class="bss-panel">{{ copy }}</div>
+
+          {%- when 'product' -%}
+            <div class="bss-stage">
+              <div class="bss-prod">
+                {%- if b.image_pick != blank or b.image != blank -%}
+                  {{ media }}
+                {%- elsif has_p and p.featured_image -%}
+                  {{ p.featured_image | image_url: width: 1200 | image_tag: widths: '600,900,1200', sizes: '(min-width: 768px) 50vw, 100vw', alt: p.title, loading: 'lazy' }}
+                {%- else -%}
+                  <span class="media-ph image"><span class="ph-label">Product image</span></span>
+                {%- endif -%}
+              </div>
+              {{ copy }}
+            </div>
+
+          {%- else -%}
+            <div class="bss-media bss-full">{{ media }}</div>
+            <div class="container bss-over">{{ copy }}</div>
+        {%- endcase -%}
+      </div>
+    {%- endfor -%}
+  </div>
+
+  {%- if count > 1 -%}
+    <div class="bss-ui">
+      <button class="bss-arr" type="button" data-bss-step="-1" aria-label="Previous slide">{%- render 'icon', icon: 'back', cls: 'sm' -%}</button>
+      <div class="bss-dots" role="tablist" aria-label="Choose slide">
+        {%- for block in slides -%}
+          <button type="button" role="tab" aria-label="Slide {{ forloop.index }}"
+                  aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+                  data-bss-dot="{{ forloop.index0 }}"><i></i></button>
+        {%- endfor -%}
+      </div>
+      <button class="bss-arr" type="button" data-bss-step="1" aria-label="Next slide">{%- render 'icon', icon: 'chev', cls: 'sm' -%}</button>
+      <button class="bss-pp" type="button" data-bss-pause aria-label="Pause slideshow"><span></span></button>
+    </div>
+  {%- endif -%}
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-bss="{{ section.id }}"]');
+    if (!root) return;
+    var slides = root.querySelectorAll('[data-bss-slide]');
+    var dots = root.querySelectorAll('[data-bss-dot]');
+    var pp = root.querySelector('[data-bss-pause]');
+    var n = slides.length, i = 0, timer = null, paused = false;
+    var ms = {{ section.settings.speed | times: 1000 }};
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var auto = {{ section.settings.autoplay | json }} && !reduce;
+    if (n < 2) return;
+
+    function go(k) {
+      i = (k + n) % n;
+      slides.forEach(function (s, x) {
+        var on = x === i;
+        s.classList.toggle('is-on', on);
+        if (on) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true');
+        s.querySelectorAll('a,button').forEach(function (el) { if (on) el.removeAttribute('tabindex'); else el.setAttribute('tabindex', '-1'); });
+        var v = s.querySelector('video');
+        if (v) { if (on) { try { v.play(); } catch (e) {} } else v.pause(); }
+      });
+      dots.forEach(function (d, x) { d.setAttribute('aria-selected', x === i ? 'true' : 'false'); });
+      restart();
+    }
+    function restart() {
+      clearTimeout(timer);
+      /* Re-trigger the progress fill on the active dot. */
+      root.classList.remove('bss-run'); void root.offsetWidth;
+      if (auto && !paused) { root.classList.add('bss-run'); timer = setTimeout(function () { go(i + 1); }, ms); }
+    }
+
+    root.addEventListener('click', function (e) {
+      var d = e.target.closest('[data-bss-dot]'); if (d) { go(Number(d.dataset.bssDot)); return; }
+      var st = e.target.closest('[data-bss-step]'); if (st) { go(i + Number(st.dataset.bssStep)); return; }
+      if (e.target.closest('[data-bss-pause]')) {
+        paused = !paused;
+        root.classList.toggle('bss-paused', paused);
+        pp.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+        restart();
+      }
+    });
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') go(i - 1);
+      if (e.key === 'ArrowRight') go(i + 1);
+    });
+
+    /* Swipe. Vertical scrolling still passes through. */
+    var x0 = null, y0 = null;
+    root.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') { x0 = e.clientX; y0 = e.clientY; } });
+    root.addEventListener('pointerup', function (e) {
+      if (x0 === null) return;
+      var dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(i + (dx < 0 ? 1 : -1));
+    });
+
+    /* Stop the clock while the tab is hidden or the banner is off screen. */
+    document.addEventListener('visibilitychange', function () { if (document.hidden) clearTimeout(timer); else restart(); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        en.forEach(function (x) { if (x.isIntersecting) restart(); else clearTimeout(timer); });
+      }, { threshold: 0.25 }).observe(root);
+    }
+
+    /* Theme editor: jump to the slide being edited. */
+    document.addEventListener('shopify:block:select', function (e) {
+      var s = e.target.closest && e.target.closest('[data-bss-slide]');
+      if (s && root.contains(s)) { paused = true; go(Number(s.dataset.bssSlide)); }
+    });
+    document.addEventListener('shopify:block:deselect', function () { paused = false; restart(); });
+
+    restart();
+  })();
+</script>
+{%- endif -%}

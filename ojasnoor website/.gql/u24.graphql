@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/59f73c86-504f-4968-9c2f-115fa98fdcf2/ojn26-aplus-combo-night.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 aplus combo night"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

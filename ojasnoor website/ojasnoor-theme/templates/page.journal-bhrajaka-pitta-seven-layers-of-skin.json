@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "journal-article",
+      "settings": {
+        "title": "The Fire Within the Skin",
+        "category": "The Science",
+        "read_time": "7 min read",
+        "dek": "Bhrājaka Pitta, the seven layers, and an ancient theory of absorption.",
+        "image_asset": "",
+        "body": "<p>Every skincare product rests on an act of faith: that what is placed on the skin will, in some meaningful sense, enter it. Contemporary dermatology underwrites that faith with the chemistry of the stratum corneum and the enzymology of the epidermis. The classical physicians underwrote it differently, though perhaps less differently than we might expect, through a concept they called <b>Bhrājaka Pitta</b>.</p> <h2>The fire that shines</h2> <p>In Ayurvedic physiology, <em>Pitta</em> is the principle of transformation: of heat, metabolism and digestion. It is not a single entity but a family of five, each seated in a different region of the body and charged with a different kind of conversion. The one that lives in the skin takes its name from the root <em>bhrāj</em>, to shine. <b>Bhrājaka Pitta</b> governs the skin’s warmth, its handling of pigment, its lustre and, crucially, its capacity to process whatever is applied to it. The surgeon-physician tradition preserved in the <b>Suśruta Saṃhitā</b> describes it in a single, remarkably compressed sentence.</p> <div class=\"verse avoid\"> <p class=\"tr\">“Bhrājaka, seated in the skin, is the digester of substances applied through massage, paste, affusion and immersion, and the illuminator of the complexion.” Suśruta Saṃhitā, Śārīra Sthāna 21.10</p> </div> <p>The word that matters is <em>paktā</em>: the cook, the digester. The skin, in this account, is not a passive surface but a metabolic organ that “cooks” what it receives into a form the deeper tissues can use. Modern biology recognises a strikingly similar reality. The epidermis carries its own enzymatic machinery, including esterases, peptidases and members of the cytochrome P450 family, which transform substances applied to it. The two languages do not map one-to-one, and it would be careless to pretend they do. But they are describing a shared intuition: skin digests.</p> <div class=\"pull\">The skin, in Suśruta’s account, is not a wall but a kitchen.</div> <h2>Radiance as a metabolic state</h2> <p>The same sentence assigns Bhrājaka Pitta a second role: <em>chhāyā-prasādaka</em>, the one who brightens the complexion’s reflection. Radiance, in other words, is not decoration but a symptom of metabolic balance. When the skin’s fire is even, the complexion is clear and luminous. When it runs hot, from sun, heat, stress or inflammation, the tradition associates it with flushing, sensitivity and the uneven darkening we now call hyperpigmentation. When it is sluggish, the skin looks dull and absorbs poorly. This is why so many of the classical complexion herbs are <em>śīta</em>, or cooling: khadira, aloe, Shatavari, priyaṅgu. They are not bleaches. They are thermostats.</p> <h2>Seven layers, absorbed in sequence</h2> <p>Ayurvedic anatomy describes the skin as seven successive layers, the <b>Sapta Twacha</b>. It imagines nourishment passing through them progressively, a deep saturation the tradition calls <em>avagāhana</em>. The correspondences below are interpretive bridges rather than anatomical equivalences, but they are illuminating.</p> <table class=\"t\"> <tr><th>Classical layer</th><th>A modern reading</th><th>Associated concern</th></tr> <tr><td>Avabhāsinī</td><td>Superficial epidermis</td><td>Reflection of light; surface renewal</td></tr> <tr><td>Lohitā</td><td>Deeper epidermis near the micro-vasculature</td><td>Early redness, reactivity</td></tr> <tr><td>Śvetā</td><td>Basal junction</td><td>Pigment formation</td></tr> <tr><td>Tāmrā</td><td>Papillary dermis</td><td>Structure, firmness</td></tr> <tr><td>Vedinī</td><td>Reticular dermis</td><td>Sensation, itch</td></tr> <tr><td>Rohiṇī</td><td>Deep vascular matrix</td><td>Nourishment, plumpness</td></tr> <tr><td>Māṃsadharā</td><td>Foundational sub-layer</td><td>Density, stability</td></tr> </table> <p>Avabhāsinī, the outermost layer, takes its name from <em>avabhāsa</em>, to reflect or illuminate. The ancients placed the skin’s glow at the very surface where light meets it. It is a lovely detail, and an accurate one.</p> <h2>The problem of passage</h2> <p>Modern science adds a useful constraint. Molecules generally need to be small, under roughly 500 daltons, to cross the outer barrier unaided. Larger actives need an escort. A <em>liposome</em> is a microscopic lipid vesicle whose double membrane resembles the skin’s own cell membranes, and it is one such escort: the skin, in effect, recognises it. Ayurveda had a word for this kind of welcome entry, <em>anupraveśa</em>, and a long-standing preoccupation with particle fineness, seen in the elaborate calcination of <em>bhasma</em> preparations. The aim, then as now, was the same: to deliver the remedy to the layer that needs it.</p> <p>This is how Oja Midnight Bloom is organised. Centella’s triterpenes travel in liposomes towards the layers associated with structure. Shatavari works on deep nourishment, and lighter actives remain where light is reflected. Each ingredient has a destination.</p>",
+        "sources": "<b>Sources:</b> Suśruta Saṃhitā, Śārīra Sthāna 21.10. Modern correlations are interpretive.",
+        "banner_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B01-banner-ojas-glow.png?v=1794209198"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "question": "What is Bhrājaka Pitta?",
+            "answer": "The form of Pitta seated in the skin. It governs warmth, pigment, lustre and the processing of substances applied to the skin."
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "question": "What are the seven layers of skin in Ayurveda?",
+            "answer": "Avabhāsinī, Lohitā, Śvetā, Tāmrā, Vedinī, Rohiṇī and Māṃsadharā, from the outermost to the deepest."
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "question": "How can I support balanced Pitta in my skin?",
+            "answer": "Favour cooling, soothing ingredients, protect from sun and heat, and avoid aggressive daytime exfoliation."
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

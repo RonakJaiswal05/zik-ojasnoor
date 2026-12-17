@@ -1,0 +1,98 @@
+{%- comment -%}
+  Key ingredients on the product page: what's in it and what each one does,
+  high enough up that a shopper sees it before the editorial sections.
+
+  The full INCI list sits in an accordion underneath. It is left blank until
+  formulation supplies it — an ingredient list is a regulatory statement and
+  is not something to approximate.
+{%- endcomment -%}
+<section class="section {{ section.settings.background }}">
+  <div class="container stack g32">
+    <div class="row-between" style="align-items:flex-end">
+      {%- render 'section-head', eyebrow: section.settings.eyebrow, heading: section.settings.heading -%}
+      {%- if section.settings.note != blank -%}
+        <p class="small">{{ section.settings.note }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="grid4">
+      {%- for block in section.blocks -%}
+        <div class="ktile" {{ block.shopify_attributes }}>
+          <div class="t">
+            {%- if block.settings.image != blank or block.settings.image_url != blank -%}
+              {%- render 'pic', image: block.settings.image, url: block.settings.image_url,
+                    alt: block.settings.name, width: 500, eager: true -%}
+            {%- else -%}
+              <span class="media-ph image"></span>
+            {%- endif -%}
+          </div>
+          <div class="stack g8">
+            {%- if block.settings.role != blank -%}
+              <p class="eyebrow">{{ block.settings.role }}</p>
+            {%- endif -%}
+            <p class="h3" style="font-size:16px">{{ block.settings.name }}</p>
+            <p class="small">{{ block.settings.text }}</p>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    <div style="max-width:720px">
+      <div class="acc">
+        <button class="acc-h" type="button">{{ section.settings.inci_heading }} <span class="pm"></span></button>
+        <div class="acc-b"><div><div>
+          {%- if section.settings.inci != blank -%}
+            <p class="small">{{ section.settings.inci }}</p>
+          {%- else -%}
+            <p class="small">The full INCI list will be published here once formulation signs it off.</p>
+          {%- endif -%}
+        </div></div></div>
+      </div>
+
+      {%- if section.settings.free_from != blank -%}
+        <div class="acc">
+          <button class="acc-h" type="button">{{ section.settings.free_from_heading }} <span class="pm"></span></button>
+          <div class="acc-b"><div><div><p class="small">{{ section.settings.free_from }}</p></div></div></div>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "PDP ingredients",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "What's inside" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Key ingredients" },
+    { "type": "textarea", "id": "note", "label": "Note" },
+    { "type": "text", "id": "inci_heading", "label": "INCI heading", "default": "Full ingredient list (INCI)" },
+    { "type": "textarea", "id": "inci", "label": "INCI list" },
+    { "type": "text", "id": "free_from_heading", "label": "Free-from heading", "default": "Free from" },
+    { "type": "textarea", "id": "free_from", "label": "Free-from list" },
+    {
+      "type": "select", "id": "background", "label": "Background",
+      "options": [
+        { "value": "", "label": "Ivory" },
+        { "value": "bg-white", "label": "White" },
+        { "value": "bg-sand", "label": "Sand" }
+      ],
+      "default": "bg-white"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient", "name": "Ingredient",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name" },
+        { "type": "text", "id": "role", "label": "Role", "info": "Botanical, Active, and so on" },
+        { "type": "textarea", "id": "text", "label": "What it does" },
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "image_url", "label": "or Files URL" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "PDP ingredients", "blocks": [{ "type": "ingredient" }, { "type": "ingredient" }, { "type": "ingredient" }, { "type": "ingredient" }] }]
+}
+{% endschema %}

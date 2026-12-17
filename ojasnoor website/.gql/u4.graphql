@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/7a4b111b-2421-44e1-a4f7-60d3fcd9a3d3/ojn26-aplus-aura-2-why.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 aplus aura 2 why"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

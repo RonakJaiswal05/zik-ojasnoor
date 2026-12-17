@@ -1,0 +1,165 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "crumb": "The Ritual",
+        "eyebrow": "Dinacharya · the daily rhythm",
+        "heading": "Your skin has two lives every day.",
+        "lead": "<p>Ayurveda’s daily rhythm, <i>Dinacharya</i>, follows the sun and the moon. By day, skin defends itself against heat, light and pollution. By night, it purifies and repairs. A good ritual simply follows that rhythm.</p>"
+      }
+    },
+    "split": {
+      "type": "ritual-split",
+      "blocks": {
+        "ritual-1": {
+          "type": "ritual",
+          "settings": {
+            "night": false,
+            "eyebrow": "Prātaḥkāla Caryā",
+            "heading": "The Sunrise Shield",
+            "text": "The morning is for <i>Rakṣaṇa</i>, or protection. That means cooling the skin’s metabolic heat, holding in moisture and defending against light.",
+            "steps": "Cleanse gently.\nPress in Oja Timeless Aura.\nFinish with sunscreen."
+          }
+        },
+        "ritual-2": {
+          "type": "ritual",
+          "settings": {
+            "night": true,
+            "eyebrow": "Rātri Caryā",
+            "heading": "The Lunar Ritual",
+            "text": "The night is for <i>Prasādana</i> (purification) and <i>Poṣaṇa</i> (deep nourishment), under the cool influence of the moon, which Ayurveda calls <i>Soma</i>.",
+            "steps": "Cleanse away the day.\nMassage in Oja Midnight Bloom for one minute.\nSleep."
+          }
+        }
+      },
+      "block_order": [
+        "ritual-1",
+        "ritual-2"
+      ],
+      "settings": {}
+    },
+    "prakriti": {
+      "type": "data-table",
+      "blocks": {
+        "row-1": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Vāta",
+            "cell_2": "Dry, thin, prone to fine creases",
+            "cell_3": "Use an extra layer of Midnight Bloom at night, a gentle non-foaming cleanser and a slow facial massage."
+          }
+        },
+        "row-2": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Pitta",
+            "cell_2": "Warm, sensitive, flushes easily",
+            "cell_3": "Choose cooling textures. Patch-test warming herbs."
+          }
+        },
+        "row-3": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Kapha",
+            "cell_2": "Oily, thicker, congests easily",
+            "cell_3": "Use light layers and mist more than you cream. Use a gentle exfoliant only at night."
+          }
+        }
+      },
+      "block_order": [
+        "row-1",
+        "row-2",
+        "row-3"
+      ],
+      "settings": {
+        "eyebrow": "Tune it to your Prakriti",
+        "heading": "Your constitution, your ritual",
+        "background": "bg-white"
+      }
+    },
+    "seasons": {
+      "type": "seasons",
+      "blocks": {
+        "season-1": {
+          "type": "season",
+          "settings": {
+            "title": "Late winter to spring",
+            "text": "Nourish and renew, leaning on Midnight Bloom."
+          }
+        },
+        "season-2": {
+          "type": "season",
+          "settings": {
+            "title": "Summer to autumn",
+            "text": "Cool and protect, with Timeless Aura and a chilled mist."
+          }
+        },
+        "season-3": {
+          "type": "season",
+          "settings": {
+            "title": "Monsoon to early winter",
+            "text": "Purify and rebuild the barrier with a light touch."
+          }
+        }
+      },
+      "block_order": [
+        "season-1",
+        "season-2",
+        "season-3"
+      ],
+      "settings": {
+        "eyebrow": "Ṛtucaryā",
+        "heading": "Change with the seasons",
+        "note_eyebrow": "Why exfoliate only at night?",
+        "note": "<p>By day the skin is in defence mode, so scraping it (<i>Lekhana</i>) under the sun risks irritation. Night, ruled by the cooling <i>Soma</i>, is the natural window for <i>Śodhana</i>, or purification.</p>"
+      }
+    },
+    "cta": {
+      "type": "cta-band",
+      "settings": {
+        "eyebrow": "Begin your ritual",
+        "heading": "The Complete Ritual",
+        "text": "Illuminate by day, repair by night.",
+        "primary_text": "Shop the set",
+        "primary_url": "/",
+        "secondary_text": "Shop by concern",
+        "secondary_url": "/"
+      }
+    },
+    "page_break_1": {
+      "type": "page-break",
+      "settings": {
+        "style": "full",
+        "image_side": "left",
+        "eyebrow": "Morning to night",
+        "heading": "Two steps. <em>One ritual.</em>",
+        "text": "",
+        "background": "ivory",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "",
+        "link_url": "",
+        "image": "shopify://shop_images/ojn26-pb-02-ritual-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-02-ritual-tall.jpg"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "split",
+    "page_break_1",
+    "prakriti",
+    "seasons",
+    "cta"
+  ]
+}

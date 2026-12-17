@@ -1,0 +1,108 @@
+{%- comment -%}
+  "Heritage, measured." Key ingredient tiles on the left, the classical
+  synergy table and supporting copy on the right.
+
+  Blocks: tile (ingredient) and row (synergy table line).
+{%- endcomment -%}
+{%- assign tiles = section.blocks | where: 'type', 'tile' -%}
+{%- assign rows = section.blocks | where: 'type', 'row' -%}
+
+<section class="section {{ section.settings.background }}">
+  <div class="container heritage">
+    <div class="stack g24">
+      <div class="stack g8">
+        <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+        <h2 class="h2">{{ section.settings.heading }}</h2>
+      </div>
+
+      <div class="hgrid">
+        {%- for block in tiles -%}
+          <div class="t" {{ block.shopify_attributes }}>
+            <div class="im">
+              {%- if block.settings.image_url != blank or block.settings.image != blank -%}
+                {%- render 'pic', image: block.settings.image, url: block.settings.image_url,
+                      alt: block.settings.name, width: 400, height: 350 -%}
+              {%- else -%}
+                <span class="media-ph image in-flow"></span>
+              {%- endif -%}
+            </div>
+            <p class="h3" style="font-size:15px">{{ block.settings.name }}</p>
+            <p class="small">{{ block.settings.text }}</p>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="stack g24">
+      {%- if section.settings.synergy_heading != blank -%}
+        <h2 class="h2">{{ section.settings.synergy_heading }}</h2>
+      {%- endif -%}
+
+      {%- if rows.size > 0 -%}
+        <div class="syn">
+          <b>{{ section.settings.col_1 | default: 'Ingredient' }}</b>
+          <b>{{ section.settings.col_2 | default: 'Classical action' }}</b>
+          {%- for block in rows -%}
+            <span {{ block.shopify_attributes }}>{{ block.settings.cell_1 }}</span>
+            <span>{{ block.settings.cell_2 }}</span>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+      {%- if section.settings.body != blank -%}
+        <div class="stack g16">{{ section.settings.body }}</div>
+      {%- endif -%}
+
+      {%- if section.settings.quote != blank -%}
+        <p class="body" style="font-style:italic">{{ section.settings.quote }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.note != blank -%}
+        <p class="small">{{ section.settings.note }}</p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "PDP heritage",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Botanicals + clinical actives" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Heritage, measured." },
+    { "type": "text", "id": "synergy_heading", "label": "Synergy heading", "default": "The ayurvedic-clinical synergy" },
+    { "type": "text", "id": "col_1", "label": "Column 1", "default": "Ingredient" },
+    { "type": "text", "id": "col_2", "label": "Column 2", "default": "Classical action" },
+    { "type": "richtext", "id": "body", "label": "Body" },
+    { "type": "text", "id": "quote", "label": "Pull quote" },
+    { "type": "textarea", "id": "note", "label": "Footnote" },
+    {
+      "type": "select", "id": "background", "label": "Background",
+      "options": [
+        { "value": "", "label": "Ivory" },
+        { "value": "bg-white", "label": "White" },
+        { "value": "bg-sand", "label": "Sand" }
+      ],
+      "default": "bg-sand"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tile", "name": "Ingredient tile",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name" },
+        { "type": "textarea", "id": "text", "label": "Text" },
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "image_url", "label": "or Files URL" }
+      ]
+    },
+    {
+      "type": "row", "name": "Synergy row",
+      "settings": [
+        { "type": "text", "id": "cell_1", "label": "Ingredient" },
+        { "type": "text", "id": "cell_2", "label": "Classical action" }
+      ]
+    }
+  ]
+}
+{% endschema %}

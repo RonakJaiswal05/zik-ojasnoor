@@ -1,0 +1,70 @@
+<section class="phero">
+  <div class="container stack g16">
+    <h1 class="h1">Your bag</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {%- if cart.item_count == 0 -%}
+      <div class="empty">
+        <p class="h3">Your bag is empty.</p>
+        <p class="small">Two products, one considered ritual.</p>
+        <a class="btn btn-p" href="{{ routes.all_products_collection_url }}">Shop the ritual</a>
+      </div>
+    {%- else -%}
+      <form action="{{ routes.cart_url }}" method="post" novalidate class="cart-grid">
+        <div>
+          {%- for item in cart.items -%}
+            <div class="cline">
+              <div class="thumb">
+                {%- if item.image -%}
+                  {{ item.image | image_url: width: 200 | image_tag: loading: 'lazy', alt: item.title }}
+                {%- endif -%}
+              </div>
+
+              <div class="cl-m">
+                <p class="h3" style="font-size:16px">
+                  <a href="{{ item.url }}" style="text-decoration:none">{{ item.product.title }}</a>
+                </p>
+                {%- unless item.variant.title contains 'Default' -%}
+                  <p class="small">{{ item.variant.title }}</p>
+                {%- endunless -%}
+                <a class="rm" href="{{ item.url_to_remove }}">Remove</a>
+              </div>
+
+              <div class="cl-r">
+                <span class="price">{{ item.final_line_price | money }}</span>
+                <div class="qty">
+                  <input type="number"
+                         name="updates[]"
+                         value="{{ item.quantity }}"
+                         min="0"
+                         aria-label="Quantity for {{ item.product.title | escape }}"
+                         style="width:48px;text-align:center;border:0;background:transparent">
+                </div>
+              </div>
+            </div>
+          {%- endfor -%}
+
+          <div class="cta-row" style="padding-top:20px">
+            <button class="btn btn-s" type="submit" name="update">Update bag</button>
+          </div>
+        </div>
+
+        <aside class="summary">
+          <p class="eyebrow">Summary</p>
+          <div class="srow"><span>Subtotal</span><span>{{ cart.total_price | money }}</span></div>
+          <div class="srow"><span>Shipping</span><span class="small">Calculated at checkout</span></div>
+          <div class="srow tot"><span>Total</span><span>{{ cart.total_price | money }}</span></div>
+          <button class="btn btn-p full" type="submit" name="checkout">Checkout</button>
+          <p class="small">Taxes included where applicable.</p>
+        </aside>
+      </form>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Cart", "settings": [] }
+{% endschema %}

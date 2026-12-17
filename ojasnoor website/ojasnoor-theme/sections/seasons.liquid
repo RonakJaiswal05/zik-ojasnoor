@@ -1,0 +1,58 @@
+{%- comment -%} Three-column seasonal guidance, with an optional closing note. {%- endcomment -%}
+<section class="section {{ section.settings.background }}">
+  <div class="container stack g32">
+    {%- render 'section-head', eyebrow: section.settings.eyebrow, heading: section.settings.heading -%}
+
+    <div class="seas">
+      {%- for block in section.blocks -%}
+        <div {{ block.shopify_attributes }}>
+          <p class="h3" style="font-size:18px">{{ block.settings.title }}</p>
+          <p class="body">{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.note != blank -%}
+      <div class="stack g12" style="padding-top:24px">
+        {%- if section.settings.note_eyebrow != blank -%}
+          <p class="eyebrow">{{ section.settings.note_eyebrow }}</p>
+        {%- endif -%}
+        <p class="ed-note">{{ section.settings.note }}</p>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Seasons",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "note_eyebrow", "label": "Note eyebrow" },
+    { "type": "richtext", "id": "note", "label": "Note" },
+    {
+      "type": "select",
+      "id": "background",
+      "label": "Background",
+      "options": [
+        { "value": "", "label": "Ivory" },
+        { "value": "bg-white", "label": "White" },
+        { "value": "bg-sand", "label": "Sand" }
+      ],
+      "default": ""
+    }
+  ],
+  "blocks": [
+    {
+      "type": "season",
+      "name": "Season",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "textarea", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Seasons", "blocks": [{ "type": "season" }, { "type": "season" }, { "type": "season" }] }]
+}
+{% endschema %}

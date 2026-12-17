@@ -1,0 +1,504 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "pdp-page",
+      "settings": {
+        "title": "Oja Midnight Bloom",
+        "kind": "Night repair · Evening",
+        "subtitle": "Oja Floraison de Minuit · 30 mL",
+        "size": "30 mL",
+        "description": "<p>Your skin lives two lives every day. By night, Ayurveda turns from defence to nourishment, a ritual called <i>Rātri Caryā</i>. Midnight Bloom feeds the skin’s deepest layers while you sleep, with Shatavari, centella and aloe in a water-light base. You wake to skin that feels plumper and softer, and looks rested.</p>"
+      },
+      "blocks": {
+        "img-1": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-1-front.jpg?v=1797248767"
+          }
+        },
+        "img-2": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-2-dark.jpg?v=1797248784"
+          }
+        },
+        "img-3": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-3-props.jpg?v=1797248802"
+          }
+        },
+        "ben-1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "moon",
+            "text": "Deep overnight nourishment"
+          }
+        },
+        "ben-2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "lines",
+            "text": "Softens the appearance of fine expression lines"
+          }
+        },
+        "ben-3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "drop",
+            "text": "Plumps dehydration creases"
+          }
+        },
+        "ben-4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "leaf",
+            "text": "Calms and comforts"
+          }
+        },
+        "vid-1": {
+          "type": "video",
+          "settings": {
+            "title": "Midnight Bloom 101",
+            "image_asset": ""
+          }
+        },
+        "vid-2": {
+          "type": "video",
+          "settings": {
+            "title": "Night Repair Hero",
+            "image_asset": ""
+          }
+        },
+        "vid-3": {
+          "type": "video",
+          "settings": {
+            "title": "Power in a pump",
+            "image_asset": ""
+          }
+        },
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "heading": "Benefits",
+            "text": "<p>Promotes skin longevity: it helps skin stay resilient against everyday stress, softens the appearance of fine expression lines and plumps dehydration creases. By morning, skin looks rested and smoother, with a soft natural glow. [Confirm final claims.]</p>"
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "heading": "How to use: the Lunar Ritual",
+            "text": "<p>The Lunar Ritual. As the last step at night, warm 3–4 drops between your palms. Press them onto the face, then massage in slow upward strokes for one minute. This is the classical <i>Mukha Abhyanga</i>, or facial massage, so massage the serum in rather than just applying it. Leave it on overnight.</p>"
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "heading": "Shipping &amp; returns",
+            "text": "<p>Free shipping above the order threshold. Cash on delivery available.</p>"
+          }
+        },
+        "faq-ingredients": {
+          "type": "faq",
+          "settings": {
+            "heading": "Ingredients",
+            "text": "<p>Edelweiss · Shatavari · Bio-mimetic peptides · Liposomal centella · Tulasi · Kumari (Aloe) · Mandukaparni · Haridra · Panthenol · Ceramide complex</p><p><em>The full INCI list publishes once formulation signs it off.</em></p>"
+          }
+        },
+        "img-4": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-4-texture.jpg?v=1797248818",
+            "image_asset": ""
+          }
+        }
+      },
+      "block_order": [
+        "img-1",
+        "img-2",
+        "img-3",
+        "img-4",
+        "ben-1",
+        "ben-2",
+        "ben-3",
+        "ben-4",
+        "vid-1",
+        "vid-2",
+        "vid-3",
+        "faq-1",
+        "faq-ingredients",
+        "faq-2",
+        "faq-3"
+      ]
+    },
+    "results": {
+      "type": "pdp-results",
+      "settings": {
+        "eyebrow": "Clinically measured",
+        "heading": "Results you can see, measured.",
+        "note": "Study details to follow: participants, skin types, duration and method. Figures publish once the independent report is signed off.",
+        "image_alt": "Before and after"
+      },
+      "blocks": {
+        "stat-1": {
+          "type": "stat",
+          "settings": {
+            "stat": "—",
+            "text": "saw a visible change in radiance"
+          }
+        },
+        "stat-2": {
+          "type": "stat",
+          "settings": {
+            "stat": "—",
+            "text": "reported skin felt more comfortable"
+          }
+        },
+        "stat-3": {
+          "type": "stat",
+          "settings": {
+            "stat": "—",
+            "text": "would continue using it"
+          }
+        }
+      },
+      "block_order": [
+        "stat-1",
+        "stat-2",
+        "stat-3"
+      ]
+    },
+    "heritage": {
+      "type": "pdp-heritage",
+      "settings": {
+        "eyebrow": "Four classical pillars of skin",
+        "heading": "Built on the four pillars.",
+        "synergy_heading": "The ayurvedic-clinical synergy",
+        "col_1": "Ingredient",
+        "col_2": "Classical action",
+        "body": "<p>Night, ruled by the cooling <i>Soma</i>, is when Ayurveda places <i>Prasadana</i> (purification) and <i>Posana</i> (deep nourishment). Midnight Bloom is built around that window: cooling herbs to settle the day’s heat, and rejuvenating ones to feed the skin’s root layers while you sleep.</p>",
+        "quote": "“What the day defends, the night restores.”",
+        "note": "A serum rather than a balm, so it does its work without leaving a film on the pillow.",
+        "background": "bg-sand"
+      },
+      "blocks": {
+        "tile-1": {
+          "type": "tile",
+          "settings": {
+            "name": "Edelweiss",
+            "text": "Shields against the look of environmental stress while the skin is at rest.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-08_Edelweiss.png?v=1793170822"
+          }
+        },
+        "tile-2": {
+          "type": "tile",
+          "settings": {
+            "name": "Shatavari",
+            "text": "Rasayana. Deeply nourishing, it eases the feel of dryness and tightness overnight.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643"
+          }
+        },
+        "tile-3": {
+          "type": "tile",
+          "settings": {
+            "name": "Bio-mimetic peptides",
+            "text": "Support the look of firmness through the night-time repair window.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-05_Biomimetic-Peptides.png?v=1793170787"
+          }
+        },
+        "tile-4": {
+          "type": "tile",
+          "settings": {
+            "name": "Liposomal centella",
+            "text": "Carried deeper to soothe and help restore a calm, even complexion.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-02_Liposomal-Centella.png?v=1793170754"
+          }
+        },
+        "tile-5": {
+          "type": "tile",
+          "settings": {
+            "name": "Tulasi",
+            "text": "Purifying and clarifying, it settles congestion without stripping.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-07_Tulasi.png?v=1793170711"
+          }
+        },
+        "tile-6": {
+          "type": "tile",
+          "settings": {
+            "name": "Kumari (Aloe)",
+            "text": "Cooling and Pitta-Samaka, it takes the heat out of reactive skin.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-04_Kumari.png?v=1793170675"
+          }
+        },
+        "row-1": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Edelweiss",
+            "cell_2": "Raksana (protective)"
+          }
+        },
+        "row-2": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Shatavari",
+            "cell_2": "Rasayana (rejuvenating)"
+          }
+        },
+        "row-3": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Bio-mimetic peptides",
+            "cell_2": "Vayahsthapana (age-sustaining)"
+          }
+        },
+        "row-4": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Liposomal centella",
+            "cell_2": "Vrana-Ropana (restorative)"
+          }
+        },
+        "row-5": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Tulasi",
+            "cell_2": "Raktashodhana (purifying)"
+          }
+        },
+        "row-6": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Kumari (Aloe)",
+            "cell_2": "Pitta-Samaka (cooling)"
+          }
+        }
+      },
+      "block_order": [
+        "tile-1",
+        "tile-2",
+        "tile-3",
+        "tile-4",
+        "tile-5",
+        "tile-6",
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4",
+        "row-5",
+        "row-6"
+      ]
+    },
+    "reviews": {
+      "type": "pdp-reviews",
+      "settings": {
+        "eyebrow": "Customer reviews",
+        "rating": "—",
+        "count": "—",
+        "distribution": "0, 0, 0, 0, 0",
+        "filters": "All, With photos, Dry skin, Sensitive skin"
+      },
+      "blocks": {
+        "review-1": {
+          "type": "review",
+          "settings": {
+            "headline": "My skin looks like me, just brighter, calmer, healthier.",
+            "text": "Six weeks in and the change is quiet but real. No makeup most days now.",
+            "attribution": "Verified buyer",
+            "date": ""
+          }
+        },
+        "review-2": {
+          "type": "review",
+          "settings": {
+            "headline": "Light enough to disappear.",
+            "text": "I expected an oil slick given the ingredient list. It sinks in within seconds, even in humidity.",
+            "attribution": "Verified buyer",
+            "date": ""
+          }
+        },
+        "review-3": {
+          "type": "review",
+          "settings": {
+            "headline": "The tone evened out before anything else.",
+            "text": "The marks I was most conscious of have softened. Nothing dramatic overnight, which I take as a good sign.",
+            "attribution": "Verified buyer",
+            "date": ""
+          }
+        }
+      },
+      "block_order": [
+        "review-1",
+        "review-2",
+        "review-3"
+      ]
+    },
+    "pairs": {
+      "type": "pdp-pairs",
+      "settings": {
+        "eyebrow": "Complete your ritual",
+        "heading": "Pairs well with",
+        "note": "By day, Aura. By night, Bloom."
+      },
+      "blocks": {
+        "item-1": {
+          "type": "item",
+          "settings": {
+            "product": "pdp-aura",
+            "title": "Oja Timeless Aura",
+            "subtitle": "Ayurveda, without the oiliness. The glow of an oil, the lightness of water.",
+            "eyebrow": "Brightening",
+            "url": "/pages/pdp-aura",
+            "image_asset": "ojas-shot-aura.webp",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card.jpg?v=1797248615"
+          }
+        }
+      },
+      "block_order": [
+        "item-1"
+      ]
+    },
+    "page_break_1": {
+      "type": "page-break",
+      "settings": {
+        "style": "split",
+        "image_side": "left",
+        "eyebrow": "Night ritual",
+        "heading": "While you <em>rest</em>.",
+        "text": "Last step at night.",
+        "background": "ivory",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "",
+        "link_url": "",
+        "image": "shopify://shop_images/ojn26-pb-03-ingredients-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-03-ingredients-tall.jpg"
+      }
+    },
+    "howto": {
+      "type": "pdp-howto",
+      "blocks": {
+        "clip_1": {
+          "type": "clip",
+          "settings": {
+            "label": "How to apply",
+            "title": "",
+            "text": "",
+            "video_url": "",
+            "video": "shopify://files/videos/ojasnoor-bloom-howto-1.mp4"
+          }
+        },
+        "clip_2": {
+          "type": "clip",
+          "settings": {
+            "label": "When to use",
+            "title": "",
+            "text": "",
+            "video_url": "",
+            "video": "shopify://files/videos/ojasnoor-bloom-howto-2.mp4"
+          }
+        },
+        "clip_3": {
+          "type": "clip",
+          "settings": {
+            "label": "In your ritual",
+            "title": "",
+            "text": "",
+            "video_url": "",
+            "video": "shopify://files/videos/ojasnoor-bloom-howto-3.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "clip_1",
+        "clip_2",
+        "clip_3"
+      ],
+      "settings": {
+        "eyebrow": "The ritual",
+        "heading": "How &amp; when to <em>use me</em>"
+      }
+    },
+    "aplus": {
+      "type": "pdp-aplus",
+      "blocks": {
+        "m1": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-1-ritual.jpg?v=1797248360",
+            "alt": ""
+          }
+        },
+        "m2": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-2-why.jpg?v=1797248378",
+            "alt": ""
+          }
+        },
+        "m3": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-3-ingredients.jpg?v=1797248400",
+            "alt": ""
+          }
+        },
+        "m4": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-4-howto.jpg?v=1797248427",
+            "alt": ""
+          }
+        },
+        "m5": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-5-texture.jpg?v=1797248447",
+            "alt": ""
+          }
+        },
+        "m6": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-combo-night.jpg?v=1797248502",
+            "alt": ""
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ],
+      "settings": {
+        "eyebrow": "The what, why & how",
+        "heading": "Inside every <em>drop</em>.",
+        "background": "var(--ivory, #fbf8f4)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "howto",
+    "aplus",
+    "results",
+    "heritage",
+    "page_break_1",
+    "pairs",
+    "reviews"
+  ]
+}

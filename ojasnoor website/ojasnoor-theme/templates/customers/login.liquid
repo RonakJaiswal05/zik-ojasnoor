@@ -1,0 +1,27 @@
+<section class="phero">
+  <div class="container stack g16">
+    <div class="crumb"><a href="{{ routes.root_url }}">Home</a><span>/</span><span>Sign in</span></div>
+    <p class="eyebrow">Your account</p>
+    <h1 class="h1">Sign in</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow stack g24">
+    {% form 'customer_login' %}
+      {{ form.errors | default_errors }}
+      <div class="field">
+        <label for="cl-email">Email</label>
+        <input class="input" id="cl-email" type="email" name="customer[email]" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="cl-pass">Password</label>
+        <input class="input" id="cl-pass" type="password" name="customer[password]" autocomplete="current-password">
+      </div>
+      <div class="cta-row">
+        <button class="btn btn-p" type="submit">Sign in</button>
+        <a class="btn btn-s" href="{{ routes.account_register_url }}">Create account</a>
+      </div>
+    {% endform %}
+  </div>
+</section>

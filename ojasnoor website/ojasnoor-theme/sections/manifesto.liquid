@@ -1,0 +1,72 @@
+{%- comment -%} Dark manifesto band with three icon steps. {%- endcomment -%}
+<section class="man light">
+  <div class="container stack g48" style="position:relative">
+    <div class="stack g16 on-dark" style="align-items:center;text-align:center">
+      <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+      <h2 class="h2">{{ section.settings.heading }}</h2>
+      <p class="eyebrow" style="letter-spacing:.22em">{{ section.settings.rule_line }}</p>
+    </div>
+
+    <div class="steps">
+      {%- for block in section.blocks -%}
+        <div class="st" {{ block.shopify_attributes }}>
+          <span class="sq">{%- render 'icon', icon: block.settings.icon, cls: 'lg' -%}</span>
+          <p class="h3" style="font-size:16px;color:var(--ivory)">{{ block.settings.title }}</p>
+          <p class="small">{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.cta_url != blank -%}
+      <div style="display:flex;justify-content:center">
+        <a class="btn btn-pi" href="{{ section.settings.cta_url }}">{{ section.settings.cta_text }}</a>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Manifesto",
+  "max_blocks": 3,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The no-makeup manifesto" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "The freedom of a bare face." },
+    { "type": "text", "id": "rule_line", "label": "Rule line", "default": "2 steps · 0 foundation · 100% unapologetic" },
+    { "type": "text", "id": "cta_text", "label": "Button text", "default": "Start my ritual" },
+    { "type": "url", "id": "cta_url", "label": "Button link" }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "drop", "label": "Drop" },
+            { "value": "sun", "label": "Sun" },
+            { "value": "clock", "label": "Clock" },
+            { "value": "leaf", "label": "Leaf" }
+          ],
+          "default": "drop"
+        },
+        { "type": "text", "id": "title", "label": "Title", "default": "The Purifier" },
+        { "type": "text", "id": "text", "label": "Text", "default": "Cleanse and prep" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Manifesto",
+      "blocks": [
+        { "type": "step", "settings": { "icon": "drop", "title": "The Purifier", "text": "Cleanse and prep" } },
+        { "type": "step", "settings": { "icon": "sun", "title": "The Illuminator", "text": "Treat and protect" } },
+        { "type": "step", "settings": { "icon": "clock", "title": "Out the door", "text": "In 3 minutes" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

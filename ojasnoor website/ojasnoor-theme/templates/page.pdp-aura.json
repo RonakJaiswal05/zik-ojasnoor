@@ -1,0 +1,487 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "pdp-page",
+      "settings": {
+        "title": "Oja Timeless Aura",
+        "kind": "Brightening serum · Morning",
+        "subtitle": "Oja Aura Intemporelle · 30 mL",
+        "size": "30 mL",
+        "description": "<p>The glow of a classical face oil, in a serum as light as water. Timeless Aura gathers ten complexion herbs from the Eladi tradition, saffron for luminosity and colourless turmeric for clarity. Together they help skin look even-toned, clear and lit from within, without a trace of greasiness.</p>",
+        "product": "pdp-aura"
+      },
+      "blocks": {
+        "img-1": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-1-front.jpg?v=1797248702"
+          }
+        },
+        "img-2": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-2-dark.jpg?v=1797248720"
+          }
+        },
+        "img-3": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-3-props.jpg?v=1797248738"
+          }
+        },
+        "ben-1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sun",
+            "text": "Restores even-toned radiance"
+          }
+        },
+        "ben-2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "spark",
+            "text": "Brightens dull-looking skin"
+          }
+        },
+        "ben-3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "drop",
+            "text": "Weightless, non-greasy"
+          }
+        },
+        "ben-4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "leaf",
+            "text": "Barrier-kind botanicals"
+          }
+        },
+        "vid-1": {
+          "type": "video",
+          "settings": {
+            "title": "Timeless Aura 101",
+            "image_asset": ""
+          }
+        },
+        "vid-2": {
+          "type": "video",
+          "settings": {
+            "title": "Morning Glow Hero",
+            "image_asset": ""
+          }
+        },
+        "vid-3": {
+          "type": "video",
+          "settings": {
+            "title": "Power in a pump",
+            "image_asset": ""
+          }
+        },
+        "faq-1": {
+          "type": "faq",
+          "settings": {
+            "heading": "Benefits",
+            "text": "<p>Brightens dull-looking skin and imparts complexion clarity. Classical Varṇya herbs help cool the localised heat that Ayurveda associates with blotchiness and dark spots. Over time, skin looks more even-toned and luminous on every complexion, whether dusky, wheatish or fair. Shatavari keeps the formula comfortable for dry and sensitive skin. [Confirm final claims against the clinical file.]</p>"
+          }
+        },
+        "faq-2": {
+          "type": "faq",
+          "settings": {
+            "heading": "How to use",
+            "text": "<p>Morning: press 2–3 pumps into clean, slightly damp skin, then gently sweep outward from the centre of the face. Damp skin helps the aqueous base spread further. Always follow with sunscreen. On your first use, patch-test on the inner elbow for 24 hours (see the note below).</p>"
+          }
+        },
+        "faq-3": {
+          "type": "faq",
+          "settings": {
+            "heading": "Shipping &amp; returns",
+            "text": "<p>Free shipping above the order threshold. Cash on delivery available.</p>"
+          }
+        },
+        "faq-ingredients": {
+          "type": "faq",
+          "settings": {
+            "heading": "Ingredients",
+            "text": "<p>Kumkuma (Saffron) · Haridra (Turmeric) · Mandukaparni (Centella) · Aloesin · Shatavari · Khadira · Asana · Tulasi · Njavara rice · Kumari (Aloe) · Tetrahydrocurcumin · Liposomal centella · Liposomal hyaluronic acid · Bio-mimetic peptides · Panthenol · Ceramide complex</p><p><em>The full INCI list publishes once formulation signs it off.</em></p>"
+          }
+        },
+        "img-4": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-4-texture.jpg?v=1797248754",
+            "image_asset": ""
+          }
+        }
+      },
+      "block_order": [
+        "img-1",
+        "img-2",
+        "img-3",
+        "img-4",
+        "ben-1",
+        "ben-2",
+        "ben-3",
+        "ben-4",
+        "vid-1",
+        "vid-2",
+        "vid-3",
+        "faq-1",
+        "faq-ingredients",
+        "faq-2",
+        "faq-3"
+      ]
+    },
+    "results": {
+      "type": "pdp-results",
+      "settings": {
+        "eyebrow": "Clinically measured",
+        "heading": "Results you can see, measured.",
+        "note": "Study details to follow: participants, skin types, duration and method. Figures publish once the independent report is signed off.",
+        "image_alt": "Before and after"
+      },
+      "blocks": {
+        "stat-1": {
+          "type": "stat",
+          "settings": {
+            "stat": "—",
+            "text": "saw a visible change in radiance"
+          }
+        },
+        "stat-2": {
+          "type": "stat",
+          "settings": {
+            "stat": "—",
+            "text": "reported skin felt more comfortable"
+          }
+        },
+        "stat-3": {
+          "type": "stat",
+          "settings": {
+            "stat": "—",
+            "text": "would continue using it"
+          }
+        }
+      },
+      "block_order": [
+        "stat-1",
+        "stat-2",
+        "stat-3"
+      ]
+    },
+    "heritage": {
+      "type": "pdp-heritage",
+      "settings": {
+        "eyebrow": "Botanicals + clinical actives",
+        "heading": "Heritage, measured.",
+        "synergy_heading": "The ayurvedic-clinical synergy",
+        "col_1": "Ingredient",
+        "col_2": "Classical action",
+        "body": "<p>Ayurveda formulates by <i>Samyoga</i>, the intentional combination of herbs. The Astanga Hrdaya describes the ideal remedy as <i>Bahu-Kalpam</i>, adaptable to advanced delivery forms, and <i>Bahu-Gunam</i>, rich in many complementary qualities. Uneven tone has many causes, so Timeless Aura works on many fronts at once.</p>",
+        "quote": "“A single herb is a solo instrument; a synergistic blend is a complete orchestra.”",
+        "note": "The serum’s golden-honey colour comes from saffron. In Ayurveda, the deep natural colour of a potent extract is called Virya Laksana, the visible sign of potency. Nothing is chemically bleached.",
+        "background": "bg-sand"
+      },
+      "blocks": {
+        "tile-1": {
+          "type": "tile",
+          "settings": {
+            "name": "Saffron (Kumkuma)",
+            "text": "Prabha-Vardhaka. Adds luminosity and lifts a dull, greyish cast. It also gives the serum its golden-amber colour.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722"
+          }
+        },
+        "tile-2": {
+          "type": "tile",
+          "settings": {
+            "name": "Turmeric, as tetrahydrocurcumin",
+            "text": "Varnya. A colourless, non-staining form of turmeric that helps restore clarity and an even-toned glow.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-01_Tetrahydrocurcumin.png?v=1793170743"
+          }
+        },
+        "tile-3": {
+          "type": "tile",
+          "settings": {
+            "name": "Khadira + Asana",
+            "text": "Asanadi Gana. Twin herbs from the Astanga Hrdaya: a cooling defence against light and environmental stress.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-05_Khadira.png?v=1793170687"
+          }
+        },
+        "tile-4": {
+          "type": "tile",
+          "settings": {
+            "name": "Aloesin",
+            "text": "Targets the look of uneven tone and the marks left behind by warmth and flushing.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-03_Aloesin.png?v=1793170766"
+          }
+        },
+        "tile-5": {
+          "type": "tile",
+          "settings": {
+            "name": "Shatavari",
+            "text": "Rasayana, Snigdha. The nourishing anchor. It balances the brightening herbs so skin never feels tight.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643"
+          }
+        },
+        "tile-6": {
+          "type": "tile",
+          "settings": {
+            "name": "Centella (Mandukaparni)",
+            "text": "Vayahsthapana. Used in three forms to soothe the skin and strengthen its barrier.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654"
+          }
+        },
+        "row-1": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Saffron (Kumkuma)",
+            "cell_2": "Prabha-Vardhaka (radiance-enhancing)"
+          }
+        },
+        "row-2": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Turmeric, as tetrahydrocurcumin",
+            "cell_2": "Varnya (complexion-promoting)"
+          }
+        },
+        "row-3": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Khadira + Asana",
+            "cell_2": "Asanadi Gana, a classical pair"
+          }
+        },
+        "row-4": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Aloesin",
+            "cell_2": "Rakta-Prasadana, Vyanga-Hara"
+          }
+        },
+        "row-5": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Shatavari",
+            "cell_2": "Rasayana, Snigdha (unctuous)"
+          }
+        },
+        "row-6": {
+          "type": "row",
+          "settings": {
+            "cell_1": "Centella (Mandukaparni)",
+            "cell_2": "Vayahsthapana"
+          }
+        }
+      },
+      "block_order": [
+        "tile-1",
+        "tile-2",
+        "tile-3",
+        "tile-4",
+        "tile-5",
+        "tile-6",
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4",
+        "row-5",
+        "row-6"
+      ]
+    },
+    "reviews": {
+      "type": "pdp-reviews",
+      "settings": {
+        "eyebrow": "Customer reviews",
+        "rating": "—",
+        "count": "—",
+        "distribution": "0, 0, 0, 0, 0",
+        "filters": "All, With photos, Dry skin, Sensitive skin"
+      },
+      "blocks": {
+        "review-1": {
+          "type": "review",
+          "settings": {
+            "headline": "My skin looks like me, just brighter, calmer, healthier.",
+            "text": "Six weeks in and the change is quiet but real. No makeup most days now.",
+            "attribution": "Verified buyer",
+            "date": ""
+          }
+        },
+        "review-2": {
+          "type": "review",
+          "settings": {
+            "headline": "Light enough to disappear.",
+            "text": "I expected an oil slick given the ingredient list. It sinks in within seconds, even in humidity.",
+            "attribution": "Verified buyer",
+            "date": ""
+          }
+        },
+        "review-3": {
+          "type": "review",
+          "settings": {
+            "headline": "The tone evened out before anything else.",
+            "text": "The marks I was most conscious of have softened. Nothing dramatic overnight, which I take as a good sign.",
+            "attribution": "Verified buyer",
+            "date": ""
+          }
+        }
+      },
+      "block_order": [
+        "review-1",
+        "review-2",
+        "review-3"
+      ]
+    },
+    "pairs": {
+      "type": "pdp-pairs",
+      "settings": {
+        "eyebrow": "Complete your ritual",
+        "heading": "Pairs well with",
+        "note": "By day, Aura. By night, Bloom."
+      },
+      "blocks": {
+        "item-1": {
+          "type": "item",
+          "settings": {
+            "product": "pdp-bloom",
+            "title": "Oja Midnight Bloom",
+            "subtitle": "Repair while you sleep. Wake up to skin that looks like yours, only brighter.",
+            "eyebrow": "Night repair",
+            "url": "/pages/pdp-bloom",
+            "image_asset": "ojas-shot-bloom.webp",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-bloom-card.jpg?v=1797248676"
+          }
+        }
+      },
+      "block_order": [
+        "item-1"
+      ]
+    },
+    "howto": {
+      "type": "pdp-howto",
+      "blocks": {
+        "clip_1": {
+          "type": "clip",
+          "settings": {
+            "label": "How to apply",
+            "title": "",
+            "text": "",
+            "video_url": "",
+            "video": "shopify://files/videos/ojasnoor-aura-howto-1.mp4"
+          }
+        },
+        "clip_2": {
+          "type": "clip",
+          "settings": {
+            "label": "When to use",
+            "title": "",
+            "text": "",
+            "video_url": "",
+            "video": "shopify://files/videos/ojasnoor-aura-howto-2.mp4"
+          }
+        },
+        "clip_3": {
+          "type": "clip",
+          "settings": {
+            "label": "In your ritual",
+            "title": "",
+            "text": "",
+            "video_url": "",
+            "video": "shopify://files/videos/ojasnoor-aura-howto-3.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "clip_1",
+        "clip_2",
+        "clip_3"
+      ],
+      "settings": {
+        "eyebrow": "The ritual",
+        "heading": "How &amp; when to <em>use me</em>"
+      }
+    },
+    "aplus": {
+      "type": "pdp-aplus",
+      "blocks": {
+        "m1": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-1-ritual.jpg?v=1797248254",
+            "alt": ""
+          }
+        },
+        "m2": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-2-why.jpg?v=1797248274",
+            "alt": ""
+          }
+        },
+        "m3": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-3-ingredients.jpg?v=1797248301",
+            "alt": ""
+          }
+        },
+        "m4": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-4-howto.jpg?v=1797248322",
+            "alt": ""
+          }
+        },
+        "m5": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-5-texture.jpg?v=1797248341",
+            "alt": ""
+          }
+        },
+        "m6": {
+          "type": "module",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-combo-day-warm.jpg?v=1797248466",
+            "alt": ""
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ],
+      "settings": {
+        "eyebrow": "The what, why & how",
+        "heading": "Inside every <em>drop</em>.",
+        "background": "var(--ivory, #fbf8f4)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "howto",
+    "aplus",
+    "results",
+    "heritage",
+    "pairs",
+    "reviews"
+  ]
+}

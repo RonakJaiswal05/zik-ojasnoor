@@ -1,0 +1,10 @@
+mutation {
+    fileCreate(files: [{
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/8bbb823f-0f27-49b4-ae09-d609105e6dd0/ojn26-pb-05-aura-texture-tall.jpg",
+      contentType: IMAGE,
+      alt: "ojn26 pb 05 aura texture tall"
+    }]) {
+      files { id fileStatus alt }
+      userErrors { field message }
+    }
+  }

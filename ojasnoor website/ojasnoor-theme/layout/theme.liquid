@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>{{ page_title }}{% if current_tags %} &ndash; {{ current_tags | join: ', ' }}{% endif %}{% unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}</title>
+  {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+
+  {%- comment -%} Brand mark, cut from the logo's own O. {%- endcomment -%}
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ 'favicon-32.png' | asset_url }}">
+  <link rel="icon" type="image/png" sizes="512x512" href="{{ 'favicon-512.png' | asset_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ 'favicon-180.png' | asset_url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Nunito:wght@400;500;600&display=swap">
+
+  <link rel="stylesheet" href="{{ 'base.css' | asset_url }}">
+  {%- comment -%}
+    The logo is drawn as a mask so it inherits currentColor and can flip to
+    ivory on the dark footer. The asset URL has to come from Liquid, so the
+    custom property is set here rather than in base.css.
+  {%- endcomment -%}
+  <style>:root{--logo:url("{{ 'logo.webp' | asset_url }}")}</style>
+
+  {{ content_for_header }}
+</head>
+<body class="template-{{ template.name }}">
+  <div class="site">
+    <div class="scroller">
+      <div id="chrome-top">
+        {% section 'announcement-bar' %}
+        {% section 'header' %}
+      </div>
+
+      <main id="view" tabindex="-1">
+        {{ content_for_layout }}
+      </main>
+
+      {% section 'footer' %}
+    </div>
+
+    <div class="ovl" id="ovl" data-act="closeAll"></div>
+    <aside class="drawer" id="cartDrawer" aria-label="Cart" aria-hidden="true">
+      {% section 'cart-drawer' %}
+    </aside>
+    <aside class="drawer left mmenu" id="mMenu" aria-label="Menu" aria-hidden="true"></aside>
+    <div class="search" id="searchPanel" aria-hidden="true"></div>
+    <div class="sticky-bar" id="stickyBar"></div>
+    <div class="toast" id="toast" role="status">
+      <svg class="ico sm" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span id="toastTxt"></span>
+    </div>
+  </div>
+
+  <script src="{{ 'theme.js' | asset_url }}" defer></script>
+</body>
+</html>

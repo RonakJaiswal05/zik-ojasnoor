@@ -1,0 +1,189 @@
+{%- comment -%}
+  Immersive product showcase.
+
+  Each panel is a full-bleed photograph, edge to edge, with no flat colour
+  behind it. The bottle and its thin white frame are composited into the
+  artwork on the left, so the section only overlays the copy on the right,
+  over the naturally dark part of the frame.
+
+  <picture> swaps a 16:9 desktop crop for a 3:4 mobile crop at 768px. On
+  mobile the product sits in the upper part of the taller crop and the copy
+  reads underneath it.
+
+  Panels crossfade on a timer; the dots are the manual control.
+{%- endcomment -%}
+<section class="showcase" data-showcase="{{ section.id }}">
+  {%- for block in section.blocks -%}
+    {%- assign w = '&width=' -%}
+    <article class="sc-panel{% if forloop.first %} on{% endif %}"
+             data-sc-slide="{{ forloop.index0 }}"
+             style="--sc-bg:{{ block.settings.bg | default: '#000000' }}">
+      <picture class="sc-bg">
+        {%- if block.settings.image_mobile != blank -%}
+          <source media="(max-width: 767px)"
+                  srcset="{{ block.settings.image_mobile }}{{ w }}600 600w,
+                          {{ block.settings.image_mobile }}{{ w }}840 840w,
+                          {{ block.settings.image_mobile }}{{ w }}1086 1086w"
+                  sizes="100vw">
+        {%- endif -%}
+        {%- if block.settings.image_desktop != blank -%}
+          {%- comment -%}
+            The source crops are 1672x941 and 1086x1448, so the descriptors
+            stop there: asking the CDN for more returns the same pixels and
+            would only mislead the browser's picking.
+          {%- endcomment -%}
+          <img src="{{ block.settings.image_desktop }}{{ w }}1672"
+               srcset="{{ block.settings.image_desktop }}{{ w }}900 900w,
+                       {{ block.settings.image_desktop }}{{ w }}1200 1200w,
+                       {{ block.settings.image_desktop }}{{ w }}1672 1672w"
+               sizes="100vw"
+               alt="{{ block.settings.title | escape }}"
+               width="1672" height="941"
+               {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+        {%- else -%}
+          <span class="media-ph image"><span class="ph-label">Product background</span></span>
+        {%- endif -%}
+      </picture>
+
+      <div class="container sc-in">
+        <div class="sc-copy">
+          <p class="eyebrow">{{ block.settings.eyebrow }}</p>
+          <p class="sc-head">{{ block.settings.heading }}</p>
+
+          <ul class="sc-list">
+            {%- for i in (1..4) -%}
+              {%- assign name_key = 'ing' | append: i | append: '_name' -%}
+              {%- assign text_key = 'ing' | append: i | append: '_text' -%}
+              {%- assign url_key  = 'ing' | append: i | append: '_url' -%}
+              {%- assign ing_name = block.settings[name_key] -%}
+              {%- if ing_name != blank -%}
+                <li>
+                  {%- if block.settings[url_key] != blank -%}
+                    <img class="sc-ico" src="{{ block.settings[url_key] }}&width=160"
+                         alt="{{ ing_name | escape }}" width="56" height="56" loading="lazy">
+                  {%- else -%}
+                    <span class="sc-ico"></span>
+                  {%- endif -%}
+                  <span>
+                    <b>{{ ing_name }}</b>
+                    <span>{{ block.settings[text_key] }}</span>
+                  </span>
+                </li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+
+          {%- if block.settings.url != blank -%}
+            <div class="sc-cta">
+              <a class="btn btn-pi" href="{{ block.settings.url }}">{{ block.settings.cta | default: 'Shop now' }}</a>
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </article>
+  {%- endfor -%}
+
+  {%- if section.blocks.size > 1 -%}
+    <div class="container sc-dots-wrap">
+      <div class="sc-dots" role="group" aria-label="Choose a product">
+        {%- for block in section.blocks -%}
+          <button type="button"
+                  aria-label="{{ block.settings.title | escape }}"
+                  aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
+                  data-sc-dot="{{ forloop.index0 }}"></button>
+        {%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+</section>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-showcase="{{ section.id }}"]');
+    if (!root) return;
+
+    var panels = root.querySelectorAll('[data-sc-slide]');
+    var dots   = root.querySelectorAll('[data-sc-dot]');
+    if (panels.length < 2) return;
+
+    var index = 0, timer = null;
+    var DELAY = {{ section.settings.interval | default: 7 | times: 1000 }};
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function go(i) {
+      index = (i + panels.length) % panels.length;
+      panels.forEach(function (p, n) { p.classList.toggle('on', n === index); });
+      dots.forEach(function (d, n) { d.setAttribute('aria-current', n === index ? 'true' : 'false'); });
+    }
+    function start() { if (!reduce && !timer) timer = setInterval(function () { go(index + 1); }, DELAY); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+
+    root.addEventListener('click', function (e) {
+      var dot = e.target.closest('[data-sc-dot]');
+      if (!dot) return;
+      go(Number(dot.dataset.scDot));
+      stop(); start();
+    });
+
+    var dotRow = root.querySelector('.sc-dots');
+    if (dotRow) {
+      dotRow.addEventListener('mouseenter', stop);
+      dotRow.addEventListener('mouseleave', start);
+    }
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { en.isIntersecting ? start() : stop(); });
+      }, { threshold: 0.2 }).observe(root);
+    } else {
+      start();
+    }
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Product showcase",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "range", "id": "interval", "label": "Seconds per product", "min": 4, "max": 14, "step": 1, "default": 7 }
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Product",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Product name" },
+        { "type": "text", "id": "image_desktop", "label": "Desktop image URL (16:9)" },
+        { "type": "text", "id": "image_mobile", "label": "Mobile image URL (3:4)" },
+        { "type": "color", "id": "bg", "label": "Background colour", "info": "Behind the copy on mobile; match the photograph", "default": "#000000" },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+        { "type": "textarea", "id": "heading", "label": "Heading" },
+        { "type": "text", "id": "cta", "label": "Button text", "default": "Shop now" },
+        { "type": "url", "id": "url", "label": "Button link" },
+
+        { "type": "header", "content": "Ingredient 1" },
+        { "type": "text", "id": "ing1_name", "label": "Name" },
+        { "type": "textarea", "id": "ing1_text", "label": "Text" },
+        { "type": "text", "id": "ing1_url", "label": "Icon URL" },
+
+        { "type": "header", "content": "Ingredient 2" },
+        { "type": "text", "id": "ing2_name", "label": "Name" },
+        { "type": "textarea", "id": "ing2_text", "label": "Text" },
+        { "type": "text", "id": "ing2_url", "label": "Icon URL" },
+
+        { "type": "header", "content": "Ingredient 3" },
+        { "type": "text", "id": "ing3_name", "label": "Name" },
+        { "type": "textarea", "id": "ing3_text", "label": "Text" },
+        { "type": "text", "id": "ing3_url", "label": "Icon URL" },
+
+        { "type": "header", "content": "Ingredient 4" },
+        { "type": "text", "id": "ing4_name", "label": "Name" },
+        { "type": "textarea", "id": "ing4_text", "label": "Text" },
+        { "type": "text", "id": "ing4_url", "label": "Icon URL" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Product showcase", "blocks": [{ "type": "product" }, { "type": "product" }] }]
+}
+{% endschema %}

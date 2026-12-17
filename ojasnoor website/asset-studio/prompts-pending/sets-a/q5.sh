@@ -1,0 +1,1 @@
+./gen.sh turkish-carpet-v4 turkish-carpet-v4c.txt reference/set-location/sets/turkish-carpet/turkish-carpet-03.jpeg reference/set-location/sets/turkish-carpet/turkish-carpet-04.jpeg shoot/aura-2.jpg shoot/bloom-1.jpg shoot/bloom-2.jpg

@@ -1,0 +1,126 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-faq",
+      "settings": {
+        "eyebrow": "Help",
+        "heading": "Frequently asked questions",
+        "intro": "Ayurveda, ingredients, your ritual and your order.",
+        "search_placeholder": "Search, for example “COD” or “returns”",
+        "contact_url": "/pages/contact"
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "Is OjasNoor really Ayurvedic if it isn’t oily?",
+            "answer": "Yes. The Charaka Saṃhitā lists five classical ways to prepare herbs, and most of them are water-based. Water-based preparations are prescribed for cooling, fast absorption and clarity, which is exactly what our aqueous formulas do."
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "Will these products lighten my skin?",
+            "answer": "No, and that’s deliberate. We never promise to change your skin colour. Our formulas help restore an even tone, a smooth canvas and natural radiance on every complexion."
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "Why is the serum golden?",
+            "answer": "It’s saffron. Ayurveda calls the natural colour of a potent herb its Vīrya Lakṣaṇa, a visible sign of strength. Nothing is bleached or artificially coloured. [Confirm with the final formula.]"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "Are your products tested on animals?",
+            "answer": "Never. Animal testing of cosmetics is banned in India, and we don’t believe in it anyway."
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Which product should I start with?",
+            "answer": "Start with Oja Timeless Aura if dullness or uneven tone is your main concern. Choose Oja Midnight Bloom for dryness or fine lines. Not sure? The Complete Ritual covers both."
+          }
+        },
+        "question-6": {
+          "type": "question",
+          "settings": {
+            "question": "Can I use Aura and Bloom together?",
+            "answer": "Yes. Use Aura in the morning and Bloom at night. This follows Ayurveda’s daily rhythm: protection by day, nourishment by night."
+          }
+        },
+        "question-7": {
+          "type": "question",
+          "settings": {
+            "question": "I have sensitive skin. Is it safe?",
+            "answer": "Our formulas are built to be barrier-kind, with cooling, unctuous herbs like Shatavari and centella. Turmeric and Tulsi are classically warming, so patch-test on the inner elbow for 24 hours first."
+          }
+        },
+        "question-8": {
+          "type": "question",
+          "settings": {
+            "question": "Can I use OjasNoor during pregnancy?",
+            "answer": "Please speak to your doctor before using any active skincare during pregnancy or while breastfeeding."
+          }
+        },
+        "question-9": {
+          "type": "question",
+          "settings": {
+            "question": "How long until I see results?",
+            "answer": "Hydration is felt immediately. For tone and texture, give your skin at least [X] weeks of daily use."
+          }
+        },
+        "question-10": {
+          "type": "question",
+          "settings": {
+            "question": "Do you offer cash on delivery?",
+            "answer": "Yes, on most pincodes across India. Enter your pincode on any product page to check."
+          }
+        },
+        "question-11": {
+          "type": "question",
+          "settings": {
+            "question": "How long does delivery take?",
+            "answer": "[X–X] working days. You’ll receive tracking by SMS and email."
+          }
+        },
+        "question-12": {
+          "type": "question",
+          "settings": {
+            "question": "What is your returns policy?",
+            "answer": "[To be confirmed.]"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5",
+        "question-6",
+        "question-7",
+        "question-8",
+        "question-9",
+        "question-10",
+        "question-11",
+        "question-12"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

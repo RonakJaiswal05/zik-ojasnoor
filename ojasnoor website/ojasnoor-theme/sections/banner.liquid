@@ -1,0 +1,101 @@
+{%- comment -%}
+  Banner — one campaign banner per section.
+
+  Each banner is its own section, so it can be shown, hidden, reordered,
+  duplicated or deleted on its own in the theme editor (eye icon to show or
+  hide). To rotate, hide the current one and show the next.
+
+  Optional "Show from" / "Show until" dates schedule a banner ahead of time:
+  outside its dates it renders nothing, even while switched on. Leave both
+  empty to show it whenever it is switched on.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+
+{%- assign show = true -%}
+{%- assign today = 'now' | date: '%Y%m%d' | plus: 0 -%}
+{%- if s.start_date != blank -%}
+  {%- assign from = s.start_date | strip | remove: '-' | plus: 0 -%}
+  {%- if from > 0 and today < from -%}{%- assign show = false -%}{%- endif -%}
+{%- endif -%}
+{%- if s.end_date != blank -%}
+  {%- assign until = s.end_date | strip | remove: '-' | plus: 0 -%}
+  {%- if until > 0 and today > until -%}{%- assign show = false -%}{%- endif -%}
+{%- endif -%}
+{%- if request.design_mode -%}{%- assign show = true -%}{%- endif -%}
+
+{%- if show -%}
+  {%- assign w = '&width=' -%}
+  <section class="promo">
+    <a class="promo-link" href="{{ s.url | default: routes.root_url }}">
+      <picture class="promo-bg">
+        {%- if s.mobile_pick != blank -%}
+          <source media="(max-width: 767px)"
+                  srcset="{{ s.mobile_pick | image_url: width: 600 }} 600w,
+                          {{ s.mobile_pick | image_url: width: 1100 }} 1100w"
+                  sizes="100vw">
+        {%- elsif s.image_mobile != blank -%}
+          <source media="(max-width: 767px)"
+                  srcset="{{ s.image_mobile }}{{ w }}600 600w,
+                          {{ s.image_mobile }}{{ w }}1086 1086w"
+                  sizes="100vw">
+        {%- endif -%}
+        {%- if s.image_pick != blank -%}
+          {{ s.image_pick | image_url: width: 1920 | image_tag:
+               widths: '900,1400,1920', sizes: '100vw', loading: 'lazy',
+               alt: s.heading }}
+        {%- elsif s.image != blank -%}
+          <img src="{{ s.image }}{{ w }}1600"
+               srcset="{{ s.image }}{{ w }}900 900w,
+                       {{ s.image }}{{ w }}1400 1400w,
+                       {{ s.image }}{{ w }}1916 1916w"
+               sizes="100vw"
+               alt="{{ s.heading | escape }}"
+               width="1916" height="821" loading="lazy">
+        {%- else -%}
+          <span class="media-ph image"><span class="ph-label">Banner image</span></span>
+        {%- endif -%}
+      </picture>
+
+      <div class="container promo-in {{ s.align }}">
+        <div class="promo-copy">
+          {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+          <p class="promo-head">{{ s.heading }}</p>
+          {%- if s.text != blank -%}<p class="small">{{ s.text }}</p>{%- endif -%}
+          {%- if s.cta != blank -%}<span class="btn btn-pi promo-cta">{{ s.cta }}</span>{%- endif -%}
+        </div>
+      </div>
+    </a>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Banner",
+  "settings": [
+    { "type": "text", "id": "plan", "label": "Planned for", "info": "Team note, e.g. 'Weeks 47–48'. Not shown on the site." },
+    { "type": "text", "id": "start_date", "label": "Show from (optional)", "info": "YYYY-MM-DD" },
+    { "type": "text", "id": "end_date", "label": "Show until (optional)", "info": "YYYY-MM-DD" },
+    { "type": "header", "content": "Images" },
+    { "type": "image_picker", "id": "image_pick", "label": "Image (wide, 16:9 or wider)" },
+    { "type": "image_picker", "id": "mobile_pick", "label": "Mobile image (3:4)" },
+    { "type": "text", "id": "image", "label": "or wide image URL" },
+    { "type": "text", "id": "image_mobile", "label": "or mobile image URL" },
+    { "type": "header", "content": "Copy" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "textarea", "id": "heading", "label": "Heading" },
+    { "type": "textarea", "id": "text", "label": "Text" },
+    { "type": "text", "id": "cta", "label": "Button text", "default": "Discover" },
+    { "type": "url", "id": "url", "label": "Link" },
+    {
+      "type": "select", "id": "align", "label": "Copy position",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "centre", "label": "Centre" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "left"
+    }
+  ],
+  "presets": [{ "name": "Banner" }]
+}
+{% endschema %}
