@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/c38fa68e-e3a3-483f-ae57-0333bc6f646e/ojn26-aplus-combo-day-warm.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/92fcbff0-f7ae-4a14-b636-59f576429d16/ojn28-gal-aura-11-text-ingredient-story.jpg",
       contentType: IMAGE,
-      alt: "ojn26 aplus combo day warm"
+      alt: "ojn28 gal aura 11 text ingredient story"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

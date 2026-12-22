@@ -1,0 +1,128 @@
+[
+ {
+  "frame": "aura-01-hero",
+  "product": "aura",
+  "before_Lab": [
+   77.71,
+   7.06,
+   33.98
+  ],
+  "after_Lab": [
+   77.37,
+   -2.21,
+   15.32
+  ],
+  "target_Lab": [
+   77.37,
+   -3.63,
+   11.31
+  ],
+  "dE00_before": 14.97,
+  "dE00_after": 3.32
+ },
+ {
+  "frame": "aura-03-texture",
+  "product": "aura",
+  "before_Lab": [
+   69.52,
+   9.84,
+   29.48
+  ],
+  "after_Lab": [
+   69.33,
+   -1.58,
+   13.95
+  ],
+  "target_Lab": [
+   69.33,
+   -3.32,
+   10.33
+  ],
+  "dE00_before": 16.01,
+  "dE00_after": 3.45
+ },
+ {
+  "frame": "pair-10 (Aura)",
+  "product": "aura",
+  "before_Lab": [
+   81.41,
+   4.07,
+   22.01
+  ],
+  "after_Lab": [
+   81.15,
+   -1.65,
+   15.3
+  ],
+  "target_Lab": [
+   81.15,
+   -3.78,
+   11.76
+  ],
+  "dE00_before": 10.89,
+  "dE00_after": 3.69
+ },
+ {
+  "frame": "bloom-01-hero",
+  "product": "bloom",
+  "before_Lab": [
+   63.49,
+   -5.85,
+   -10.24
+  ],
+  "after_Lab": [
+   63.4,
+   -6.21,
+   -4.37
+  ],
+  "target_Lab": [
+   63.4,
+   -6.23,
+   -0.29
+  ],
+  "dE00_before": 8.08,
+  "dE00_after": 3.54
+ },
+ {
+  "frame": "bloom-03-texture",
+  "product": "bloom",
+  "before_Lab": [
+   57.0,
+   -5.39,
+   -11.02
+  ],
+  "after_Lab": [
+   56.6,
+   -5.59,
+   -4.42
+  ],
+  "target_Lab": [
+   56.6,
+   -5.7,
+   -0.26
+  ],
+  "dE00_before": 8.63,
+  "dE00_after": 3.64
+ },
+ {
+  "frame": "pair-10 (Bloom)",
+  "product": "bloom",
+  "before_Lab": [
+   67.48,
+   -6.38,
+   -8.23
+  ],
+  "after_Lab": [
+   67.1,
+   -6.65,
+   -4.47
+  ],
+  "target_Lab": [
+   67.1,
+   -6.52,
+   -0.3
+  ],
+  "dE00_before": 6.58,
+  "dE00_after": 3.58
+ }
+]

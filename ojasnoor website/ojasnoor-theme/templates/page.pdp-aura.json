@@ -13,60 +13,61 @@
       "type": "pdp-page",
       "settings": {
         "title": "Oja Timeless Aura",
-        "kind": "Brightening serum · Morning",
+        "kind": "Firming Radiance Serum · Morning",
         "subtitle": "Oja Aura Intemporelle · 30 mL",
         "size": "30 mL",
-        "description": "<p>The glow of a classical face oil, in a serum as light as water. Timeless Aura gathers ten complexion herbs from the Eladi tradition, saffron for luminosity and colourless turmeric for clarity. Together they help skin look even-toned, clear and lit from within, without a trace of greasiness.</p>",
-        "product": "pdp-aura"
+        "description": "<p>The glow of a classical face oil, in a serum as light as water. Timeless Aura gathers ten complexion herbs from the Eladi tradition, with colourless turmeric for clarity. Together they help skin look even-toned, clear and lit from within, without a trace of greasiness.</p>",
+        "product": "pdp-aura",
+        "short_description": "The glow of a classical face oil, in a serum as light as water."
       },
       "blocks": {
         "img-1": {
           "type": "image",
           "settings": {
-            "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-1-front.jpg?v=1797248702"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-01-hero.jpg?v=1797830769",
+            "image_asset": ""
           }
         },
         "img-2": {
           "type": "image",
           "settings": {
-            "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-2-dark.jpg?v=1797248720"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-02-open-pump.jpg?v=1797830794",
+            "image_asset": ""
           }
         },
         "img-3": {
           "type": "image",
           "settings": {
-            "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-3-props.jpg?v=1797248738"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-03-model-portrait.jpg?v=1797830815",
+            "image_asset": ""
           }
         },
         "ben-1": {
           "type": "benefit",
           "settings": {
             "icon": "sun",
-            "text": "Restores even-toned radiance"
+            "text": "Brightens dull-looking skin"
           }
         },
         "ben-2": {
           "type": "benefit",
           "settings": {
             "icon": "spark",
-            "text": "Brightens dull-looking skin"
+            "text": "Restores even-toned radiance"
           }
         },
         "ben-3": {
           "type": "benefit",
           "settings": {
-            "icon": "drop",
-            "text": "Weightless, non-greasy"
+            "icon": "leaf",
+            "text": "Targets the look of marks and blotchiness"
           }
         },
         "ben-4": {
           "type": "benefit",
           "settings": {
-            "icon": "leaf",
-            "text": "Barrier-kind botanicals"
+            "icon": "drop",
+            "text": "Imparts complexion clarity"
           }
         },
         "vid-1": {
@@ -94,7 +95,7 @@
           "type": "faq",
           "settings": {
             "heading": "Benefits",
-            "text": "<p>Brightens dull-looking skin and imparts complexion clarity. Classical Varṇya herbs help cool the localised heat that Ayurveda associates with blotchiness and dark spots. Over time, skin looks more even-toned and luminous on every complexion, whether dusky, wheatish or fair. Shatavari keeps the formula comfortable for dry and sensitive skin. [Confirm final claims against the clinical file.]</p>"
+            "text": "<p>Brightens dull-looking skin and imparts complexion clarity. Classical Varṇya herbs help cool the localised heat that Ayurveda associates with blotchiness and dark spots. Over time, skin looks more even-toned and luminous on every complexion, whether dusky, wheatish or fair. [Confirm final claims against the clinical file.]</p>"
           }
         },
         "faq-2": {
@@ -115,13 +116,62 @@
           "type": "faq",
           "settings": {
             "heading": "Ingredients",
-            "text": "<p>Kumkuma (Saffron) · Haridra (Turmeric) · Mandukaparni (Centella) · Aloesin · Shatavari · Khadira · Asana · Tulasi · Njavara rice · Kumari (Aloe) · Tetrahydrocurcumin · Liposomal centella · Liposomal hyaluronic acid · Bio-mimetic peptides · Panthenol · Ceramide complex</p><p><em>The full INCI list publishes once formulation signs it off.</em></p>"
+            "text": "<p>Haridra (Turmeric) · Mandukaparni (Centella) · Aloesin · Khadira · Asana · Kumari (Aloe) · Tetrahydrocurcumin · Liposomal centella · Liposomal hyaluronic acid · Bio-mimetic peptides</p><p><em>The full INCI list publishes once formulation signs it off.</em></p>"
           }
         },
         "img-4": {
           "type": "image",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-aura-4-texture.jpg?v=1797248754",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-04-model-applying.jpg?v=1797830832",
+            "image_asset": ""
+          }
+        },
+        "img-5": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-05-text-ingredients.jpg?v=1797830855",
+            "image_asset": ""
+          }
+        },
+        "img-6": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-06-hero-ingredient.jpg?v=1797830871",
+            "image_asset": ""
+          }
+        },
+        "img-7": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-07-texture.jpg?v=1797830886",
+            "image_asset": ""
+          }
+        },
+        "img-8": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-08-lifestyle.jpg?v=1797830904",
+            "image_asset": ""
+          }
+        },
+        "img-9": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-09-text-ingredient-callout.jpg?v=1797830923",
+            "image_asset": ""
+          }
+        },
+        "img-10": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-10-text-how-to-use.jpg?v=1797830939",
+            "image_asset": ""
+          }
+        },
+        "img-11": {
+          "type": "image",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-11-text-ingredient-story.jpg?v=1797830959",
             "image_asset": ""
           }
         }
@@ -131,6 +181,13 @@
         "img-2",
         "img-3",
         "img-4",
+        "img-5",
+        "img-6",
+        "img-7",
+        "img-8",
+        "img-9",
+        "img-10",
+        "img-11",
         "ben-1",
         "ben-2",
         "ben-3",
@@ -191,18 +248,10 @@
         "col_2": "Classical action",
         "body": "<p>Ayurveda formulates by <i>Samyoga</i>, the intentional combination of herbs. The Astanga Hrdaya describes the ideal remedy as <i>Bahu-Kalpam</i>, adaptable to advanced delivery forms, and <i>Bahu-Gunam</i>, rich in many complementary qualities. Uneven tone has many causes, so Timeless Aura works on many fronts at once.</p>",
         "quote": "“A single herb is a solo instrument; a synergistic blend is a complete orchestra.”",
-        "note": "The serum’s golden-honey colour comes from saffron. In Ayurveda, the deep natural colour of a potent extract is called Virya Laksana, the visible sign of potency. Nothing is chemically bleached.",
+        "note": "",
         "background": "bg-sand"
       },
       "blocks": {
-        "tile-1": {
-          "type": "tile",
-          "settings": {
-            "name": "Saffron (Kumkuma)",
-            "text": "Prabha-Vardhaka. Adds luminosity and lifts a dull, greyish cast. It also gives the serum its golden-amber colour.",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722"
-          }
-        },
         "tile-2": {
           "type": "tile",
           "settings": {
@@ -227,27 +276,12 @@
             "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-03_Aloesin.png?v=1793170766"
           }
         },
-        "tile-5": {
-          "type": "tile",
-          "settings": {
-            "name": "Shatavari",
-            "text": "Rasayana, Snigdha. The nourishing anchor. It balances the brightening herbs so skin never feels tight.",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643"
-          }
-        },
         "tile-6": {
           "type": "tile",
           "settings": {
             "name": "Centella (Mandukaparni)",
             "text": "Vayahsthapana. Used in three forms to soothe the skin and strengthen its barrier.",
             "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654"
-          }
-        },
-        "row-1": {
-          "type": "row",
-          "settings": {
-            "cell_1": "Saffron (Kumkuma)",
-            "cell_2": "Prabha-Vardhaka (radiance-enhancing)"
           }
         },
         "row-2": {
@@ -271,13 +305,6 @@
             "cell_2": "Rakta-Prasadana, Vyanga-Hara"
           }
         },
-        "row-5": {
-          "type": "row",
-          "settings": {
-            "cell_1": "Shatavari",
-            "cell_2": "Rasayana, Snigdha (unctuous)"
-          }
-        },
         "row-6": {
           "type": "row",
           "settings": {
@@ -287,17 +314,13 @@
         }
       },
       "block_order": [
-        "tile-1",
         "tile-2",
         "tile-3",
         "tile-4",
-        "tile-5",
         "tile-6",
-        "row-1",
         "row-2",
         "row-3",
         "row-4",
-        "row-5",
         "row-6"
       ]
     },
@@ -362,7 +385,7 @@
             "eyebrow": "Night repair",
             "url": "/pages/pdp-bloom",
             "image_asset": "ojas-shot-bloom.webp",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-bloom-card.jpg?v=1797248676"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-card5-bloom.jpg?v=1797833355"
           }
         }
       },
@@ -420,42 +443,42 @@
         "m1": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-1-ritual.jpg?v=1797248254",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-aplus-aura-1-benefits.jpg?v=1797832093",
             "alt": ""
           }
         },
         "m2": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-2-why.jpg?v=1797248274",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-aplus-aura-2-ingredients.jpg?v=1797832118",
             "alt": ""
           }
         },
         "m3": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-3-ingredients.jpg?v=1797248301",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-aplus-aura-3-howto.jpg?v=1797832137",
             "alt": ""
           }
         },
         "m4": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-4-howto.jpg?v=1797248322",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-aplus-aura-4-ritual.jpg?v=1797832160",
             "alt": ""
           }
         },
         "m5": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-aura-5-texture.jpg?v=1797248341",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-aplus-aura-5-texture.jpg?v=1797832180",
             "alt": ""
           }
         },
         "m6": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-combo-day-warm.jpg?v=1797248466",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-aplus-aura-6-pair.jpg?v=1797832202",
             "alt": ""
           }
         }
@@ -472,7 +495,8 @@
         "eyebrow": "The what, why & how",
         "heading": "Inside every <em>drop</em>.",
         "background": "var(--ivory, #fbf8f4)"
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

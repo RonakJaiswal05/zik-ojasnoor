@@ -1,0 +1,877 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "media-hero",
+      "settings": {
+        "video": "shopify://files/videos/ojasnoor-banner-3-final.mp4",
+        "video_url": "",
+        "poster": "",
+        "eyebrow": "Aqueous Ayurveda",
+        "heading": "Skin's natural light.",
+        "text": "Aqueous Ayurveda: heritage botanicals, clinically dosed, in textures light enough to disappear.",
+        "primary_text": "Find your ritual",
+        "primary_url": "/pages/shop",
+        "secondary_text": "Our story",
+        "secondary_url": "/pages/story"
+      }
+    },
+    "ritual": {
+      "type": "featured-ritual",
+      "blocks": {
+        "item-1": {
+          "type": "item",
+          "settings": {
+            "product": "pdp-aura",
+            "subtitle": "Ayurveda, without the oiliness. The glow of an oil, the lightness of water.",
+            "eyebrow": "Brightening",
+            "tag": "AM",
+            "tint": "#DBE7E8",
+            "title": "Oja Timeless Aura",
+            "price": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-gal-aura-1-hero.jpg?v=1797510663",
+            "image": "",
+            "url": "/pages/pdp-aura"
+          }
+        },
+        "item-2": {
+          "type": "item",
+          "settings": {
+            "product": "pdp-bloom",
+            "subtitle": "Repair while you sleep. Wake up to skin that looks like yours, only brighter.",
+            "eyebrow": "Night repair",
+            "tag": "PM",
+            "tint": "#E8CDC4",
+            "title": "Oja Midnight Bloom",
+            "price": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-gal-bloom-1-hero.jpg?v=1797510739",
+            "image": "",
+            "url": "/pages/pdp-bloom"
+          }
+        }
+      },
+      "block_order": [
+        "item-1",
+        "item-2"
+      ],
+      "settings": {
+        "eyebrow": "The ritual collection",
+        "heading": "Two products. One considered ritual.",
+        "collection": "",
+        "limit": 3,
+        "link_url": "",
+        "bundle_heading": "The Complete Ritual, both together",
+        "bundle_text": "Illuminate by day, repair by night.",
+        "bundle_cta": "Add the set",
+        "bundle_url": ""
+      }
+    },
+    "showcase": {
+      "type": "product-showcase",
+      "blocks": {
+        "product-1": {
+          "type": "product",
+          "settings": {
+            "title": "Oja Timeless Aura",
+            "image_desktop": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-aura-desktop.jpg?v=1797509739",
+            "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-aura-mobile.jpg?v=1797509750",
+            "bg": "#000000",
+            "eyebrow": "The firming radiance serum",
+            "heading": "16 potent Ayurvedic botanicals to deeply nourish, visibly firm and restore radiant, resilient skin",
+            "cta": "Shop now",
+            "url": "/pages/pdp-aura",
+            "ing1_name": "Kumkuma (Saffron)",
+            "ing1_text": "Classical Varnya herb for clarity and an even-looking tone",
+            "ing1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722",
+            "ing2_name": "Haridra (Turmeric)",
+            "ing2_text": "Calms the look of redness and brightens dull-looking skin",
+            "ing2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-03_Haridra.png?v=1793170665",
+            "ing3_name": "Mandukaparni",
+            "ing3_text": "Supports firmness and helps smooth the look of fine lines",
+            "ing3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654",
+            "ing4_name": "Aloesin",
+            "ing4_text": "Targets the look of uneven tone and dark spots",
+            "ing4_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-03_Aloesin.png?v=1793170766"
+          }
+        },
+        "product-2": {
+          "type": "product",
+          "settings": {
+            "title": "Oja Midnight Bloom",
+            "image_desktop": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-bloom-desktop.jpg?v=1797509762",
+            "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-bloom-mobile.jpg?v=1797509777",
+            "bg": "#0b1733",
+            "eyebrow": "The tone perfecting serum",
+            "heading": "A cooling night serum that works while you sleep, so you wake to skin that looks rested, not coated",
+            "cta": "Shop now",
+            "url": "/pages/pdp-bloom",
+            "ing1_name": "Edelweiss",
+            "ing1_text": "Shields against the look of environmental stress overnight",
+            "ing1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-08_Edelweiss.png?v=1793170822",
+            "ing2_name": "Shatavari",
+            "ing2_text": "Deeply nourishing, eases the feel of dryness and tightness",
+            "ing2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643",
+            "ing3_name": "Bio-mimetic Peptides",
+            "ing3_text": "Support the look of firmness while you sleep",
+            "ing3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-05_Biomimetic-Peptides.png?v=1793170787",
+            "ing4_name": "Liposomal Centella",
+            "ing4_text": "Carried deeper to soothe and help restore a calm complexion",
+            "ing4_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-02_Liposomal-Centella.png?v=1793170754"
+          }
+        }
+      },
+      "block_order": [
+        "product-1",
+        "product-2"
+      ],
+      "settings": {
+        "interval": 7
+      }
+    },
+    "statement": {
+      "type": "statement",
+      "settings": {
+        "heading": "Why choose between natural and effective?",
+        "eyebrow": "Aqueous Ayurveda"
+      }
+    },
+    "ws": {
+      "type": "wisdom-science",
+      "blocks": {
+        "half-1": {
+          "type": "half",
+          "settings": {
+            "image": "shopify://shop_images/a4b72c6b-7556-496a-a20f-b664e40238a8.png",
+            "image_asset": "",
+            "image_alt": "Turmeric root and leaves in a stone bowl",
+            "tone": "dark",
+            "eyebrow": "The heritage",
+            "heading": "Ancient Wisdom",
+            "text": "Herbs chosen from Charaka, Suśruta and the Bhāvaprakāśa, the classical texts of Ayurveda. Cooling, calming and kind to the skin barrier.",
+            "cta": "View our botanicals",
+            "url": "/pages/ingredients"
+          }
+        },
+        "half-2": {
+          "type": "half",
+          "settings": {
+            "image": "shopify://shop_images/a66d507a-6246-47ad-b7c5-295ab537d11b.png",
+            "image_asset": "",
+            "image_alt": "Golden serum drop falling from a pump",
+            "tone": "light",
+            "eyebrow": "The innovation",
+            "heading": "Modern Science",
+            "text": "Clinically researched actives at the levels studies use, carried in a water-light base that sinks in within seconds.",
+            "cta": "View our actives",
+            "url": "/pages/ingredients"
+          }
+        }
+      },
+      "block_order": [
+        "half-1",
+        "half-2"
+      ],
+      "settings": {}
+    },
+    "manifesto": {
+      "type": "manifesto",
+      "blocks": {
+        "s-1": {
+          "type": "step",
+          "settings": {
+            "icon": "drop",
+            "title": "The Purifier",
+            "text": "Cleanse and prep"
+          }
+        },
+        "s-2": {
+          "type": "step",
+          "settings": {
+            "icon": "sun",
+            "title": "The Illuminator",
+            "text": "Treat and protect"
+          }
+        },
+        "s-3": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "Out the door",
+            "text": "In 3 minutes"
+          }
+        }
+      },
+      "block_order": [
+        "s-1",
+        "s-2",
+        "s-3"
+      ],
+      "settings": {
+        "eyebrow": "The no-makeup manifesto",
+        "heading": "The freedom of a bare face.",
+        "rule_line": "2 steps · 0 foundation · 100% unapologetic",
+        "cta_text": "Start my ritual",
+        "cta_url": "/pages/ritual"
+      }
+    },
+    "results": {
+      "type": "results",
+      "blocks": {
+        "aura": {
+          "type": "result",
+          "settings": {
+            "product": "pdp-aura",
+            "tested_label": "Tested on",
+            "before_image": "shopify://shop_images/9517365f-219d-4c41-9881-bbd71ecdecb6.png",
+            "before_url": "",
+            "before_label": "Week 0",
+            "after_image": "shopify://shop_images/1fe1a4d2-fda0-44ef-b5a5-c2ccee068780.png",
+            "after_url": "",
+            "after_label": "Week 4",
+            "stat_1": "87%",
+            "stat_1_text": "saw a visible change in radiance in 4 weeks",
+            "stat_2": "",
+            "stat_2_text": "",
+            "stat_3": "",
+            "stat_3_text": "",
+            "note": "",
+            "link_text": "See the study",
+            "link_url": "/pages/pdp-aura",
+            "name": "Oja Timeless Aura",
+            "kind": "Brightening Serum",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-gal-aura-1-hero.jpg?v=1797510663",
+            "url": "/pages/pdp-aura"
+          }
+        }
+      },
+      "block_order": [
+        "aura"
+      ],
+      "settings": {
+        "eyebrow": "Clinical results",
+        "heading": "Real skin, measured.",
+        "text": ""
+      }
+    },
+    "testimonials": {
+      "type": "testimonials",
+      "blocks": {
+        "quote-1": {
+          "type": "quote",
+          "settings": {
+            "quote": "My skin looks like me, just brighter, calmer, healthier.",
+            "attribution": "[Customer name, City]"
+          }
+        },
+        "quote-2": {
+          "type": "quote",
+          "settings": {
+            "quote": "[Verified customer quote 2]",
+            "attribution": "[Customer name, City]"
+          }
+        },
+        "quote-3": {
+          "type": "quote",
+          "settings": {
+            "quote": "[Verified customer quote 3]",
+            "attribution": "[Customer name, City]"
+          }
+        }
+      },
+      "block_order": [
+        "quote-1",
+        "quote-2",
+        "quote-3"
+      ],
+      "settings": {
+        "nl_heading": "Be first to glow.",
+        "nl_text": "Rituals, launches and member offers. One letter a month."
+      }
+    },
+    "founder": {
+      "type": "founder",
+      "blocks": {
+        "c-1": {
+          "type": "chip",
+          "settings": {
+            "text": "Evidence-backed botanicals"
+          }
+        },
+        "c-2": {
+          "type": "chip",
+          "settings": {
+            "text": "Credible actives"
+          }
+        },
+        "c-3": {
+          "type": "chip",
+          "settings": {
+            "text": "Aqueous delivery"
+          }
+        }
+      },
+      "block_order": [
+        "c-1",
+        "c-2",
+        "c-3"
+      ],
+      "settings": {
+        "video_url": "",
+        "image_url": "",
+        "image_asset": "",
+        "image_alt": "Woman with bare, dewy skin in warm window light",
+        "eyebrow": "From our founder",
+        "quote": "No filters. No makeup. Just consistent care.",
+        "name": "Founder Name",
+        "role": "Founder, OjasNoor"
+      }
+    },
+    "reels": {
+      "type": "reels",
+      "blocks": {
+        "reel_tbLP86": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/3177f1c160114719adca05056b2f810a.mp4",
+            "url": ""
+          }
+        },
+        "reel_EtMPMq": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/a96cb7e4da614351920c4566898d4765.mp4",
+            "url": ""
+          }
+        },
+        "reel_pRdx8p": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/2a84010091ff4cdeb320b2d51bdb0940.mp4",
+            "url": ""
+          }
+        },
+        "reel_BtdF7P": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/ab7fb81761ec46fc9f17f76578d2e673.mp4",
+            "url": ""
+          }
+        },
+        "reel_4hU4Uh": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/b5d0cbd1e3524f37aa35aa00ad858b82.mp4",
+            "url": ""
+          }
+        },
+        "reel_pi4arM": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/3835ab35eb2f4b3c8f81efab1fdf47c0.mp4",
+            "url": ""
+          }
+        },
+        "reel_ugc_ritu": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/184a0f68c67644d19b574146a684e393/184a0f68c67644d19b574146a684e393.HD-1080p-7.2Mbps-104510231.mp4",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "reel_ugc_ritu",
+        "reel_tbLP86",
+        "reel_EtMPMq",
+        "reel_pRdx8p",
+        "reel_BtdF7P",
+        "reel_4hU4Uh",
+        "reel_pi4arM"
+      ],
+      "settings": {
+        "heading": "Real skin, in <em>motion</em>.",
+        "count": 6,
+        "link_text": "@ojasnoor on Instagram",
+        "link_url": "https://instagram.com",
+        "eyebrow": "Real skin, real ritual",
+        "subheading": "Tap a reel to shop the look."
+      }
+    },
+    "journal": {
+      "type": "journal-index",
+      "blocks": {
+        "entry-1": {
+          "type": "entry",
+          "settings": {
+            "title": "The Water and the Oil",
+            "category": "The Science",
+            "read_time": "6 min read",
+            "excerpt": "On what makes skincare Ayurvedic, and why it was never only about oil.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B04-cover-aqueous-difference.png?v=1794209272",
+            "image_asset": "",
+            "url": "/pages/journal-water-based-ayurvedic-skincare"
+          }
+        },
+        "entry-2": {
+          "type": "entry",
+          "settings": {
+            "title": "Tone, Canvas, Light",
+            "category": "Ayurveda 101",
+            "read_time": "6 min read",
+            "excerpt": "Varṇa, Kānti and Prabhā: three words that dismantle the idea of “fair”.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B02-cover-skin-drinks-light.png?v=1794209230",
+            "image_asset": "",
+            "url": "/pages/journal-varna-kanti-prabha-ayurveda-glowing-skin"
+          }
+        },
+        "entry-3": {
+          "type": "entry",
+          "settings": {
+            "title": "The Fire Within the Skin",
+            "category": "The Science",
+            "read_time": "7 min read",
+            "excerpt": "Bhrājaka Pitta, the seven layers, and an ancient theory of absorption.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B01-cover-ojas-glow.png?v=1794209208",
+            "image_asset": "",
+            "url": "/pages/journal-bhrajaka-pitta-seven-layers-of-skin"
+          }
+        }
+      },
+      "block_order": [
+        "entry-1",
+        "entry-2",
+        "entry-3"
+      ],
+      "settings": {
+        "blog": "",
+        "categories": "All, Rituals, Ingredients, The Science, Ayurveda 101"
+      }
+    },
+    "banner_1": {
+      "type": "banner",
+      "name": "Banner 1 · Light enough to disappear.",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 1",
+        "eyebrow": "Aqueous Ayurveda",
+        "heading": "Light enough to disappear.",
+        "text": "Heritage botanicals, clinically dosed, in a water-light base.",
+        "cta": "Find your ritual",
+        "url": "/pages/shop",
+        "align": "left",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-01.png?v=1794206620"
+      }
+    },
+    "banner_2": {
+      "type": "banner",
+      "name": "Banner 2 · Traced to a verse, not a trend.",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 2",
+        "eyebrow": "The heritage",
+        "heading": "Traced to a verse, not a trend.",
+        "text": "Every herb in an OjasNoor formula is cited to the classical texts.",
+        "cta": "Botanicals & Actives",
+        "url": "/pages/ingredients",
+        "align": "left",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-02.png?v=1794206630"
+      }
+    },
+    "banner_3": {
+      "type": "banner",
+      "name": "Banner 3 · Your skin has two lives every day.",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 3",
+        "eyebrow": "Dinacharya",
+        "heading": "Your skin has two lives every day.",
+        "text": "A morning of protection, a night of repair.",
+        "cta": "The Ritual",
+        "url": "/pages/ritual",
+        "align": "right",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-03.png?v=1794206640"
+      }
+    },
+    "banner_4": {
+      "type": "banner",
+      "name": "Banner 4 · Notes on skin, herbs and the texts.",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 4",
+        "eyebrow": "The Journal",
+        "heading": "Notes on skin, herbs and the texts.",
+        "text": "Where the evidence and the tradition actually meet.",
+        "cta": "Read the journal",
+        "url": "/pages/journal",
+        "align": "centre",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-04.png?v=1794206651"
+      }
+    },
+    "banner_5": {
+      "type": "banner",
+      "name": "Banner 5 · Aura spotlight",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 5 · Aura spotlight",
+        "eyebrow": "Oja Timeless Aura",
+        "heading": "The glow of an oil. The weight of water.",
+        "text": "Our morning brightening serum, with Kumkuma, Haridra and Mandukaparni.",
+        "cta": "Shop Aura",
+        "url": "/pages/pdp-aura",
+        "align": "right",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-aura-desktop.jpg?v=1797509739",
+        "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-aura-mobile.jpg?v=1797509750"
+      }
+    },
+    "banner_6": {
+      "type": "banner",
+      "name": "Banner 6 · Bloom spotlight",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 6 · Bloom spotlight",
+        "eyebrow": "Oja Midnight Bloom",
+        "heading": "Repair while you sleep.",
+        "text": "The night serum for Rātri Caryā, with Shatavari, centella and aloe.",
+        "cta": "Shop Bloom",
+        "url": "/pages/pdp-bloom",
+        "align": "right",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-bloom-desktop.jpg?v=1797509762",
+        "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-showcase-bloom-mobile.jpg?v=1797509777"
+      }
+    },
+    "banner_7": {
+      "type": "banner",
+      "name": "Banner 7 · The Complete Ritual",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 7 · The Complete Ritual",
+        "eyebrow": "The Complete Ritual",
+        "heading": "Rituals, not routines.",
+        "text": "Illuminate by day, repair by night. Both, in the order Ayurveda intended.",
+        "cta": "Shop the ritual",
+        "url": "/pages/shop",
+        "align": "left",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B06-banner-rituals-over-routines.png?v=1794209294"
+      }
+    },
+    "banner_8": {
+      "type": "banner",
+      "name": "Banner 8 · Clinically dosed",
+      "disabled": true,
+      "settings": {
+        "plan": "Option 8 · Clinically dosed",
+        "eyebrow": "The clinical file",
+        "heading": "Dosed for the skin, not the label.",
+        "text": "Every active at the level the research supports.",
+        "cta": "See the actives",
+        "url": "/pages/ingredients",
+        "align": "left",
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B07-banner-clinically-dosed.png?v=1794209325"
+      }
+    },
+    "banner_lifestyle": {
+      "type": "banner-lifestyle",
+      "name": "Banner – Lifestyle photo",
+      "disabled": true,
+      "settings": {
+        "autoplay": true,
+        "speed": 6,
+        "height": "tall",
+        "label": "Featured"
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 1",
+            "align": "left",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-01.png?v=1794206620",
+            "eyebrow": "Aqueous Ayurveda",
+            "heading": "Light enough to <em>disappear</em>.",
+            "text": "Heritage botanicals, clinically dosed, in a water-light base.",
+            "cta": "Find your ritual",
+            "url": "/pages/shop"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 2",
+            "align": "right",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-03.png?v=1794206640",
+            "eyebrow": "Dinacharya",
+            "heading": "Your skin has <em>two lives</em> every day.",
+            "text": "A morning of protection, a night of repair.",
+            "cta": "The Ritual",
+            "url": "/pages/ritual"
+          }
+        },
+        "slide_3": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 3",
+            "align": "left",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B01-banner-ojas-glow.png?v=1794209198",
+            "eyebrow": "The Journal",
+            "heading": "The fire <em>within</em> the skin.",
+            "text": "Bhrājaka Pitta, the seven layers, and an ancient theory of absorption.",
+            "cta": "Read the story",
+            "url": "/pages/journal-bhrajaka-pitta-seven-layers-of-skin"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3"
+      ]
+    },
+    "banner_centred": {
+      "type": "banner-centred",
+      "name": "Banner – Centred",
+      "disabled": true,
+      "settings": {
+        "autoplay": true,
+        "speed": 6,
+        "height": "tall",
+        "label": "Featured"
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 1",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-02.png?v=1794206630",
+            "eyebrow": "The heritage",
+            "heading": "Traced to a <em>verse</em>, not a trend.",
+            "text": "Every herb in an OjasNoor formula is cited to the classical texts.",
+            "cta": "Botanicals & Actives",
+            "url": "/pages/ingredients"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 2",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B04-banner-aqueous-difference.png?v=1794209261",
+            "eyebrow": "Aqueous Ayurveda",
+            "heading": "The water <em>and</em> the oil.",
+            "text": "On what makes skincare Ayurvedic, and why it was never only about oil.",
+            "cta": "Read the story",
+            "url": "/pages/journal-water-based-ayurvedic-skincare"
+          }
+        },
+        "slide_3": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 3",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/banner-04.png?v=1794206651",
+            "eyebrow": "The Journal",
+            "heading": "Notes on skin, herbs and <em>the texts</em>.",
+            "text": "Where the evidence and the tradition actually meet.",
+            "cta": "Read the journal",
+            "url": "/pages/journal"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3"
+      ]
+    },
+    "banner_split": {
+      "type": "banner-split",
+      "name": "Banner – Split + products",
+      "disabled": true,
+      "settings": {
+        "autoplay": true,
+        "speed": 7,
+        "height": "wide",
+        "label": "Featured"
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 1",
+            "align": "right",
+            "bg": "#F1E9E2",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B06-banner-rituals-over-routines.png?v=1794209294",
+            "eyebrow": "The Complete Ritual",
+            "heading": "Illuminate, then <em>repair</em>.",
+            "text": "Both, in the order Ayurveda intended.",
+            "cta": "Shop the ritual",
+            "url": "/pages/shop",
+            "products": [
+              "pdp-aura",
+              "pdp-bloom"
+            ],
+            "tile1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-gal-aura-1-hero.jpg?v=1797510663",
+            "tile1_name": "Oja Timeless Aura",
+            "tile2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-gal-bloom-1-hero.jpg?v=1797510739",
+            "tile2_name": "Oja Midnight Bloom"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 2",
+            "align": "left",
+            "bg": "#EDE0CD",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B03-banner-kumkuma-to-curcumin.png?v=1794209240",
+            "eyebrow": "Botanicals & Actives",
+            "heading": "From <em>Kumkuma</em> to curcumin.",
+            "text": "Every herb traced to a verse in the classical literature.",
+            "cta": "Meet the botanicals",
+            "url": "/pages/ingredients",
+            "tile1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722",
+            "tile1_name": "Kumkuma",
+            "tile2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-03_Haridra.png?v=1793170665",
+            "tile2_name": "Haridra",
+            "tile3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654",
+            "tile3_name": "Mandukaparni"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2"
+      ]
+    },
+    "banner_artwork": {
+      "type": "banner-artwork",
+      "name": "Banner – Campaign artwork",
+      "disabled": true,
+      "settings": {
+        "autoplay": true,
+        "speed": 6,
+        "height": "wide",
+        "label": "Featured"
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 1",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B07-banner-clinically-dosed.png?v=1794209325",
+            "heading": "Clinically dosed: every active at the level the research supports",
+            "url": "/pages/ingredients"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 2",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B09-banner-ingredient-glossary.png?v=1794209357",
+            "heading": "The OjasNoor ingredient glossary",
+            "url": "/pages/glossary"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2"
+      ]
+    },
+    "banner_product": {
+      "type": "banner-product",
+      "name": "Banner – Product stage",
+      "disabled": true,
+      "settings": {
+        "autoplay": true,
+        "speed": 6,
+        "height": "tall",
+        "label": "Featured"
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 1",
+            "product": "pdp-aura",
+            "align": "right",
+            "bg": "#DBE7E8",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card-stage.jpg?v=1797248581",
+            "eyebrow": "The brightening serum",
+            "heading": "The glow of an oil. <em>The weight of water.</em>",
+            "text": "Kumkuma, Haridra and Mandukaparni for an even, luminous look.",
+            "cta": "Shop Aura",
+            "url": "/pages/pdp-aura"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "plan": "Slide 2",
+            "product": "pdp-bloom",
+            "align": "left",
+            "bg": "#E8CDC4",
+            "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-bloom-card-stage.jpg?v=1797248651",
+            "eyebrow": "The night serum",
+            "heading": "Repair while you <em>sleep</em>.",
+            "text": "Shatavari, centella and aloe in a water-light base, for Rātri Caryā.",
+            "cta": "Shop Bloom",
+            "url": "/pages/pdp-bloom"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2"
+      ]
+    },
+    "page_break_1": {
+      "type": "page-break",
+      "settings": {
+        "style": "split",
+        "image_side": "right",
+        "eyebrow": "The ritual",
+        "heading": "Light, <em>made visible</em>.",
+        "text": "A simple daily ritual: one step in the morning, one at night.",
+        "background": "ivory",
+        "valign": "bottom",
+        "overlay": 30,
+        "link_label": "",
+        "link_url": "",
+        "image": "shopify://shop_images/ojn26-pb-01-home-wide.jpg",
+        "image_mobile": "shopify://shop_images/ojn26-pb-01-home-tall.jpg"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "banner_lifestyle",
+    "banner_centred",
+    "banner_split",
+    "banner_artwork",
+    "banner_product",
+    "banner_1",
+    "banner_2",
+    "banner_3",
+    "banner_4",
+    "banner_5",
+    "banner_6",
+    "banner_7",
+    "banner_8",
+    "ritual",
+    "showcase",
+    "page_break_1",
+    "statement",
+    "ws",
+    "manifesto",
+    "results",
+    "testimonials",
+    "founder",
+    "reels",
+    "journal"
+  ]
+}

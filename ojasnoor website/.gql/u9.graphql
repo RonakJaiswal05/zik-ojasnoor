@@ -1,11 +1,3 @@
-mutation {
-    stagedUploadsCreate(input: [{
-      filename: "ojn26-aplus-aura-5-texture.jpg",
-      mimeType: "image/png",
-      resource: FILE,
-      httpMethod: POST
-    }]) {
-      stagedTargets { url resourceUrl parameters { name value } }
-      userErrors { field message }
-    }
-  }
+query { files(first: 250, sortKey: CREATED_AT, reverse: true) {
+      nodes { ... on MediaImage { id fileStatus alt image { url width height } } }
+    } }

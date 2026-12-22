@@ -122,18 +122,6 @@
             "url": "/pages/journal-saffron-turmeric-eladi-even-skin-tone",
             "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B03-cover-kumkuma-to-curcumin.png?v=1794209252"
           }
-        },
-        "entry-10": {
-          "type": "entry",
-          "settings": {
-            "title": "On Staying",
-            "category": "Ingredients",
-            "read_time": "7 min read",
-            "excerpt": "Vayaḥsthāpana, Shatavari, Centella, and a more honest idea of time.",
-            "image_asset": "",
-            "url": "/pages/journal-shatavari-centella-skin-longevity",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN-B05-cover-centella-through-centuries.png?v=1794209283"
-          }
         }
       },
       "block_order": [
@@ -145,8 +133,7 @@
         "entry-6",
         "entry-7",
         "entry-8",
-        "entry-9",
-        "entry-10"
+        "entry-9"
       ]
     },
     "banner": {

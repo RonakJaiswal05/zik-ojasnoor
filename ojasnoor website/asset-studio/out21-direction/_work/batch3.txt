@@ -1,0 +1,4 @@
+OK pair-10-ritual-v5
+OK pair-10-ritual-v6
+OK pair-10-ritual-v7
+DONE

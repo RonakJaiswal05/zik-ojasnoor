@@ -13,45 +13,102 @@
       "type": "pdp-page",
       "settings": {
         "title": "Oja Midnight Bloom",
-        "kind": "Night repair · Evening",
+        "kind": "Tone Perfecting Serum · Evening",
         "subtitle": "Oja Floraison de Minuit · 30 mL",
         "size": "30 mL",
-        "description": "<p>Your skin lives two lives every day. By night, Ayurveda turns from defence to nourishment, a ritual called <i>Rātri Caryā</i>. Midnight Bloom feeds the skin’s deepest layers while you sleep, with Shatavari, centella and aloe in a water-light base. You wake to skin that feels plumper and softer, and looks rested.</p>"
+        "description": "<p>Your skin lives two lives every day. By night, Ayurveda turns from defence to nourishment, a ritual called <i>Rātri Caryā</i>. Midnight Bloom feeds the skin’s deepest layers while you sleep, with centella and aloe in a water-light base. You wake to skin that feels plumper and softer, and looks rested.</p>",
+        "short_description": "Midnight Bloom feeds the skin’s deepest layers while you sleep, in a water-light base."
       },
       "blocks": {
         "img-1": {
           "type": "image",
           "settings": {
             "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-1-front.jpg?v=1797248767"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-01-hero.jpg?v=1797830982"
           }
         },
         "img-2": {
           "type": "image",
           "settings": {
             "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-2-dark.jpg?v=1797248784"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-02-open-pump.jpg?v=1797831014"
           }
         },
         "img-3": {
           "type": "image",
           "settings": {
             "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-3-props.jpg?v=1797248802"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-03-model-portrait.jpg?v=1797831040"
+          }
+        },
+        "img-4": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-04-model-applying.jpg?v=1797831061"
+          }
+        },
+        "img-5": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-05-text-ingredients.jpg?v=1797831078"
+          }
+        },
+        "img-6": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-06-hero-ingredient.jpg?v=1797831096"
+          }
+        },
+        "img-7": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-07-texture.jpg?v=1797831115"
+          }
+        },
+        "img-8": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-08-lifestyle.jpg?v=1797831140"
+          }
+        },
+        "img-9": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-09-text-ingredient-callout.jpg?v=1797831167"
+          }
+        },
+        "img-10": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-10-text-how-to-use.jpg?v=1797831193"
+          }
+        },
+        "img-11": {
+          "type": "image",
+          "settings": {
+            "image_asset": "",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-11-text-ingredient-story.jpg?v=1797831245"
           }
         },
         "ben-1": {
           "type": "benefit",
           "settings": {
             "icon": "moon",
-            "text": "Deep overnight nourishment"
+            "text": "Wake to rested, smoother-looking skin"
           }
         },
         "ben-2": {
           "type": "benefit",
           "settings": {
             "icon": "lines",
-            "text": "Softens the appearance of fine expression lines"
+            "text": "Softens the look of fine expression lines"
           }
         },
         "ben-3": {
@@ -65,7 +122,7 @@
           "type": "benefit",
           "settings": {
             "icon": "leaf",
-            "text": "Calms and comforts"
+            "text": "Calms skin and settles congestion"
           }
         },
         "vid-1": {
@@ -96,6 +153,13 @@
             "text": "<p>Promotes skin longevity: it helps skin stay resilient against everyday stress, softens the appearance of fine expression lines and plumps dehydration creases. By morning, skin looks rested and smoother, with a soft natural glow. [Confirm final claims.]</p>"
           }
         },
+        "faq-ingredients": {
+          "type": "faq",
+          "settings": {
+            "heading": "Ingredients",
+            "text": "<p>Edelweiss · Bio-mimetic peptides · Liposomal centella · Kumari (Aloe) · Mandukaparni · Haridra</p><p><em>The full INCI list publishes once formulation signs it off.</em></p>"
+          }
+        },
         "faq-2": {
           "type": "faq",
           "settings": {
@@ -109,20 +173,6 @@
             "heading": "Shipping &amp; returns",
             "text": "<p>Free shipping above the order threshold. Cash on delivery available.</p>"
           }
-        },
-        "faq-ingredients": {
-          "type": "faq",
-          "settings": {
-            "heading": "Ingredients",
-            "text": "<p>Edelweiss · Shatavari · Bio-mimetic peptides · Liposomal centella · Tulasi · Kumari (Aloe) · Mandukaparni · Haridra · Panthenol · Ceramide complex</p><p><em>The full INCI list publishes once formulation signs it off.</em></p>"
-          }
-        },
-        "img-4": {
-          "type": "image",
-          "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-gallery-bloom-4-texture.jpg?v=1797248818",
-            "image_asset": ""
-          }
         }
       },
       "block_order": [
@@ -130,6 +180,13 @@
         "img-2",
         "img-3",
         "img-4",
+        "img-5",
+        "img-6",
+        "img-7",
+        "img-8",
+        "img-9",
+        "img-10",
+        "img-11",
         "ben-1",
         "ben-2",
         "ben-3",
@@ -202,14 +259,6 @@
             "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-08_Edelweiss.png?v=1793170822"
           }
         },
-        "tile-2": {
-          "type": "tile",
-          "settings": {
-            "name": "Shatavari",
-            "text": "Rasayana. Deeply nourishing, it eases the feel of dryness and tightness overnight.",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643"
-          }
-        },
         "tile-3": {
           "type": "tile",
           "settings": {
@@ -224,14 +273,6 @@
             "name": "Liposomal centella",
             "text": "Carried deeper to soothe and help restore a calm, even complexion.",
             "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-02_Liposomal-Centella.png?v=1793170754"
-          }
-        },
-        "tile-5": {
-          "type": "tile",
-          "settings": {
-            "name": "Tulasi",
-            "text": "Purifying and clarifying, it settles congestion without stripping.",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-07_Tulasi.png?v=1793170711"
           }
         },
         "tile-6": {
@@ -249,13 +290,6 @@
             "cell_2": "Raksana (protective)"
           }
         },
-        "row-2": {
-          "type": "row",
-          "settings": {
-            "cell_1": "Shatavari",
-            "cell_2": "Rasayana (rejuvenating)"
-          }
-        },
         "row-3": {
           "type": "row",
           "settings": {
@@ -270,13 +304,6 @@
             "cell_2": "Vrana-Ropana (restorative)"
           }
         },
-        "row-5": {
-          "type": "row",
-          "settings": {
-            "cell_1": "Tulasi",
-            "cell_2": "Raktashodhana (purifying)"
-          }
-        },
         "row-6": {
           "type": "row",
           "settings": {
@@ -287,16 +314,12 @@
       },
       "block_order": [
         "tile-1",
-        "tile-2",
         "tile-3",
         "tile-4",
-        "tile-5",
         "tile-6",
         "row-1",
-        "row-2",
         "row-3",
         "row-4",
-        "row-5",
         "row-6"
       ]
     },
@@ -361,7 +384,7 @@
             "eyebrow": "Brightening",
             "url": "/pages/pdp-aura",
             "image_asset": "ojas-shot-aura.webp",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card.jpg?v=1797248615"
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-card5-aura.jpg?v=1797833234"
           }
         }
       },
@@ -436,42 +459,42 @@
         "m1": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-1-ritual.jpg?v=1797248360",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-aplus-bloom-1-benefits.jpg?v=1797510597",
             "alt": ""
           }
         },
         "m2": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-2-why.jpg?v=1797248378",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-aplus-bloom-2-ingredients.jpg?v=1797510608",
             "alt": ""
           }
         },
         "m3": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-3-ingredients.jpg?v=1797248400",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-aplus-bloom-3-howto.jpg?v=1797510618",
             "alt": ""
           }
         },
         "m4": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-4-howto.jpg?v=1797248427",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-aplus-bloom-4-ritual.jpg?v=1797510629",
             "alt": ""
           }
         },
         "m5": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-bloom-5-texture.jpg?v=1797248447",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-aplus-bloom-5-texture.jpg?v=1797510640",
             "alt": ""
           }
         },
         "m6": {
           "type": "module",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-aplus-combo-night.jpg?v=1797248502",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn27-aplus-bloom-6-pair.jpg?v=1797510651",
             "alt": ""
           }
         }
@@ -488,7 +511,8 @@
         "eyebrow": "The what, why & how",
         "heading": "Inside every <em>drop</em>.",
         "background": "var(--ivory, #fbf8f4)"
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

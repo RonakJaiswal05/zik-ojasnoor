@@ -15,9 +15,9 @@
 {%- assign has_product = false -%}
 {%- if product != blank and product.id -%}{%- assign has_product = true -%}{%- endif -%}
 {%- assign gallery = section.blocks | where: 'type', 'image' -%}
-{%- comment -%} Product photography first, then any extra gallery blocks. {%- endcomment -%}
+{%- comment -%} Gallery blocks set in the editor replace the product's attached photos; with no blocks, the product photos show. {%- endcomment -%}
 {%- assign p_images = '' | split: '' -%}
-{%- if has_product -%}{%- assign p_images = product.images -%}{%- endif -%}
+{%- if has_product and gallery.size == 0 -%}{%- assign p_images = product.images -%}{%- endif -%}
 {%- assign slide_count = p_images.size | plus: gallery.size -%}
 {%- assign current = product.selected_or_first_available_variant -%}
 {%- assign benefits = section.blocks | where: 'type', 'benefit' -%}
@@ -89,19 +89,27 @@
       <p class="eyebrow">{{ section.settings.kind | default: product.type }}</p>
     </div>
 
-    <div class="stack g8">
-      <h1 class="h1" style="font-size:44px">{{ product.title | default: section.settings.title }}</h1>
-      <p class="sub">{{ section.settings.subtitle }}</p>
+    <div class="stack g8 pdp-title">
+      <h1 class="h1 pdp-h1">{{ product.title | default: section.settings.title }}</h1>
+      {%- if section.settings.subtitle != blank -%}<p class="sub">{{ section.settings.subtitle }}</p>{%- endif -%}
     </div>
 
-    <div class="body pdp-desc">{{ section.settings.description | default: product.description }}</div>
-
+    {%- comment -%}
+      Above the fold: the key benefit points and a two-line description.
+      On a phone these sit directly under the first product image (see the
+      .pdp2 mobile rules in base.css); on desktop they sit under the title.
+      The longer description renders further down, under Add to Cart.
+    {%- endcomment -%}
     {%- if benefits.size > 0 -%}
-      <div class="ben">
+      <ul class="ben" role="list" aria-label="Key benefits">
         {%- for block in benefits -%}
-          <span {{ block.shopify_attributes }}><i>{%- render 'icon', icon: block.settings.icon, cls: 'sm' -%}</i>{{ block.settings.text }}</span>
+          <li {{ block.shopify_attributes }}><i>{%- render 'icon', icon: block.settings.icon, cls: 'sm' -%}</i><span>{{ block.settings.text }}</span></li>
         {%- endfor -%}
-      </div>
+      </ul>
+    {%- endif -%}
+
+    {%- if section.settings.short_description != blank -%}
+      <p class="pdp-lede">{{ section.settings.short_description | escape | newline_to_br }}</p>
     {%- endif -%}
 
     <div class="stack g12">
@@ -121,7 +129,7 @@
 
     <div style="display:flex;align-items:baseline;gap:10px">
       <span class="price" style="font-size:24px">
-        {%- if has_product -%}<span data-pdp-price>{{ current.price | money }}</span>{%- else -%}{{ section.settings.price }}{%- endif -%}
+        {%- if has_product -%}<span data-pdp-price>{{ current.price | money }}</span><span class="cur-note" data-cur-note hidden>{{ settings.usd_note }}</span>{%- else -%}{{ section.settings.price }}{%- endif -%}
       </span>
       <span class="small">MRP inclusive of all taxes</span>
     </div>
@@ -154,6 +162,11 @@
     </div>
 
     <p class="small">{{ settings.free_shipping_note }}</p>
+
+    {%- assign long_desc = section.settings.description | default: product.description -%}
+    {%- if long_desc != blank -%}
+      <div class="body pdp-desc">{{ long_desc }}</div>
+    {%- endif -%}
     <hr class="hair">
 
     {%- if videos.size > 0 -%}
@@ -269,6 +282,21 @@
       }
     });
 
+    /* Swipe between gallery images on touch screens (thumbnails are hidden on phones). */
+    var mn = root.querySelector('.pg .mn');
+    if (mn && slides.length > 1) {
+      var sx = null, sy = 0;
+      mn.addEventListener('touchstart', function (e) {
+        var t = e.touches[0]; sx = t.clientX; sy = t.clientY;
+      }, { passive: true });
+      mn.addEventListener('touchend', function (e) {
+        if (sx === null) return;
+        var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        sx = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) show(index + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+    }
+
     var modal = document.querySelector('[data-www-modal]');
     if (modal) {
       var player = modal.querySelector('[data-www-player]');
@@ -307,7 +335,11 @@
     { "type": "text", "id": "subtitle", "label": "Subtitle" },
     { "type": "text", "id": "size", "label": "Size" },
     { "type": "text", "id": "price", "label": "Price text" },
-    { "type": "html", "id": "description", "label": "Description" },
+    { "type": "header", "content": "Top of the page" },
+    { "type": "paragraph", "content": "The key benefit points are the Benefit blocks (four reads best). On a phone they sit right under the first product image, followed by the short description, so both show without scrolling." },
+    { "type": "textarea", "id": "short_description", "label": "Short description (two lines)", "info": "Shown under the benefit points. Keep it to about 90 characters so it stays two lines on a phone." },
+    { "type": "header", "content": "Further down" },
+    { "type": "html", "id": "description", "label": "Long description", "info": "Shown under Add to Cart." },
     { "type": "text", "id": "videos_heading", "label": "Video strip heading", "default": "The what, why & how" }
   ],
   "blocks": [
@@ -315,8 +347,17 @@
       { "type": "text", "id": "image_url", "label": "Files image URL" },
       { "type": "text", "id": "image_asset", "label": "or asset filename" } ] },
     { "type": "benefit", "name": "Benefit", "settings": [
-      { "type": "text", "id": "icon", "label": "Icon" },
-      { "type": "text", "id": "text", "label": "Text" } ] },
+      { "type": "select", "id": "icon", "label": "Icon", "default": "spark", "options": [
+        { "value": "sun", "label": "Sun (brightening)" },
+        { "value": "spark", "label": "Sparkle (radiance)" },
+        { "value": "drop", "label": "Drop (hydration, texture)" },
+        { "value": "leaf", "label": "Leaf (calming, botanical)" },
+        { "value": "shield", "label": "Shield (protection)" },
+        { "value": "moon", "label": "Moon (overnight)" },
+        { "value": "lines", "label": "Lines (smoothing)" },
+        { "value": "check", "label": "Check" },
+        { "value": "clock", "label": "Clock" } ] },
+      { "type": "text", "id": "text", "label": "Benefit", "info": "One short line, about 30 to 40 characters." } ] },
     { "type": "video", "name": "Video tile", "settings": [
       { "type": "text", "id": "title", "label": "Title" },
       { "type": "video", "id": "video", "label": "Video" },

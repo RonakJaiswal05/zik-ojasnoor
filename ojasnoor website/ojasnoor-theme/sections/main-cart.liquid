@@ -58,7 +58,7 @@
           <div class="srow"><span>Shipping</span><span class="small">Calculated at checkout</span></div>
           <div class="srow tot"><span>Total</span><span>{{ cart.total_price | money }}</span></div>
           <button class="btn btn-p full" type="submit" name="checkout">Checkout</button>
-          <p class="small">Taxes included where applicable.</p>
+          <p class="small">Taxes included where applicable. <span class="cur-note" data-cur-note hidden>{{ settings.usd_note }}</span></p>
         </aside>
       </form>
     {%- endif -%}

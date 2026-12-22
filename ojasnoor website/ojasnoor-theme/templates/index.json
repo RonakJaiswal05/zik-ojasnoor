@@ -12,7 +12,7 @@
     "hero": {
       "type": "media-hero",
       "settings": {
-        "video": "shopify://files/videos/ojasnoor-banner-3-final.mp4",
+        "video": "shopify://files/videos/ojasnoor-banner-3-final-17-12.mp4",
         "video_url": "",
         "poster": "",
         "eyebrow": "Aqueous Ayurveda",
@@ -37,7 +37,7 @@
             "tint": "#DBE7E8",
             "title": "Oja Timeless Aura",
             "price": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card.jpg?v=1797248615",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-card5-aura.jpg?v=1797833234",
             "image": "",
             "url": "/pages/pdp-aura"
           }
@@ -52,7 +52,7 @@
             "tint": "#E8CDC4",
             "title": "Oja Midnight Bloom",
             "price": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-bloom-card.jpg?v=1797248676",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-card5-bloom.jpg?v=1797833355",
             "image": "",
             "url": "/pages/pdp-bloom"
           }
@@ -81,33 +81,30 @@
           "type": "product",
           "settings": {
             "title": "Oja Timeless Aura",
-            "image_desktop": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-aura-desktop.jpg?v=1797249001",
-            "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-aura-mobile.jpg?v=1797249019",
+            "image_desktop": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-aura-desktop.jpg?v=1797832784",
+            "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-aura-mobile.jpg?v=1797832807",
             "bg": "#000000",
             "eyebrow": "The firming radiance serum",
             "heading": "16 potent Ayurvedic botanicals to deeply nourish, visibly firm and restore radiant, resilient skin",
             "cta": "Shop now",
             "url": "/pages/pdp-aura",
-            "ing1_name": "Kumkuma (Saffron)",
-            "ing1_text": "Classical Varnya herb for clarity and an even-looking tone",
-            "ing1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722",
-            "ing2_name": "Haridra (Turmeric)",
-            "ing2_text": "Calms the look of redness and brightens dull-looking skin",
-            "ing2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-03_Haridra.png?v=1793170665",
-            "ing3_name": "Mandukaparni",
-            "ing3_text": "Supports firmness and helps smooth the look of fine lines",
-            "ing3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654",
-            "ing4_name": "Aloesin",
-            "ing4_text": "Targets the look of uneven tone and dark spots",
-            "ing4_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-03_Aloesin.png?v=1793170766"
+            "ing1_name": "Haridra (Turmeric)",
+            "ing1_text": "Calms the look of redness and brightens dull-looking skin",
+            "ing1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-03_Haridra.png?v=1793170665",
+            "ing2_name": "Mandukaparni",
+            "ing2_text": "Supports firmness and helps smooth the look of fine lines",
+            "ing2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-02_Mandukaparni.png?v=1793170654",
+            "ing3_name": "Aloesin",
+            "ing3_text": "Targets the look of uneven tone and dark spots",
+            "ing3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-03_Aloesin.png?v=1793170766"
           }
         },
         "product-2": {
           "type": "product",
           "settings": {
             "title": "Oja Midnight Bloom",
-            "image_desktop": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-bloom-desktop.jpg?v=1797249039",
-            "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-bloom-mobile.jpg?v=1797249056",
+            "image_desktop": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-bloom-desktop.jpg?v=1797832824",
+            "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-bloom-mobile.jpg?v=1797832847",
             "bg": "#0b1733",
             "eyebrow": "The tone perfecting serum",
             "heading": "A cooling night serum that works while you sleep, so you wake to skin that looks rested, not coated",
@@ -116,15 +113,12 @@
             "ing1_name": "Edelweiss",
             "ing1_text": "Shields against the look of environmental stress overnight",
             "ing1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-08_Edelweiss.png?v=1793170822",
-            "ing2_name": "Shatavari",
-            "ing2_text": "Deeply nourishing, eases the feel of dryness and tightness",
-            "ing2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643",
-            "ing3_name": "Bio-mimetic Peptides",
-            "ing3_text": "Support the look of firmness while you sleep",
-            "ing3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-05_Biomimetic-Peptides.png?v=1793170787",
-            "ing4_name": "Liposomal Centella",
-            "ing4_text": "Carried deeper to soothe and help restore a calm complexion",
-            "ing4_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-02_Liposomal-Centella.png?v=1793170754"
+            "ing2_name": "Bio-mimetic Peptides",
+            "ing2_text": "Support the look of firmness while you sleep",
+            "ing2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-05_Biomimetic-Peptides.png?v=1793170787",
+            "ing3_name": "Liposomal Centella",
+            "ing3_text": "Carried deeper to soothe and help restore a calm complexion",
+            "ing3_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-02_Liposomal-Centella.png?v=1793170754"
           }
         }
       },
@@ -247,7 +241,7 @@
             "link_url": "/pages/pdp-aura",
             "name": "Oja Timeless Aura",
             "kind": "Brightening Serum",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card.jpg?v=1797248615",
+            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-01-hero.jpg?v=1797830769",
             "url": "/pages/pdp-aura"
           }
         }
@@ -523,12 +517,12 @@
         "plan": "Option 5 · Aura spotlight",
         "eyebrow": "Oja Timeless Aura",
         "heading": "The glow of an oil. The weight of water.",
-        "text": "Our morning brightening serum, with Kumkuma, Haridra and Mandukaparni.",
+        "text": "Our morning brightening serum, with Haridra and Mandukaparni.",
         "cta": "Shop Aura",
         "url": "/pages/pdp-aura",
         "align": "right",
-        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-aura-desktop.jpg?v=1797249001",
-        "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-aura-mobile.jpg?v=1797249019"
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-aura-desktop.jpg?v=1797832784",
+        "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-aura-mobile.jpg?v=1797832807"
       }
     },
     "banner_6": {
@@ -539,12 +533,12 @@
         "plan": "Option 6 · Bloom spotlight",
         "eyebrow": "Oja Midnight Bloom",
         "heading": "Repair while you sleep.",
-        "text": "The night serum for Rātri Caryā, with Shatavari, centella and aloe.",
+        "text": "The night serum for Rātri Caryā, with centella and aloe.",
         "cta": "Shop Bloom",
         "url": "/pages/pdp-bloom",
         "align": "right",
-        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-bloom-desktop.jpg?v=1797249039",
-        "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-showcase-bloom-mobile.jpg?v=1797249056"
+        "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-bloom-desktop.jpg?v=1797832824",
+        "image_mobile": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn29-showcase-bloom-mobile.jpg?v=1797832847"
       }
     },
     "banner_7": {
@@ -715,9 +709,9 @@
               "pdp-aura",
               "pdp-bloom"
             ],
-            "tile1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card.jpg?v=1797248615",
+            "tile1_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-aura-01-hero.jpg?v=1797830769",
             "tile1_name": "Oja Timeless Aura",
-            "tile2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-bloom-card.jpg?v=1797248676",
+            "tile2_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn28-gal-bloom-01-hero.jpg?v=1797830982",
             "tile2_name": "Oja Midnight Bloom"
           }
         },
@@ -803,7 +797,7 @@
             "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-aura-card-stage.jpg?v=1797248581",
             "eyebrow": "The brightening serum",
             "heading": "The glow of an oil. <em>The weight of water.</em>",
-            "text": "Kumkuma, Haridra and Mandukaparni for an even, luminous look.",
+            "text": "Haridra and Mandukaparni for an even, luminous look.",
             "cta": "Shop Aura",
             "url": "/pages/pdp-aura"
           }
@@ -818,7 +812,7 @@
             "image": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/ojn26-card-bloom-card-stage.jpg?v=1797248651",
             "eyebrow": "The night serum",
             "heading": "Repair while you <em>sleep</em>.",
-            "text": "Shatavari, centella and aloe in a water-light base, for Rātri Caryā.",
+            "text": "Centella and aloe in a water-light base, for Rātri Caryā.",
             "cta": "Shop Bloom",
             "url": "/pages/pdp-bloom"
           }

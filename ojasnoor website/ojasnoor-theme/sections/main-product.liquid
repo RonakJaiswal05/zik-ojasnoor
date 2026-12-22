@@ -25,7 +25,7 @@
     {%- assign current = product.selected_or_first_available_variant -%}
 
     <div class="pp">
-      <span class="price" data-price>{{ current.price | money }}</span>
+      <span class="price" data-price>{{ current.price | money }}</span><span class="cur-note" data-cur-note hidden>{{ settings.usd_note }}</span>
       <s data-compare {% unless current.compare_at_price > current.price %}hidden{% endunless %}>
         {{ current.compare_at_price | money }}
       </s>

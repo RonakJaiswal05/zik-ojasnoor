@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/89faf175-a641-4943-a5dc-acea8f0b4703/ojn26-aplus-aura-1-ritual.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/63a3bca0-9665-4b14-8fff-064e8936a4a9/ojn29-card5-bloom.jpg",
       contentType: IMAGE,
-      alt: "ojn26 aplus aura 1 ritual"
+      alt: "ojn29 card5 bloom"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

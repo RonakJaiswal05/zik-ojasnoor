@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/3453f5dc-8ad1-41be-86ec-1d25e86777f9/ojn26-card-aura-card-stage.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/1d963abc-72ae-44b1-a7a8-ef234bb71acd/ojn28-gal-bloom-02-open-pump.jpg",
       contentType: IMAGE,
-      alt: "ojn26 card aura card stage"
+      alt: "ojn28 gal bloom 02 open pump"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

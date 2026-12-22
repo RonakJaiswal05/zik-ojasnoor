@@ -1,6 +1,6 @@
 mutation {
     stagedUploadsCreate(input: [{
-      filename: "ojn26-gallery-bloom-4-texture.jpg",
+      filename: "ojn27-gal-bloom-6-swatch.jpg",
       mimeType: "image/png",
       resource: FILE,
       httpMethod: POST

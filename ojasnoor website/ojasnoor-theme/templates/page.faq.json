@@ -33,13 +33,6 @@
             "answer": "No, and that’s deliberate. We never promise to change your skin colour. Our formulas help restore an even tone, a smooth canvas and natural radiance on every complexion."
           }
         },
-        "question-3": {
-          "type": "question",
-          "settings": {
-            "question": "Why is the serum golden?",
-            "answer": "It’s saffron. Ayurveda calls the natural colour of a potent herb its Vīrya Lakṣaṇa, a visible sign of strength. Nothing is bleached or artificially coloured. [Confirm with the final formula.]"
-          }
-        },
         "question-4": {
           "type": "question",
           "settings": {
@@ -65,7 +58,7 @@
           "type": "question",
           "settings": {
             "question": "I have sensitive skin. Is it safe?",
-            "answer": "Our formulas are built to be barrier-kind, with cooling, unctuous herbs like Shatavari and centella. Turmeric and Tulsi are classically warming, so patch-test on the inner elbow for 24 hours first."
+            "answer": "Our formulas are built to be barrier-kind, with cooling herbs like centella. Turmeric is classically warming, so patch-test on the inner elbow for 24 hours first."
           }
         },
         "question-8": {
@@ -107,7 +100,6 @@
       "block_order": [
         "question-1",
         "question-2",
-        "question-3",
         "question-4",
         "question-5",
         "question-6",

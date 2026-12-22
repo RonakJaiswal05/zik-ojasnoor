@@ -95,7 +95,7 @@
     <div class="srow tot" style="border:0;padding:0">
       <span>Subtotal</span><span>{{ cart.total_price | money }}</span>
     </div>
-    <p class="small" style="margin-top:-6px">Shipping calculated at checkout</p>
+    <p class="small" style="margin-top:-6px">Shipping calculated at checkout <span class="cur-note" data-cur-note hidden>{{ settings.usd_note }}</span></p>
     <a class="btn btn-p full" href="{{ routes.cart_url }}/checkout">Checkout</a>
     <a class="link" style="align-self:center" href="{{ routes.cart_url }}">View bag</a>
   </div>

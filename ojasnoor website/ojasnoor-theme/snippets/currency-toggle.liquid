@@ -1,0 +1,37 @@
+{%- comment -%}
+  INR / USD toggle in the header.
+
+  Two modes, picked automatically:
+  1. Native: when Shopify Markets offers a USD country (a United States
+     market is switched on in Settings > Markets), the buttons submit the
+     localization form, so prices, cart and checkout all change currency.
+  2. Display: while the store only sells in INR, the buttons switch a
+     display preference (saved in the browser). theme.js then shows prices
+     converted at the "USD rate" theme setting, marked approximate; checkout
+     still charges INR.
+{%- endcomment -%}
+{%- liquid
+  assign usd_code = ''
+  assign inr_code = ''
+  for c in localization.available_countries
+    if c.currency.iso_code == 'USD' and usd_code == ''
+      assign usd_code = c.iso_code
+    endif
+    if c.currency.iso_code == 'INR' and inr_code == ''
+      assign inr_code = c.iso_code
+    endif
+  endfor
+  assign current = localization.country.currency.iso_code | default: shop.currency
+  assign rate = settings.usd_rate | default: 85
+-%}
+{%- if usd_code != '' and inr_code != '' -%}
+  {%- form 'localization', class: 'cur-tg', data-mode: 'native' -%}
+    <button type="submit" name="country_code" value="{{ inr_code }}" aria-pressed="{% if current == 'INR' %}true{% else %}false{% endif %}">INR</button>
+    <button type="submit" name="country_code" value="{{ usd_code }}" aria-pressed="{% if current == 'USD' %}true{% else %}false{% endif %}">USD</button>
+  {%- endform -%}
+{%- else -%}
+  <div class="cur-tg" role="group" aria-label="Currency" data-mode="display" data-rate="{{ rate }}">
+    <button type="button" data-cur="INR" aria-pressed="true">INR</button>
+    <button type="button" data-cur="USD" aria-pressed="false">USD</button>
+  </div>
+{%- endif -%}

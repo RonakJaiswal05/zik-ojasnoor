@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/2a468820-6223-47eb-bffa-b6ec5a57ae1f/ojn26-aplus-bloom-5-texture.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/aa60af50-872c-47d7-9858-478184ca1a22/ojn28-gal-aura-10-text-how-to-use.jpg",
       contentType: IMAGE,
-      alt: "ojn26 aplus bloom 5 texture"
+      alt: "ojn28 gal aura 10 text how to use"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

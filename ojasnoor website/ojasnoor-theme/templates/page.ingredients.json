@@ -26,18 +26,6 @@
     "main": {
       "type": "page-ingredients",
       "blocks": {
-        "ing-1": {
-          "type": "ingredient",
-          "settings": {
-            "group": "botanical",
-            "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-01_Shatavari.png?v=1793170643",
-            "name": "Shatavari",
-            "latin": "Asparagus racemosus",
-            "benefit": "Deeply nourishing and hydrating. It eases dryness and helps skin feel supple and resilient. Our formulas’ nourishing anchor.",
-            "tags": "Hydrate, Calm"
-          }
-        },
         "ing-2": {
           "type": "ingredient",
           "settings": {
@@ -95,30 +83,6 @@
             "name": "Asana",
             "latin": "Pterocarpus marsupium",
             "benefit": "Pterostilbene from its heartwood supports clarity without the muddy colour of crude extracts.",
-            "tags": "Brighten"
-          }
-        },
-        "ing-7": {
-          "type": "ingredient",
-          "settings": {
-            "group": "botanical",
-            "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-07_Tulasi.png?v=1793170711",
-            "name": "Tulasī",
-            "latin": "Ocimum sanctum",
-            "benefit": "Purifying and clarifying. It helps skin stay calm and balanced. Patch-test advised.",
-            "tags": "Calm"
-          }
-        },
-        "ing-8": {
-          "type": "ingredient",
-          "settings": {
-            "group": "botanical",
-            "image_asset": "",
-            "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_BT-08_Kumkuma.png?v=1793170722",
-            "name": "Kumkuma",
-            "latin": "Crocus sativus (saffron)",
-            "benefit": "Prabhā-Vardhaka, radiance-enhancing. It lifts a grey, dull cast.",
             "tags": "Brighten"
           }
         },
@@ -226,20 +190,17 @@
             "image_url": "https://cdn.shopify.com/s/files/1/0749/6302/6097/files/OJN_AC-08_Edelweiss.png?v=1793170822",
             "name": "Edelweiss",
             "latin": "Non-classical",
-            "benefit": "A cooling partner to saffron and turmeric that helps protect skin under sunlight.",
+            "benefit": "A cooling partner to turmeric that helps protect skin under sunlight.",
             "tags": "Calm, Brighten"
           }
         }
       },
       "block_order": [
-        "ing-1",
         "ing-2",
         "ing-3",
         "ing-4",
         "ing-5",
         "ing-6",
-        "ing-7",
-        "ing-8",
         "ing-9",
         "ing-10",
         "ing-11",
@@ -259,15 +220,6 @@
     "citations": {
       "type": "ingredient-citations",
       "blocks": {
-        "herb-1": {
-          "type": "herb",
-          "settings": {
-            "name": "Shatavari",
-            "latin": "Asparagus racemosus",
-            "source": "Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi Varga 186; Charaka’s Vayaḥsthāpana group. Cooling (Śīta), unctuous (Snigdha).",
-            "benefit": "Deeply nourishing and hydrating. It eases dryness and helps skin feel supple and resilient. Our formulas’ nourishing anchor."
-          }
-        },
         "herb-2": {
           "type": "herb",
           "settings": {
@@ -313,24 +265,6 @@
             "benefit": "Pterostilbene from its heartwood supports clarity without the muddy colour of crude extracts."
           }
         },
-        "herb-7": {
-          "type": "herb",
-          "settings": {
-            "name": "Tulasī",
-            "latin": "Ocimum sanctum",
-            "source": "Bhāvaprakāśa, Puṣpa Varga 62–63. Warming.",
-            "benefit": "Purifying and clarifying. It helps skin stay calm and balanced. Patch-test advised."
-          }
-        },
-        "herb-8": {
-          "type": "herb",
-          "settings": {
-            "name": "Kumkuma",
-            "latin": "Crocus sativus (saffron)",
-            "source": "Eladi group, Aṣṭāṅga Hṛdaya 15.",
-            "benefit": "Prabhā-Vardhaka, radiance-enhancing. It lifts a grey, dull cast."
-          }
-        },
         "herb-9": {
           "type": "herb",
           "settings": {
@@ -342,14 +276,11 @@
         }
       },
       "block_order": [
-        "herb-1",
         "herb-2",
         "herb-3",
         "herb-4",
         "herb-5",
         "herb-6",
-        "herb-7",
-        "herb-8",
         "herb-9"
       ],
       "settings": {

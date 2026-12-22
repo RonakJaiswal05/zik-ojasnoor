@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/55129a4c-3c60-4596-9655-10f8bfb5bd5c/ojn26-aplus-bloom-3-ingredients.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/cf284114-c19b-4be3-bdc7-c44abb4d9015/ojn28-gal-aura-08-lifestyle.jpg",
       contentType: IMAGE,
-      alt: "ojn26 aplus bloom 3 ingredients"
+      alt: "ojn28 gal aura 08 lifestyle"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

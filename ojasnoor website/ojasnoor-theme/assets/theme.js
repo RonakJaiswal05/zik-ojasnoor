@@ -346,3 +346,58 @@
     openLayer(drawer);
   });
 })();
+
+/* Currency toggle, display mode (snippets/currency-toggle).
+   Used only while the store sells in INR alone. The choice is kept in the
+   browser; in USD mode every INR amount on the page (including ones added
+   later by the cart drawer) is shown as approximate USD at the theme's
+   rate. Native mode (Shopify Markets) needs no script: it is a form. */
+(function () {
+  var tg = document.querySelector('.cur-tg[data-mode="display"]');
+  if (!tg) return;
+  var KEY = 'ojn-cur';
+  var rate = parseFloat(tg.getAttribute('data-rate')) || 85;
+  var cur = 'INR';
+  try { if (localStorage.getItem(KEY) === 'USD') cur = 'USD'; } catch (e) {}
+
+  tg.querySelectorAll('button[data-cur]').forEach(function (b) {
+    b.setAttribute('aria-pressed', b.getAttribute('data-cur') === cur ? 'true' : 'false');
+    b.addEventListener('click', function () {
+      var want = b.getAttribute('data-cur');
+      if (want === cur) return;
+      try { localStorage.setItem(KEY, want); } catch (e) {}
+      location.reload();
+    });
+  });
+  if (cur !== 'USD') return;
+
+  document.documentElement.setAttribute('data-currency', 'USD');
+  var RE = /(?:\u20b9|Rs\.?|INR)\s?([0-9][0-9,]*(?:\.[0-9]{1,2})?)/g;
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+  var SKIP = /^(SCRIPT|STYLE|TEXTAREA|INPUT|SELECT|OPTION|NOSCRIPT)$/;
+
+  function fixText(node) {
+    var t = node.nodeValue;
+    if (!t || t.search(RE) === -1) return;
+    var p = node.parentNode;
+    if (!p || SKIP.test(p.nodeName) || p.closest('.cur-tg')) return;
+    node.nodeValue = t.replace(RE, function (_, n) {
+      return usd.format(parseFloat(n.replace(/,/g, '')) / rate);
+    });
+  }
+  function fixTree(root) {
+    if (root.nodeType === 3) return fixText(root);
+    if (root.nodeType !== 1 || SKIP.test(root.nodeName)) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, list = [];
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(fixText);
+    if (root.querySelectorAll) root.querySelectorAll('[data-cur-note]').forEach(function (el) { el.hidden = false; });
+  }
+  fixTree(document.body);
+  new MutationObserver(function (muts) {
+    muts.forEach(function (m) {
+      if (m.type === 'characterData') fixText(m.target);
+      m.addedNodes && m.addedNodes.forEach(fixTree);
+    });
+  }).observe(document.body, { childList: true, subtree: true, characterData: true });
+})();

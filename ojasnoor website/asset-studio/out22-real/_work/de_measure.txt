@@ -1,0 +1,5 @@
+out22-real/aura-hero.jpg aura: lit Lab [73.61 -1.06 13.1 ]  target [73.61 -3.48 10.85]  dE00 3.57
+out22-real/aura-hero-alt.jpg aura: lit Lab [76.87 -1.96 11.67]  target [76.87 -3.61 11.25]  dE00 2.09
+out22-real/bloom-hero.jpg bloom: lit Lab [60.77 -6.3  -2.15]  target [60.77 -6.03 -0.28]  dE00 1.66
+out22-real/pair.jpg bloom: lit Lab [72.95 -7.09 -0.19]  target [72.95 -6.98 -0.32]  dE00 0.16
+out22-real/pair.jpg aura: lit Lab [73.98 -1.06 13.1 ]  target [73.98 -3.5  10.9 ]  dE00 3.57

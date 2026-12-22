@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/9ca0de4d-6b80-4eb8-81c1-04152ca22cca/ojn26-gallery-aura-1-front.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/f1cf9d3c-9164-4c3a-99c7-85267a7a4e93/ojn28-gal-bloom-06-hero-ingredient.jpg",
       contentType: IMAGE,
-      alt: "ojn26 gallery aura 1 front"
+      alt: "ojn28 gal bloom 06 hero ingredient"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

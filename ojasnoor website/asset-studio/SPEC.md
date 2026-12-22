@@ -165,3 +165,9 @@ For every asset:
 - [ ] Brand feel: premium, calm, consistent across the set, not generic stock or AI gloss
       (waxy skin, extra fingers, mushy botanicals).
 - [ ] Video: check frames every 0.5 s for label drift. Is the loop seamless and is it 1:1?
+
+## 17-Dec updates (override earlier rules)
+- 3a REPLACED: the serum is an opaque creamy lotion in a PALE WARM BEIGE (café-au-lait / light nude foundation, approx #EAD5B4), thick enough to hold a drop. Source: client video `reference/video-1217/` (white-balanced against the paper towel). Not milk-white, not golden, not gel.
+- Bottle accuracy: use `reference/bottle-sheet-<p>.jpg` (real studio + open-pump photos) on every job. Cap ≈44% of height, same diameter as body, thin seam, flat top; straight body; deep pill base. Aura = soft pearl ivory, Bloom = matte powder blue. Label order: ōja + name (bold serif caps) / descriptor (bold sans) / OjasNoor wordmark / ओजस · नूर / ingredient line / faint French line.
+- Models: Ritu M R holds Timeless Aura; Shilpa A holds Midnight Bloom.
+- No frames/outlines/light boxes anywhere.

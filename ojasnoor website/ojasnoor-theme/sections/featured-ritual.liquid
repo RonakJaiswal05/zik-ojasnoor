@@ -25,7 +25,7 @@
       <a class="link" href="{{ section.settings.link_url | default: routes.all_products_collection_url }}">Shop all &rarr;</a>
     </div>
 
-    <div class="grid3 hscroll-m">
+    <div class="grid3 hscroll-m rit-grid">
       {%- if section.blocks.size > 0 -%}
         {%- for block in section.blocks limit: limit -%}
           {%- render 'product-card',

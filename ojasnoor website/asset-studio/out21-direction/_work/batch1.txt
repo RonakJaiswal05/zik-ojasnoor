@@ -1,0 +1,25 @@
+OK aura-03-texture-v1
+OK aura-01-hero-v4
+OK aura-03-texture-v2
+OK aura-01-hero-v3
+OK aura-03-texture-v3
+OK aura-03-texture-v4
+OK aura-01-hero-v1
+OK aura-01-hero-v2
+OK bloom-01-hero-v4
+OK bloom-03-texture-v2
+OK bloom-01-hero-v1
+OK bloom-01-hero-v3
+OK bloom-01-hero-v2
+OK bloom-03-texture-v3
+OK bloom-03-texture-v1
+OK bloom-03-texture-v4
+OK bloom-04-shilpa-v1
+OK pair-10-ritual-v2
+OK pair-10-ritual-v1
+OK pair-10-ritual-v3
+OK bloom-04-shilpa-v4
+OK bloom-04-shilpa-v3
+OK pair-10-ritual-v4
+OK bloom-04-shilpa-v2
+DONE

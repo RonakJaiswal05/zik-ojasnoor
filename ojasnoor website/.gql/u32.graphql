@@ -1,8 +1,8 @@
 mutation {
     fileCreate(files: [{
-      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/8448b0cb-1bde-41be-b483-b2f49e6a7ff5/ojn26-card-bloom-card.jpg",
+      originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/74963026097/files/9a319e2b-0d85-4539-bdf8-f95209287854/ojn28-gal-bloom-05-text-ingredients.jpg",
       contentType: IMAGE,
-      alt: "ojn26 card bloom card"
+      alt: "ojn28 gal bloom 05 text ingredients"
     }]) {
       files { id fileStatus alt }
       userErrors { field message }

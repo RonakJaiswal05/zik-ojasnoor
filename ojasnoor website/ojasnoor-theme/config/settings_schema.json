@@ -20,7 +20,28 @@
         "type": "text",
         "id": "free_shipping_note",
         "label": "Free shipping threshold note",
-        "default": "Free shipping above \u20b92000"
+        "default": "Free shipping above ₹2000"
+      }
+    ]
+  },
+  {
+    "name": "Currency",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "The header INR / USD toggle uses Shopify Markets automatically once a United States market (USD) is switched on. Until then it shows approximate USD prices using the rate below; checkout charges INR."
+      },
+      {
+        "type": "number",
+        "id": "usd_rate",
+        "label": "INR per 1 USD (display rate)",
+        "default": 85
+      },
+      {
+        "type": "text",
+        "id": "usd_note",
+        "label": "Note shown with USD prices",
+        "default": "Approx. USD. Charged in INR at checkout."
       }
     ]
   }
