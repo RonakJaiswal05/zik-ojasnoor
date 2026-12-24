@@ -1,0 +1,129 @@
+##### templates/product.aura.json
+title | Oja Timeless Aura
+kind | Firming Radiance Serum · Morning
+subtitle | Oja Aura Intemporelle · 30 mL
+description | The glow of a classical face oil, in a serum as light as water. Timeless Aura gathers ten complexion herbs from the Eladi tradition, with colourless turmeric for clarity. Together they help skin look even-toned, clear and lit from within, without a trace of greasiness.
+short_description | The glow of a classical face oil, in a serum as light as water.
+text | Brightens dull-looking skin
+text | Restores even-toned radiance
+text | Targets the look of marks and blotchiness
+text | Imparts complexion clarity
+title | Timeless Aura 101
+title | Morning Glow Hero
+title | Power in a pump
+text | Brightens dull-looking skin and imparts complexion clarity. Classical Varṇya herbs help cool the localised heat that Ayurveda associates with blotchiness and dark spots. Over time, skin looks more even-toned and luminous on every complexion, whether dusky, wheatish or fair. [Confirm final claims aga
+heading | How to use
+text | Morning: press 2–3 pumps into clean, slightly damp skin, then gently sweep outward from the centre of the face. Damp skin helps the aqueous base spread further. Always follow with sunscreen. On your first use, patch-test on the inner elbow for 24 hours (see the note below).
+text | Free shipping above the order threshold. Cash on delivery available.
+text | Haridra (Turmeric) · Mandukaparni (Centella) · Aloesin · Khadira · Asana · Kumari (Aloe) · Tetrahydrocurcumin · Liposomal centella · Liposomal hyaluronic acid · Bio-mimetic peptidesThe full INCI list publishes once formulation signs it off.
+eyebrow | Clinically measured
+heading | Results you can see, measured.
+note | Study details to follow: participants, skin types, duration and method. Figures publish once the independent report is signed off.
+image_alt | Before and after
+text | saw a visible change in radiance
+text | reported skin felt more comfortable
+text | would continue using it
+eyebrow | Botanicals + clinical actives
+synergy_heading | The ayurvedic-clinical synergy
+col_2 | Classical action
+body | Ayurveda formulates by Samyoga, the intentional combination of herbs. The Astanga Hrdaya describes the ideal remedy as Bahu-Kalpam, adaptable to advanced delivery forms, and Bahu-Gunam, rich in many complementary qualities. Uneven tone has many causes, so Timeless Aura works on many fronts at once.
+quote | “A single herb is a solo instrument; a synergistic blend is a complete orchestra.”
+name | Turmeric, as tetrahydrocurcumin
+text | Varnya. A colourless, non-staining form of turmeric that helps restore clarity and an even-toned glow.
+text | Asanadi Gana. Twin herbs from the Astanga Hrdaya: a cooling defence against light and environmental stress.
+text | Targets the look of uneven tone and the marks left behind by warmth and flushing.
+text | Vayahsthapana. Used in three forms to soothe the skin and strengthen its barrier.
+cell_1 | Turmeric, as tetrahydrocurcumin
+cell_2 | Asanadi Gana, a classical pair
+eyebrow | Customer reviews
+filters | All, With photos, Dry skin, Sensitive skin
+headline | My skin looks like me, just brighter, calmer, healthier.
+text | Six weeks in and the change is quiet but real. No makeup most days now.
+attribution | Verified buyer
+headline | Light enough to disappear.
+text | I expected an oil slick given the ingredient list. It sinks in within seconds, even in humidity.
+attribution | Verified buyer
+headline | The tone evened out before anything else.
+text | The marks I was most conscious of have softened. Nothing dramatic overnight, which I take as a good sign.
+attribution | Verified buyer
+eyebrow | Complete your ritual
+heading | Pairs well with
+note | By day, Aura. By night, Bloom.
+title | Oja Midnight Bloom
+subtitle | Repair while you sleep. Wake up to skin that looks like yours, only brighter.
+eyebrow | Night repair
+eyebrow | Inside the bottle
+heading | What goes inside.
+label | How to apply
+label | When to use
+label | In your ritual
+eyebrow | The ritual
+heading | How &amp; when to use me
+eyebrow | The what, why & how
+heading | Inside every drop.
+##### templates/product.bloom.json
+title | Oja Midnight Bloom
+kind | Tone Perfecting Serum · Evening
+subtitle | Oja Floraison de Minuit · 30 mL
+description | Your skin lives two lives every day. By night, Ayurveda turns from defence to nourishment, a ritual called Rātri Caryā. Midnight Bloom feeds the skin’s deepest layers while you sleep, with centella and aloe in a water-light base. You wake to skin that feels plumper and softer, and looks rested.
+short_description | Midnight Bloom feeds the skin’s deepest layers while you sleep, in a water-light base.
+text | Wake to rested, smoother-looking skin
+text | Softens the look of fine expression lines
+text | Plumps dehydration creases
+text | Calms skin and settles congestion
+title | Midnight Bloom 101
+title | Night Repair Hero
+title | Power in a pump
+text | Promotes skin longevity: it helps skin stay resilient against everyday stress, softens the appearance of fine expression lines and plumps dehydration creases. By morning, skin looks rested and smoother, with a soft natural glow. [Confirm final claims.]
+text | Edelweiss · Bio-mimetic peptides · Liposomal centella · Kumari (Aloe) · Mandukaparni · HaridraThe full INCI list publishes once formulation signs it off.
+heading | How to use: the Lunar Ritual
+text | The Lunar Ritual. As the last step at night, warm 3–4 drops between your palms. Press them onto the face, then massage in slow upward strokes for one minute. This is the classical Mukha Abhyanga, or facial massage, so massage the serum in rather than just applying it. Leave it on overnight.
+text | Free shipping above the order threshold. Cash on delivery available.
+eyebrow | Clinically measured
+heading | Results you can see, measured.
+note | Study details to follow: participants, skin types, duration and method. Figures publish once the independent report is signed off.
+image_alt | Before and after
+text | saw a visible change in radiance
+text | reported skin felt more comfortable
+text | would continue using it
+eyebrow | Four classical pillars of skin
+heading | Built on the four pillars.
+synergy_heading | The ayurvedic-clinical synergy
+col_2 | Classical action
+body | Night, ruled by the cooling Soma, is when Ayurveda places Prasadana (purification) and Posana (deep nourishment). Midnight Bloom is built around that window: cooling herbs to settle the day’s heat, and rejuvenating ones to feed the skin’s root layers while you sleep.
+quote | “What the day defends, the night restores.”
+note | A serum rather than a balm, so it does its work without leaving a film on the pillow.
+text | Shields against the look of environmental stress while the skin is at rest.
+name | Bio-mimetic peptides
+text | Support the look of firmness through the night-time repair window.
+name | Liposomal centella
+text | Carried deeper to soothe and help restore a calm, even complexion.
+text | Cooling and Pitta-Samaka, it takes the heat out of reactive skin.
+cell_1 | Bio-mimetic peptides
+cell_1 | Liposomal centella
+eyebrow | Customer reviews
+filters | All, With photos, Dry skin, Sensitive skin
+headline | My skin looks like me, just brighter, calmer, healthier.
+text | Six weeks in and the change is quiet but real. No makeup most days now.
+attribution | Verified buyer
+headline | Light enough to disappear.
+text | I expected an oil slick given the ingredient list. It sinks in within seconds, even in humidity.
+attribution | Verified buyer
+headline | The tone evened out before anything else.
+text | The marks I was most conscious of have softened. Nothing dramatic overnight, which I take as a good sign.
+attribution | Verified buyer
+eyebrow | Complete your ritual
+heading | Pairs well with
+note | By day, Aura. By night, Bloom.
+title | Oja Timeless Aura
+subtitle | Ayurveda, without the oiliness. The glow of an oil, the lightness of water.
+eyebrow | Night ritual
+heading | While you rest.
+text | Last step at night.
+label | How to apply
+label | When to use
+label | In your ritual
+eyebrow | The ritual
+heading | How &amp; when to use me
+eyebrow | The what, why & how
+heading | Inside every drop.

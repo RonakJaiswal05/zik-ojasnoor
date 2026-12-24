@@ -1,0 +1,2 @@
+# Regenerable layer data (~500 MB). Rebuild with the base scripts in _work (cre.py / tiles2.py bases).
+_masks/*.pkl

@@ -1,0 +1,56 @@
+{%- comment -%}
+  Waitlist form, used twice on the pre-launch page (hero and closing band).
+  Sign-ups become Shopify customers with the section's tags, opted into
+  email marketing, so the launch discount can be sent from Shopify Email.
+  Params: uid (unique id suffix), s (section settings).
+{%- endcomment -%}
+{%- assign pl_form_id = 'pl-waitlist-' | append: uid -%}
+{%- form 'customer', id: pl_form_id, class: 'pl-form', novalidate: 'novalidate' -%}
+  <input type="hidden" name="contact[tags]" value="{{ s.tags | escape }}">
+  <input type="hidden" name="contact[accepts_marketing]" value="true">
+
+  {%- if form.posted_successfully? -%}
+    <div class="pl-done" role="status" tabindex="-1" data-pl-done>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      <div>
+        <p class="pl-done-h">{{ s.success_heading }}</p>
+        <p class="pl-note">{{ s.success_text }}</p>
+      </div>
+    </div>
+  {%- else -%}
+    <div class="pl-field{% if form.errors %} is-error{% endif %}">
+      <label class="pl-label" for="pl-email-{{ uid }}">Email address</label>
+      <div class="pl-row">
+        <input
+          class="pl-input"
+          id="pl-email-{{ uid }}"
+          type="email"
+          name="contact[email]"
+          value="{{ form.email | escape }}"
+          autocomplete="email"
+          inputmode="email"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="you@example.com"
+          required
+          aria-describedby="pl-small-{{ uid }}{% if form.errors %} pl-err-{{ uid }}{% endif %}"
+          {% if form.errors %}aria-invalid="true"{% endif %}
+        >
+        <button class="btn pl-btn" type="submit">
+          <span>{{ s.button }}</span>
+          <svg class="ico sm arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+      {%- if form.errors -%}
+        <p class="pl-err" id="pl-err-{{ uid }}" role="alert">
+          {%- if form.errors.messages['email'] contains 'taken' -%}
+            This email is already on the list.
+          {%- else -%}
+            Enter a valid email address, like name@example.com.
+          {%- endif -%}
+        </p>
+      {%- endif -%}
+    </div>
+    <p class="pl-note" id="pl-small-{{ uid }}">{{ s.privacy }}</p>
+  {%- endif -%}
+{%- endform -%}
